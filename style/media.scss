@@ -1,0 +1,715 @@
+@media all and (max-width: 1600px) {
+  .sun-box {
+    width: 180px;
+    height: 180px;
+  }
+
+  section {
+    .intro-section {
+      padding: 45px 0 440px;
+
+      h1 {
+        font-size: 90px;
+      }
+
+      .text {
+        font-size: 22px;
+        margin: 27px 0 36px;
+      }
+
+      .note {
+        font-size: 30px;
+      }
+
+      .sun-rays {
+        top: 138px;
+      }
+    }
+
+    .section {
+      padding: 193px 0 120px;
+
+      h3 {
+        span {
+          font-size: 40px;
+        }
+      }
+
+      .text {
+        font-size: 22px;
+        max-width: 580px;
+      }
+
+      img {
+        max-width: 580px;
+      }
+
+      .arrow-container {
+        margin: -30px 0 30px;
+      }
+    }
+
+    &.sticky-section {
+      h3 {
+        font-size: 50px;
+      }
+    }
+
+    &.book-section {
+      p {
+        font-size: 16px;
+      }
+
+      button {
+        width: 222px;
+        font-size: 16px;
+        padding: 11px 0px;
+        margin-top: 28px;
+      }
+
+      .open-form {
+        font-size: 16px;
+        padding: 11px 0px;
+      }
+
+      .clm {
+        width: 80%;
+      }
+
+      img {
+        &.girl-img {
+          max-width: 280px;
+        }
+      }
+    }
+  }
+
+  .carousel {
+    h2 {
+      font-size: 23px;
+    }
+
+    i {
+      width: 83px;
+      height: 62px;
+    }
+
+    .carousel-item {
+      width: 306px;
+      height: 229px;
+    }
+
+    .wave-text {
+      span {
+        font-size: 3rem;
+      }
+    }
+  }
+}
+
+@media all and (max-width: 1440px) {
+  section {
+    .about-section {
+      img {
+        max-width: 500px;
+      }
+
+      .row {
+        gap: 90px;
+      }
+
+      .text {
+        font-size: 20px;
+        max-width: 500px;
+      }
+
+      ul {
+        gap: 25px;
+
+        a {
+          font-size: 24px;
+        }
+      }
+    }
+
+    &.book-section {
+      img {
+        &.girl-img {
+          max-width: 230px;
+        }
+      }
+    }
+
+    &.sticky-section {
+      .animated-sun-box {
+        .note {
+          margin: 18px 0 -12px;
+          font-size: 15px;
+        }
+      }
+
+      h3 {
+        font-size: 37px;
+      }
+    }
+  }
+
+  .carousel {
+    height: 200px;
+
+    i {
+      width: 83px;
+      height: 62px;
+    }
+
+    .carousel-item {
+      width: 280px;
+      height: 185px;
+    }
+  }
+}
+
+@media all and (max-width: 1366px) {
+  section {
+    &.book-section {
+      .border-box {
+        padding: 28px;
+      }
+
+      img {
+        &.sun-img {
+          max-width: 29%;
+        }
+      }
+
+      .wave-text span {
+        font-size: 3rem;
+      }
+    }
+
+    .intro-section {
+      h1 {
+        font-size: 90px;
+      }
+    }
+
+    .section {
+      padding: 161px 0 52px;
+
+      .row {
+        gap: 100px;
+      }
+
+      .text {
+        font-size: 21px;
+        max-width: 500px;
+      }
+
+      img {
+        max-width: 500px;
+      }
+    }
+  }
+}
+
+@media all and (max-width: 1280px) {
+  section {
+    .section {
+      .row {
+        gap: 70px;
+      }
+
+      img {
+        max-width: 400px;
+      }
+
+      .text {
+        font-size: 20px;
+        max-width: 400px;
+      }
+    }
+
+    &.book-section {
+      p {
+        font-size: 14px;
+      }
+
+      button {
+        font-size: 14px;
+      }
+
+      .open-form {
+        font-size: 14px;
+      }
+    }
+  }
+
+  .carousel {
+    height: 140px;
+
+    h2 {
+      font-size: 19px;
+    }
+
+    i {
+      width: 52px;
+      height: 39px;
+    }
+
+    .carousel-item {
+      width: 220px;
+      height: 140px;
+    }
+  }
+}
+
+@media all and (max-width: 1024px) {
+  section {
+    .turn-video-section {
+      .btn {
+        width: 290px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 21px;
+      }
+    }
+
+    .intro-section {
+      .row {
+        margin: 50px 0 0;
+        gap: 70px;
+      }
+
+      h1 {
+        font-size: 64px;
+      }
+
+      .text {
+        font-size: 20px;
+      }
+
+      .note {
+        font-size: 26px;
+      }
+    }
+
+    .section {
+      margin: -356px 0 0;
+    }
+
+    .about-section {
+      .row {
+        gap: 0;
+
+        &:first-of-type {
+          flex-direction: column-reverse;
+          gap: 50px;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+    }
+
+    &.book-section {
+      img {
+        &.sun-img {
+          max-width: 42%;
+        }
+      }
+    }
+  }
+
+  .book {
+    width: 41vw;
+    height: 72vh;
+  }
+
+  .carousel {
+    height: 200px;
+
+    .carousel-item {
+      height: 200px;
+    }
+  }
+}
+
+@media all and (max-width: 768px) {
+  .sun-box {
+    width: 120px;
+    height: 120px;
+  }
+
+  .content {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  section {
+    .intro-section {
+      padding: 45px 0 382px;
+
+      .row {
+        gap: 0;
+        align-items: flex-start;
+      }
+
+      .sun-rays {
+        top: 104px;
+      }
+
+      .clm {
+        &:nth-child(2) {
+          margin: 0 0 0 -57px;
+        }
+      }
+
+      .note {
+        font-size: 18px;
+      }
+
+      .text {
+        font-size: 15px;
+      }
+
+      h1 {
+        font-size: 39px;
+
+        &.mobile {
+          display: block;
+        }
+
+        &.desctop {
+          display: none;
+        }
+
+        &.h1-right {
+          margin: 0 0 0;
+        }
+      }
+    }
+
+    .section {
+      padding: 100px 0 30px;
+
+      .arrow-container {
+        margin: -47px 0 64px;
+        width: 60px;
+        height: 41px;
+
+        .chevron {
+          width: 50px;
+          height: 19px;
+        }
+      }
+
+      h3 {
+        span {
+          font-size: 23px;
+        }
+      }
+
+      .row {
+        flex-direction: column-reverse;
+        gap: 30px;
+      }
+
+      .clm {
+        .row {
+          flex-direction: column;
+        }
+      }
+    }
+
+    .about-section {
+      padding: 60px 0 60px;
+
+      h1 {
+        font-size: 40px;
+        margin: 0 0 70px;
+      }
+
+      .text {
+        font-size: 16px;
+        max-width: 90%;
+      }
+
+      img {
+        max-width: 75%;
+      }
+
+      .girl {
+        max-width: 75%;
+        margin: 0 auto -42px;
+
+        img {
+          margin: 0 auto;
+        }
+      }
+
+      ul {
+        gap: 16px;
+        margin: 100px auto 0;
+
+        a {
+          font-size: 16px;
+        }
+
+        i {
+          width: 24px;
+          height: 24px;
+          margin: 0 20px 0 0;
+          border-radius: 6px;
+          background-size: 11px;
+        }
+      }
+
+      .clm {
+        .row {
+          flex-direction: column;
+
+          &:first-of-type {
+            flex-direction: column-reverse;
+          }
+        }
+      }
+    }
+
+    &.sticky-section {
+      h3 {
+        font-size: 34px;
+      }
+    }
+
+    &.book-section {
+      .clm {
+        width: 90%;
+      }
+
+      .border-box {
+        padding: 18px 13px;
+      }
+
+      .open-form {
+        border-radius: 26px;
+      }
+
+      img {
+        max-width: 90%;
+      }
+
+      button {
+        width: 95%;
+      }
+    }
+  }
+
+  .carousel {
+    width: 90%;
+    height: 200px;
+  }
+
+  .book {
+    width: 50vw;
+  }
+
+  .page__half {
+    padding: 38px 0;
+  }
+
+  .book__cover--front .page__half--back {
+    padding-left: 24px;
+  }
+
+  footer {
+    padding: 25px 0;
+
+    p {
+      font-size: 12px;
+    }
+  }
+}
+
+@media all and (max-width: 480px) {
+  .content {
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  .sun-box {
+    width: 80px;
+    height: 80px;
+  }
+
+  section {
+    .turn-video-section {
+      .btn {
+        width: 234px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+      }
+    }
+
+    .intro-section {
+      .sun-rays {
+        top: 84px;
+      }
+
+      .clm {
+        &:nth-child(2) {
+          display: none;
+        }
+      }
+
+      .text {
+        br {
+          display: none;
+        }
+      }
+    }
+
+    .section {
+      .content {
+        max-width: 98%;
+      }
+
+      img {
+        max-width: 90%;
+      }
+
+      .text {
+        font-size: 13px;
+        max-width: 90%;
+      }
+
+      .reading-text {
+        margin: 0px auto;
+        width: 90%;
+      }
+
+      h3 {
+        span {
+          font-size: 16px;
+        }
+      }
+    }
+
+    &.sticky-section {
+      h3 {
+        font-size: 22px;
+      }
+
+      .sun-box {
+        width: 70px;
+        height: 70px;
+      }
+    }
+
+    .about-section {
+      padding: 40px 0 80px;
+
+      h1 {
+        font-size: 31px;
+        margin: 0px 0 40px;
+      }
+    }
+
+    .book {
+      width: 100vw;
+      left: 100%;
+    }
+
+    .page__half--front {
+      display: none;
+    }
+
+    .book__page-mobile {
+      display: flex;
+    }
+  }
+}
+
+@media all and (max-height: 1000px) {
+  .carousel {
+    top: 74vh;
+  }
+}
+
+@media all and (max-height: 750px) {
+  section {
+    &.book-section {
+      gap: 20px;
+    }
+  }
+}
+
+@media all and (max-height: 700px) {
+  section {
+    &.sticky-section {
+      .sun-box {
+        width: 90px;
+        height: 90px;
+      }
+    }
+
+    &.book-section {
+      img {
+        &.sun-img {
+          max-width: 38%;
+        }
+      }
+
+      .border-box {
+        padding: 23px 30px;
+      }
+    }
+  }
+
+  .book {
+    height: 76vh;
+  }
+}
+
+@media (max-height: 650px) {
+  section {
+    &.book-section {
+      gap: 7px;
+    }
+  }
+
+  .page__half {
+    padding: 20px 0;
+  }
+
+  .book__page:not(.book__cover) .page__half {
+    border-radius: 17px;
+  }
+}
+
+@media (max-height: 649px) {
+  .carousel {
+    top: 80vh;
+  }
+}
+
+@media (min-height: 1100px) {
+  .book {
+    height: 813px;
+    max-height: 813px;
+  }
+
+  .carousel {
+    z-index: 1;
+    height: 300px;
+    width: 100%;
+    top: 405px;
+  }
+
+  section.book-section {
+    justify-content: center;
+  }
+}

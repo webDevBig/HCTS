@@ -1,0 +1,73 @@
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes grain {
+  0%,
+  100% {
+    transform: translateX(0, 0);
+  }
+  20% {
+    transform: translateX(7%);
+  }
+  40% {
+    transform: translateX(-5%);
+  }
+  60% {
+    transform: translateX(-5%);
+  }
+  80% {
+    transform: translateX(7%);
+  }
+}
+
+@keyframes wave2 {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@font-face {
+  font-family: "Eczar-Regular";
+  font-style: normal;
+  font-weight: 400;
+  src: local("Eczar-Regular"), url("../assets/fonts/Eczar/static/Eczar-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Poppins-Regular";
+  font-style: normal;
+  font-weight: 400;
+  src: local("Poppins-Regular"), url("../assets/fonts/Poppins/Poppins-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Poppins-Medium";
+  font-style: normal;
+  font-weight: 400;
+  src: local("Poppins-Medium"), url("../assets/fonts/Poppins/Poppins-Medium.ttf");
+}
+@font-face {
+  font-family: "Poppins-Bold";
+  font-style: normal;
+  font-weight: 500;
+  src: local("Poppins-Bold"), url("../assets/fonts/Poppins/Poppins-Bold.ttf");
+}
+
+@font-face {
+  font-family: "NimbusMono-Bold";
+  font-style: normal;
+  /* font-weight: 500; */
+  src: local("NimbusMono-Bold"), url("../assets/fonts/nimbus-mono/NimbusMono-Bold.otf");
+}

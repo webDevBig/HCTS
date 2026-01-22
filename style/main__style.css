@@ -1,0 +1,839 @@
+@import "./assets.css";
+:root {
+  --main-color: #f4be32;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: default;
+}
+
+body {
+  background-color: #141414;
+  overflow-x: hidden;
+}
+
+.row {
+  display: flex;
+}
+
+.clm {
+  display: flex;
+  flex-direction: column;
+}
+
+.w-100 {
+  width: 100%;
+  height: 100%;
+}
+
+.btn {
+  background-color: var(--main-color);
+  color: #191919;
+  border: none;
+  border-radius: 35px;
+  font-family: "Poppins-Regular", sans-serif;
+}
+
+.sun-box {
+  width: 210px;
+  height: 210px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  background-image: url(../assets/imgs/sun.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.sun-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: rgb(255, 197, 47);
+  filter: blur(42px);
+  z-index: 0;
+  opacity: 0;
+  animation: reverse fade-in 2s ease-in-out both;
+}
+.sun-box.animate-before::before {
+  animation: fade-in 2s ease-in-out both;
+}
+
+section {
+  width: 100vw;
+  position: relative;
+}
+section .turn-video-section {
+  height: 100vh;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(20, 20, 20, 0.56);
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+section .turn-video-section.hide {
+  opacity: 0;
+  pointer-events: none;
+}
+section .turn-video-section .btn {
+  width: 312px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+}
+section .video-section {
+  height: 100vh;
+  position: relative;
+  z-index: 1;
+  animation: fade-in 2s ease-in-out both;
+  overflow: hidden;
+}
+section #heroVideo {
+  animation: fade-in 2s ease-in-out both;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+section .intro-section {
+  background-image: url(../assets/imgs/section2__bg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  padding: 62px 0 466px;
+}
+section .intro-section .content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+section .intro-section .animated-sun-box-full {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section .intro-section .sun-rays {
+  position: absolute;
+  top: 197px;
+  width: 150vw;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section .intro-section .sun-rays line {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  stroke-linecap: round;
+}
+section .intro-section .row {
+  width: 100%;
+  gap: 110px;
+  align-items: center;
+  justify-content: center;
+  margin: 90px 0 0;
+}
+section .intro-section h1 {
+  font-size: 140px;
+  color: #fffbfb;
+  font-family: "Eczar-Regular", sans-serif;
+  font-weight: 400;
+  line-height: 1;
+}
+section .intro-section h1.mobile {
+  display: none;
+}
+section .intro-section h1.desctop {
+  display: block;
+}
+section .intro-section h1.h1-right {
+  margin: 60px 0 0;
+}
+section .intro-section .text {
+  color: white;
+  font-size: 26px;
+  margin: 50px 0 70px;
+  font-family: "Poppins-Regular", sans-serif;
+}
+section .intro-section .note {
+  color: var(--main-color);
+  font-size: 40px;
+  font-family: "Poppins-Medium", sans-serif;
+}
+section .section {
+  background-image: url(../assets/imgs/intro-bg.png);
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 193px 0 70px;
+  margin: -306px 0 0;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+section .section .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+section .section .arrow-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 72px;
+  height: 56px;
+}
+section .section .arrow-container .chevron {
+  position: absolute;
+  width: 72px;
+  height: 28px;
+  display: flex;
+  opacity: 0;
+  transform: scale(0.3);
+  margin: 10px 0;
+  animation: move-chevron 3s ease-out infinite;
+}
+section .section .arrow-container .chevron:first-child {
+  animation: move-chevron 3s ease-out 1s infinite;
+}
+section .section .arrow-container .chevron:nth-child(2) {
+  animation: move-chevron 3s ease-out 2s infinite;
+}
+section .section .arrow-container .chevron:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  background-image: url(../assets/imgs/arrow-down.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+@keyframes move-chevron {
+  25% {
+    opacity: 1;
+  }
+  33.3% {
+    opacity: 1;
+    transform: translateY(2.28rem);
+  }
+  66.6% {
+    opacity: 1;
+    transform: translateY(3.12rem);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(4.8rem) scale(0.5);
+  }
+}
+section .section .clm {
+  position: relative;
+  z-index: 1;
+}
+section .section .row {
+  margin: 30px 0;
+  align-items: center;
+  gap: 150px;
+  position: relative;
+  z-index: 1;
+}
+section .section .reading-text {
+  margin: 30px 0 20px;
+}
+section .section .reading-text span {
+  opacity: 0.5;
+  will-change: opacity;
+}
+section .section h3 span {
+  font-size: 50px;
+  line-height: 1;
+  text-transform: uppercase;
+  font-family: "NimbusMono-Bold", sans-serif;
+  color: black;
+}
+section .section .text {
+  color: black;
+  font-size: 24px;
+  max-width: 638px;
+  font-family: "Poppins-Regular", sans-serif;
+}
+section .section span {
+  font-family: "Poppins-Medium", sans-serif;
+}
+section .section img {
+  max-width: 638px;
+  will-change: transform;
+}
+section.sticky-section {
+  background-color: #141414;
+  background-image: url(../assets/imgs/about-bg.png);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 100% 100vh;
+  background-attachment: fixed;
+  width: 100%;
+}
+section.sticky-section .animated-sun-box {
+  height: 113px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+section.sticky-section .animated-sun-box .note {
+  position: relative;
+  z-index: 1;
+  margin: 28px 0 -21px;
+}
+section.sticky-section h3 {
+  color: white;
+  font-family: "Eczar-Regular", sans-serif;
+  font-size: 70px;
+  position: relative;
+  z-index: 1;
+  font-weight: 400;
+}
+section.sticky-section .sun-box {
+  width: 113px;
+  height: 113px;
+  position: absolute;
+  z-index: 0;
+  opacity: 0;
+}
+section.sticky-section .sun-box.animate-before {
+  animation: fade-in 1s ease-in-out both;
+}
+section.sticky-section .sun-box span {
+  border-radius: 50%;
+  border: 6px solid #ffd25d;
+  position: absolute;
+  z-index: 1;
+  width: 20px;
+  height: 20px;
+  opacity: 0.8;
+}
+section.sticky-section .sun-box span.cental {
+  width: 16px;
+  height: 16px;
+  border: none;
+  background-color: #ffd66b;
+}
+section.sticky-section .sun-box span:nth-child(2) {
+  width: 41px;
+  height: 41px;
+}
+section.sticky-section .sun-box span:nth-child(3) {
+  width: 65px;
+  height: 65px;
+  border-color: #fdcd53;
+}
+section.sticky-section .sun-box span:nth-child(4) {
+  width: 89px;
+  height: 89px;
+  border-color: #ffcd4b;
+}
+section.sticky-section .sun-box span:nth-child(5) {
+  width: 113px;
+  height: 113px;
+  border-color: #f4be32;
+}
+section.book-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 33px;
+}
+section.book-section .clm {
+  margin: 0 auto;
+  width: 70%;
+}
+section.book-section .clm.clm-full {
+  height: 100%;
+  justify-content: space-evenly;
+}
+section.book-section .clm.clm-text-animation {
+  height: 100%;
+  justify-content: space-evenly;
+}
+section.book-section .clm.clm-text-animation h1:nth-child(2) {
+  margin: 0 auto 0 25%;
+}
+section.book-section .clm.clm-text-animation h1:nth-child(3) {
+  margin: 0 25% 0 auto;
+}
+section.book-section .clm.clm-text-animation h1:last-child {
+  margin: 0 auto;
+}
+section.book-section p {
+  color: white;
+  font-size: 20px;
+  font-family: "Poppins-Regular", sans-serif;
+}
+section.book-section p a {
+  color: #f4be32;
+  text-decoration: none;
+  cursor: pointer;
+}
+section.book-section button {
+  width: 246px;
+  background-color: #f4be32;
+  cursor: pointer;
+  color: #141414;
+  font-size: 18px;
+  font-family: "Poppins-Regular", sans-serif;
+  border-radius: 35px;
+  border: none;
+  padding: 15px 0px;
+  margin-top: 40px;
+  position: relative;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section.book-section button:hover {
+  box-shadow: 0 0 15px #f4be32;
+}
+section.book-section button i {
+  width: 20px;
+  height: 20px;
+  background-image: url(../assets/imgs/play.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: inline-block;
+  margin: 0 0 0 3px;
+  transition: background-image 0.3s;
+}
+section.book-section button.pause i {
+  background-image: url(../assets/imgs/pause.svg);
+}
+section.book-section .open-form {
+  width: 100%;
+  padding: 15px;
+  margin: 0;
+  background-color: #f4be32;
+  cursor: pointer;
+  color: #141414;
+  font-size: 18px;
+  font-family: "Poppins-Regular", sans-serif;
+  border-radius: 35px;
+  border: none;
+  padding: 15px 0px;
+  text-decoration: none;
+  display: block;
+  text-align: center;
+}
+section.book-section .open-form:hover {
+  box-shadow: 0 0 15px #f4be32;
+}
+section.book-section img {
+  max-width: 80%;
+  position: relative;
+}
+section.book-section img.girl-img {
+  max-width: 330px;
+}
+section.book-section img.sun-img {
+  max-width: 50%;
+  margin: auto 0 0 auto;
+}
+section.book-section .border-box {
+  border-radius: 30px;
+  border: 1px dashed #f4be32;
+  padding: 40px;
+}
+section.book-section .wave-text {
+  font-family: "Eczar-Regular", sans-serif;
+  text-transform: uppercase;
+  color: white;
+}
+section.book-section .wave-text span {
+  display: inline-block;
+  font-size: 4rem;
+  animation: wave2 2s ease-in-out infinite;
+}
+section.book-section .wave-text span:nth-child(1) {
+  animation-delay: 0s;
+}
+section.book-section .wave-text span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+section.book-section .wave-text span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+section.book-section .wave-text span:nth-child(4) {
+  animation-delay: 0.6s;
+}
+@keyframes wave {
+  0%, 100% {
+    background-position: 0;
+  }
+  50% {
+    background-position: 5550px;
+  }
+}
+section.about {
+  background-color: #141414;
+  z-index: 1;
+  overflow: hidden;
+}
+section .about-section {
+  background-image: url(../assets/imgs/section2__bg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  padding: 90px 0 115px;
+}
+section .about-section .content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+section .about-section .girl {
+  position: relative;
+  display: inline-block;
+  background-image: url(../assets/imgs/about-img2.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+section .about-section .girl img {
+  display: block;
+  position: relative;
+  z-index: 1;
+}
+section .about-section #hair-stars {
+  position: absolute;
+  top: 0;
+  left: 72px;
+  width: 61%;
+  height: 37%;
+  pointer-events: none;
+  overflow: hidden;
+}
+section .about-section .star {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.95);
+  font-family: Georgia, serif;
+  user-select: none;
+  will-change: transform, opacity;
+}
+section .about-section h1 {
+  font-size: 70px;
+  color: #f4be32;
+  font-family: "Eczar-Regular", sans-serif;
+  font-weight: 400;
+  line-height: 1;
+  margin: 0 0 95px;
+}
+section .about-section .clm {
+  gap: 60px;
+}
+section .about-section .row {
+  gap: 113px;
+  display: flex;
+  align-items: flex-start;
+}
+section .about-section .text {
+  color: white;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 22px;
+  max-width: 638px;
+}
+section .about-section img {
+  max-width: 588px;
+  object-fit: contain;
+}
+section .about-section ul {
+  max-width: 638px;
+  gap: 40px;
+  list-style: none;
+  display: grid;
+  margin: 100px 0 0;
+}
+section .about-section ul a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 28px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+section .about-section ul a:hover {
+  text-shadow: #f4be32 0px 0 20px;
+}
+section .about-section ul i {
+  width: 44px;
+  height: 44px;
+  margin: 0 40px 0 0;
+  background-color: #f4be32;
+  border-radius: 10px;
+  display: block;
+  background-image: url(../assets/imgs/arrow.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 21px;
+}
+
+footer {
+  background-color: #010101;
+  padding: 51px 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e5e5e5;
+  opacity: 0;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+}
+footer.is-visible {
+  opacity: 1;
+}
+footer p {
+  font-family: "Poppins-Medium", sans-serif;
+  font-size: 20px;
+  color: #e5e5e5;
+}
+
+#stars-group-1 {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  opacity: 0;
+  box-shadow: 1408px 1531px #fff, 774px 258px #fff, 364px 498px #fff, 1447px 1468px #fff, 436px 16px #fff, 306px 125px #fff, 1252px 1602px #fff, 339px 1205px #fff, 1387px 602px #fff, 1062px 1034px #fff, 1045px 1738px #fff, 695px 506px #fff, 768px 253px #fff, 1563px 387px #fff, 1294px 1008px #fff, 515px 1361px #fff, 1112px 59px #fff, 1246px 1210px #fff, 513px 878px #fff, 790px 1068px #fff, 657px 1554px #fff, 46px 473px #fff, 1461px 856px #fff, 1288px 181px #fff, 1644px 529px #fff, 1069px 947px #fff, 1757px 863px #fff, 638px 823px #fff, 394px 867px #fff, 198px 1050px #fff, 1461px 100px #fff, 483px 179px #fff, 1433px 935px #fff, 896px 316px #fff, 388px 650px #fff, 500px 1565px #fff, 1604px 629px #fff, 553px 1668px #fff, 398px 499px #fff, 1562px 1750px #fff, 798px 937px #fff, 612px 393px #fff, 1530px 709px #fff, 70px 478px #fff, 165px 1018px #fff, 571px 288px #fff, 1617px 221px #fff, 1173px 590px #fff, 1119px 1597px #fff, 1653px 703px #fff, 183px 972px #fff, 160px 1220px #fff, 930px 1135px #fff, 360px 6px #fff, 105px 401px #fff, 836px 474px #fff, 666px 1233px #fff, 315px 1685px #fff, 1769px 795px #fff, 1567px 39px #fff, 981px 81px #fff, 133px 62px #fff, 1351px 702px #fff, 1199px 1623px #fff, 1011px 1035px #fff, 16px 395px #fff, 1460px 199px #fff, 1217px 570px #fff, 843px 1401px #fff, 1094px 1190px #fff, 227px 1521px #fff, 1750px 1439px #fff, 297px 971px #fff, 1580px 1413px #fff, 888px 1176px #fff, 1131px 1108px #fff, 1740px 1525px #fff, 840px 712px #fff, 545px 1150px #fff, 332px 1440px #fff, 1739px 825px #fff, 1684px 382px #fff, 604px 83px #fff, 1254px 1407px #fff, 1736px 359px #fff, 42px 103px #fff, 524px 1450px #fff, 617px 673px #fff, 780px 132px #fff, 792px 23px #fff, 1520px 542px #fff, 826px 209px #fff, 180px 1619px #fff, 1179px 458px #fff, 808px 1232px #fff, 1321px 1050px #fff, 1341px 289px #fff, 1537px 494px #fff, 193px 638px #fff, 269px 1695px #fff, 1518px 50px #fff, 1174px 919px #fff, 516px 1080px #fff, 1597px 47px #fff, 495px 1457px #fff, 1392px 975px #fff, 1549px 650px #fff, 464px 734px #fff, 1039px 957px #fff, 315px 817px #fff, 293px 666px #fff, 501px 1260px #fff, 486px 633px #fff, 688px 1430px #fff, 1483px 652px #fff, 1336px 1574px #fff, 806px 495px #fff, 1618px 1196px #fff, 375px 73px #fff, 1245px 1527px #fff, 1735px 869px #fff, 1646px 83px #fff, 344px 1139px #fff, 1441px 1039px #fff, 1400px 471px #fff, 431px 907px #fff, 1454px 1187px #fff, 615px 506px #fff, 1768px 1081px #fff, 26px 1418px #fff, 1703px 346px #fff, 1563px 730px #fff, 1088px 747px #fff, 1355px 1375px #fff, 55px 159px #fff, 1409px 1603px #fff, 302px 1679px #fff, 1387px 401px #fff, 630px 1122px #fff, 1281px 278px #fff, 1176px 13px #fff, 771px 110px #fff, 974px 1594px #fff, 1069px 780px #fff, 1085px 1664px #fff, 927px 1365px #fff, 1470px 1412px #fff, 1074px 1201px #fff, 1338px 611px #fff, 661px 202px #fff, 367px 522px #fff, 1120px 1228px #fff, 686px 1266px #fff, 886px 867px #fff, 1545px 395px #fff, 656px 646px #fff, 923px 527px #fff, 6px 1049px #fff, 1455px 683px #fff, 1583px 1120px #fff, 448px 734px #fff, 548px 107px #fff, 759px 1143px #fff, 1436px 1355px #fff, 1190px 543px #fff, 750px 1161px #fff, 225px 1369px #fff, 98px 1446px #fff, 98px 1220px #fff, 72px 1194px #fff, 1451px 896px #fff, 109px 1359px #fff, 1259px 1153px #fff, 350px 526px #fff, 1438px 937px #fff, 1036px 447px #fff, 1580px 673px #fff, 627px 1523px #fff, 818px 957px #fff, 932px 623px #fff, 941px 1020px #fff, 844px 270px #fff, 782px 1282px #fff, 1105px 1627px #fff, 1568px 1561px #fff, 169px 1219px #fff, 147px 55px #fff, 1306px 281px #fff, 1406px 1101px #fff, 1386px 708px #fff, 1171px 484px #fff, 1483px 796px #fff, 1599px 1318px #fff, 208px 1591px #fff, 327px 1512px #fff, 1020px 1283px #fff, 517px 1310px #fff, 334px 1426px #fff, 1594px 289px #fff, 382px 477px #fff;
+  animation-name: glowing-stars;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  animation-delay: 0s;
+}
+
+#stars-group-2 {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  opacity: 0;
+  box-shadow: 678px 1771px #fff, 1128px 1129px #fff, 270px 516px #fff, 1398px 543px #fff, 611px 1788px #fff, 1703px 1289px #fff, 392px 1314px #fff, 760px 1015px #fff, 1091px 1241px #fff, 1768px 1764px #fff, 3px 275px #fff, 866px 1754px #fff, 1520px 1577px #fff, 1376px 1756px #fff, 1695px 553px #fff, 703px 1221px #fff, 1239px 1320px #fff, 992px 745px #fff, 759px 1004px #fff, 1483px 1206px #fff, 125px 621px #fff, 1785px 681px #fff, 1015px 1690px #fff, 1779px 67px #fff, 1558px 1701px #fff, 1556px 1616px #fff, 901px 1779px #fff, 207px 958px #fff, 590px 1108px #fff, 916px 1604px #fff, 614px 1624px #fff, 918px 675px #fff, 596px 1256px #fff, 1309px 65px #fff, 1201px 126px #fff, 1312px 1720px #fff, 116px 1271px #fff, 267px 553px #fff, 1759px 252px #fff, 1296px 1547px #fff, 1054px 355px #fff, 296px 1260px #fff, 501px 925px #fff, 1167px 1656px #fff, 564px 1413px #fff, 1798px 1040px #fff, 819px 268px #fff, 1700px 558px #fff, 1598px 462px #fff, 380px 500px #fff, 561px 747px #fff, 71px 1266px #fff, 938px 303px #fff, 1244px 1052px #fff, 1435px 48px #fff, 552px 1720px #fff, 1234px 1549px #fff, 909px 33px #fff, 1365px 150px #fff, 1064px 774px #fff, 1350px 29px #fff, 818px 812px #fff, 293px 1290px #fff, 819px 1778px #fff, 462px 643px #fff, 1663px 374px #fff, 227px 340px #fff, 556px 1775px #fff, 113px 573px #fff, 20px 978px #fff, 1781px 242px #fff, 720px 1061px #fff, 1679px 220px #fff, 825px 793px #fff, 354px 117px #fff, 260px 914px #fff, 1475px 200px #fff, 999px 319px #fff, 1521px 1626px #fff, 39px 1087px #fff, 1577px 932px #fff, 559px 807px #fff, 1241px 1464px #fff, 475px 1407px #fff, 1043px 346px #fff, 1564px 525px #fff, 757px 106px #fff, 261px 715px #fff, 256px 740px #fff, 1335px 356px #fff, 1647px 1071px #fff, 1132px 498px #fff, 95px 1484px #fff, 1561px 814px #fff, 519px 552px #fff, 1706px 1586px #fff, 515px 1015px #fff, 1001px 60px #fff, 406px 1223px #fff, 1631px 896px #fff, 1651px 1094px #fff, 151px 158px #fff, 1644px 582px #fff, 1044px 952px #fff, 700px 152px #fff, 1620px 1146px #fff, 834px 708px #fff, 1709px 1682px #fff, 999px 1142px #fff, 997px 996px #fff, 1459px 1116px #fff, 117px 1277px #fff, 508px 1262px #fff, 826px 552px #fff, 1678px 802px #fff, 1199px 455px #fff, 455px 851px #fff, 1399px 1722px #fff, 681px 192px #fff, 1260px 889px #fff, 71px 1353px #fff, 1149px 476px #fff, 128px 1409px #fff, 160px 1744px #fff, 544px 956px #fff, 1349px 656px #fff, 1512px 1088px #fff, 1779px 384px #fff, 10px 1496px #fff, 1354px 287px #fff, 897px 1367px #fff, 585px 420px #fff, 87px 212px #fff, 520px 204px #fff, 222px 1324px #fff, 1198px 232px #fff, 1396px 121px #fff, 1551px 477px #fff, 614px 363px #fff, 1232px 1715px #fff, 1598px 805px #fff, 100px 1258px #fff, 1482px 1204px #fff, 1750px 1642px #fff, 1389px 734px #fff, 717px 1424px #fff, 1354px 643px #fff, 291px 1566px #fff, 843px 1098px #fff, 237px 836px #fff, 1374px 632px #fff, 276px 1292px #fff, 1389px 71px #fff, 1062px 838px #fff, 1663px 1132px #fff, 1191px 443px #fff, 685px 1173px #fff, 1526px 1539px #fff, 554px 514px #fff, 1245px 680px #fff, 1365px 984px #fff, 1252px 51px #fff, 1613px 1280px #fff, 692px 1599px #fff, 1327px 19px #fff, 623px 1201px #fff, 1422px 1513px #fff, 1174px 1189px #fff, 1301px 211px #fff, 383px 914px #fff, 567px 1383px #fff, 720px 1750px #fff, 589px 722px #fff, 1411px 1391px #fff, 742px 539px #fff, 1575px 507px #fff, 1026px 331px #fff, 1445px 1644px #fff, 706px 695px #fff, 1461px 57px #fff, 777px 36px #fff, 650px 1023px #fff, 218px 1759px #fff, 817px 872px #fff, 996px 172px #fff, 859px 1530px #fff, 258px 1772px #fff, 12px 67px #fff, 138px 1317px #fff, 895px 604px #fff, 692px 717px #fff, 307px 963px #fff, 141px 500px #fff, 498px 1381px #fff, 498px 1334px #fff, 1691px 47px #fff, 1235px 1651px #fff, 362px 737px #fff, 224px 363px #fff, 1430px 711px #fff;
+  animation-name: glowing-stars;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  animation-delay: 0.1s;
+}
+
+#stars-group-3 {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  opacity: 0;
+  box-shadow: 784px 432px #fff, 1268px 826px #fff, 796px 1344px #fff, 1702px 1238px #fff, 213px 1321px #fff, 334px 302px #fff, 1392px 476px #fff, 1162px 1682px #fff, 1204px 301px #fff, 420px 1441px #fff, 1038px 1424px #fff, 1671px 1322px #fff, 992px 1707px #fff, 1422px 869px #fff, 1685px 975px #fff, 1309px 1472px #fff, 554px 1259px #fff, 1168px 512px #fff, 1354px 730px #fff, 1400px 1160px #fff, 809px 274px #fff, 1254px 1772px #fff, 1782px 1788px #fff, 669px 1491px #fff, 262px 871px #fff, 777px 1406px #fff, 314px 1380px #fff, 1766px 943px #fff, 663px 1095px #fff, 1473px 181px #fff, 1341px 648px #fff, 588px 1117px #fff, 1300px 247px #fff, 778px 148px #fff, 412px 1064px #fff, 953px 899px #fff, 1448px 1791px #fff, 579px 1370px #fff, 95px 173px #fff, 1536px 1538px #fff, 263px 1387px #fff, 938px 1497px #fff, 1379px 1412px #fff, 712px 954px #fff, 590px 409px #fff, 1472px 631px #fff, 163px 1235px #fff, 24px 35px #fff, 494px 703px #fff, 412px 616px #fff, 1247px 1065px #fff, 680px 391px #fff, 568px 438px #fff, 369px 893px #fff, 400px 1034px #fff, 1195px 902px #fff, 364px 771px #fff, 465px 117px #fff, 567px 730px #fff, 599px 332px #fff, 653px 1234px #fff, 1407px 646px #fff, 888px 704px #fff, 1442px 726px #fff, 1595px 1767px #fff, 404px 969px #fff, 1525px 1100px #fff, 779px 275px #fff, 868px 131px #fff, 1108px 1011px #fff, 1628px 453px #fff, 1648px 470px #fff, 1367px 1449px #fff, 579px 533px #fff, 986px 1122px #fff, 151px 1782px #fff, 1206px 894px #fff, 1245px 384px #fff, 1522px 823px #fff, 1618px 1534px #fff, 1497px 181px #fff, 191px 1744px #fff, 528px 404px #fff, 253px 1416px #fff, 695px 1748px #fff, 326px 263px #fff, 1739px 928px #fff, 1182px 235px #fff, 1711px 1277px #fff, 71px 1784px #fff, 97px 1521px #fff, 386px 1252px #fff, 812px 315px #fff, 730px 771px #fff, 1240px 113px #fff, 889px 856px #fff, 1209px 738px #fff, 4px 538px #fff, 1586px 1790px #fff, 601px 1689px #fff, 564px 13px #fff, 1320px 588px #fff, 516px 438px #fff, 1405px 387px #fff, 470px 1513px #fff, 576px 540px #fff, 955px 1006px #fff, 486px 732px #fff, 1089px 766px #fff, 98px 1009px #fff, 687px 586px #fff, 853px 959px #fff, 1232px 1681px #fff, 912px 988px #fff, 993px 1381px #fff, 1452px 1220px #fff, 750px 941px #fff, 1774px 339px #fff, 192px 1544px #fff, 608px 99px #fff, 128px 1287px #fff, 1194px 1341px #fff, 426px 538px #fff, 1311px 866px #fff, 1198px 616px #fff, 480px 1482px #fff, 240px 805px #fff, 887px 911px #fff, 588px 695px #fff, 421px 954px #fff, 739px 1385px #fff, 1400px 345px #fff, 1333px 331px #fff, 307px 733px #fff, 107px 219px #fff, 98px 64px #fff, 1002px 1800px #fff, 203px 1234px #fff, 939px 1316px #fff, 946px 1419px #fff, 442px 404px #fff, 1044px 587px #fff, 148px 1148px #fff, 1640px 879px #fff, 1534px 1453px #fff, 1470px 940px #fff, 716px 75px #fff, 350px 1641px #fff, 1749px 1047px #fff, 741px 1269px #fff, 739px 1422px #fff, 1478px 1767px #fff, 648px 1164px #fff, 1581px 1637px #fff, 167px 822px #fff, 1706px 1020px #fff, 1367px 564px #fff, 1456px 1286px #fff, 1235px 659px #fff, 1267px 1296px #fff, 792px 598px #fff, 46px 1691px #fff, 1409px 686px #fff, 126px 1709px #fff, 1354px 65px #fff, 1311px 671px #fff, 1326px 461px #fff, 1259px 1511px #fff, 309px 1798px #fff, 426px 1564px #fff, 759px 460px #fff, 764px 161px #fff, 421px 1519px #fff, 419px 1432px #fff, 59px 1071px #fff, 427px 1432px #fff, 1053px 961px #fff, 981px 1160px #fff, 626px 75px #fff, 121px 794px #fff, 107px 995px #fff, 1697px 1139px #fff, 1506px 1675px #fff, 652px 1566px #fff, 1675px 1451px #fff, 1716px 1085px #fff, 1389px 987px #fff, 1405px 1670px #fff, 91px 534px #fff, 303px 1423px #fff, 1113px 1107px #fff, 187px 1566px #fff, 340px 1039px #fff, 1765px 255px #fff, 748px 1800px #fff, 420px 1710px #fff, 52px 1482px #fff, 576px 227px #fff, 716px 197px #fff, 259px 1458px #fff;
+  animation-name: glowing-stars;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  animation-delay: 0.2s;
+}
+
+#stars-group-4 {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  opacity: 0;
+  box-shadow: 376px 1510px #fff, 1333px 1689px #fff, 262px 1426px #fff, 1323px 1333px #fff, 1765px 1734px #fff, 1740px 218px #fff, 78px 42px #fff, 1513px 1645px #fff, 245px 464px #fff, 652px 1029px #fff, 963px 1737px #fff, 1413px 1762px #fff, 877px 754px #fff, 1409px 1306px #fff, 622px 152px #fff, 933px 1600px #fff, 1455px 1100px #fff, 1708px 926px #fff, 1241px 1428px #fff, 1594px 604px #fff, 279px 523px #fff, 501px 131px #fff, 1104px 582px #fff, 793px 1502px #fff, 840px 1258px #fff, 1353px 1422px #fff, 681px 586px #fff, 471px 825px #fff, 1072px 695px #fff, 418px 1356px #fff, 658px 522px #fff, 134px 734px #fff, 654px 1102px #fff, 232px 839px #fff, 1743px 660px #fff, 996px 507px #fff, 1344px 799px #fff, 1520px 182px #fff, 1744px 1690px #fff, 1390px 721px #fff, 1674px 31px #fff, 954px 100px #fff, 1795px 1534px #fff, 1423px 1720px #fff, 442px 935px #fff, 1752px 268px #fff, 256px 310px #fff, 462px 1634px #fff, 89px 1243px #fff, 398px 488px #fff, 890px 133px #fff, 499px 608px #fff, 28px 1441px #fff, 961px 18px #fff, 592px 704px #fff, 1016px 439px #fff, 359px 314px #fff, 559px 260px #fff, 1631px 1231px #fff, 1297px 1110px #fff, 311px 1111px #fff, 1330px 592px #fff, 1641px 1157px #fff, 1640px 1793px #fff, 808px 506px #fff, 844px 1372px #fff, 952px 863px #fff, 822px 397px #fff, 1101px 579px #fff, 85px 1120px #fff, 419px 1131px #fff, 18px 966px #fff, 1407px 999px #fff, 1742px 331px #fff, 389px 1156px #fff, 1657px 1114px #fff, 1693px 1510px #fff, 477px 1420px #fff, 1183px 161px #fff, 441px 686px #fff, 1673px 983px #fff, 1148px 757px #fff, 212px 1733px #fff, 1114px 174px #fff, 238px 595px #fff, 1025px 428px #fff, 1719px 1159px #fff, 974px 85px #fff, 361px 600px #fff, 569px 1339px #fff, 453px 508px #fff, 26px 785px #fff, 386px 80px #fff, 430px 301px #fff, 1023px 269px #fff, 769px 677px #fff, 798px 22px #fff, 953px 474px #fff, 676px 962px #fff, 136px 1202px #fff, 23px 1274px #fff, 19px 470px #fff, 1382px 1490px #fff, 953px 916px #fff, 1460px 93px #fff, 1316px 1291px #fff, 1072px 1539px #fff, 851px 1284px #fff, 1780px 1106px #fff, 176px 1404px #fff, 330px 1571px #fff, 985px 1616px #fff, 955px 1442px #fff, 1029px 1702px #fff, 1269px 1673px #fff, 1760px 1396px #fff, 646px 736px #fff, 396px 1770px #fff, 1481px 913px #fff, 1661px 40px #fff, 1658px 387px #fff, 1634px 173px #fff, 312px 188px #fff, 779px 1476px #fff, 1557px 1756px #fff, 725px 1153px #fff, 810px 1791px #fff, 2px 1502px #fff, 1655px 1557px #fff, 567px 317px #fff, 252px 1740px #fff, 842px 1702px #fff, 17px 493px #fff, 921px 1408px #fff, 993px 1341px #fff, 1307px 1505px #fff, 1053px 940px #fff, 826px 16px #fff, 498px 708px #fff, 355px 1192px #fff, 921px 14px #fff, 518px 294px #fff, 135px 1673px #fff, 394px 7px #fff, 290px 165px #fff, 1484px 1251px #fff, 964px 667px #fff, 195px 1131px #fff, 752px 381px #fff, 34px 681px #fff, 755px 1014px #fff, 213px 1310px #fff, 1192px 747px #fff, 1124px 902px #fff, 926px 156px #fff, 1540px 74px #fff, 1577px 1637px #fff, 402px 734px #fff, 93px 1559px #fff, 850px 1205px #fff, 616px 1440px #fff, 1658px 396px #fff, 1615px 376px #fff, 1610px 1311px #fff, 860px 1321px #fff, 317px 593px #fff, 1207px 1371px #fff, 159px 189px #fff, 194px 1701px #fff, 1293px 534px #fff, 964px 466px #fff, 680px 484px #fff, 376px 985px #fff, 680px 1798px #fff, 973px 1476px #fff, 1377px 299px #fff, 1303px 148px #fff, 1325px 1071px #fff, 343px 908px #fff, 126px 929px #fff, 652px 36px #fff, 1538px 891px #fff, 42px 886px #fff, 1635px 307px #fff, 131px 34px #fff, 139px 1135px #fff, 308px 1292px #fff, 260px 213px #fff, 215px 790px #fff, 1748px 494px #fff, 264px 608px #fff, 336px 1017px #fff, 546px 1488px #fff, 803px 1177px #fff, 1581px 47px #fff, 1133px 1127px #fff, 1591px 817px #fff, 882px 270px #fff, 366px 1726px #fff, 1245px 17px #fff;
+  animation-name: glowing-stars;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  animation-delay: 0.3s;
+}
+
+#stars-group-5 {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  opacity: 0;
+  box-shadow: 297px 1542px #fff, 422px 1609px #fff, 379px 1612px #fff, 325px 226px #fff, 1293px 1054px #fff, 1199px 1046px #fff, 910px 462px #fff, 443px 1736px #fff, 675px 266px #fff, 700px 1618px #fff, 1052px 1023px #fff, 1460px 1441px #fff, 141px 1234px #fff, 1387px 1146px #fff, 1282px 1504px #fff, 1402px 229px #fff, 1406px 1134px #fff, 408px 1730px #fff, 560px 1597px #fff, 212px 136px #fff, 1341px 1041px #fff, 805px 111px #fff, 1513px 1785px #fff, 1592px 484px #fff, 653px 1132px #fff, 1673px 256px #fff, 1433px 1724px #fff, 454px 518px #fff, 1490px 1655px #fff, 717px 168px #fff, 732px 817px #fff, 227px 586px #fff, 285px 1268px #fff, 1743px 1302px #fff, 1618px 629px #fff, 1444px 777px #fff, 255px 1069px #fff, 972px 855px #fff, 29px 1226px #fff, 1728px 751px #fff, 873px 946px #fff, 735px 113px #fff, 802px 877px #fff, 938px 1662px #fff, 836px 472px #fff, 1358px 1250px #fff, 177px 1119px #fff, 1161px 945px #fff, 772px 1501px #fff, 1626px 1334px #fff, 520px 1120px #fff, 104px 1510px #fff, 752px 1549px #fff, 694px 954px #fff, 1690px 1029px #fff, 1712px 889px #fff, 1653px 116px #fff, 1244px 420px #fff, 1663px 320px #fff, 1207px 1445px #fff, 444px 1384px #fff, 90px 923px #fff, 1749px 1235px #fff, 94px 1743px #fff, 574px 1265px #fff, 712px 1673px #fff, 1518px 135px #fff, 895px 1340px #fff, 271px 1224px #fff, 1744px 1230px #fff, 1384px 1202px #fff, 1074px 819px #fff, 427px 627px #fff, 83px 1280px #fff, 1016px 1180px #fff, 772px 799px #fff, 274px 758px #fff, 273px 1219px #fff, 364px 1565px #fff, 229px 1662px #fff, 470px 620px #fff, 790px 1682px #fff, 1708px 1108px #fff, 782px 1170px #fff, 526px 1079px #fff, 951px 823px #fff, 1581px 987px #fff, 781px 376px #fff, 1476px 568px #fff, 1005px 63px #fff, 1759px 609px #fff, 780px 1494px #fff, 1428px 1692px #fff, 292px 502px #fff, 1211px 1331px #fff, 1419px 409px #fff, 388px 1425px #fff, 921px 1523px #fff, 1275px 170px #fff, 1605px 498px #fff, 1548px 1376px #fff, 620px 1782px #fff, 92px 1384px #fff, 709px 746px #fff, 905px 225px #fff, 1576px 1233px #fff, 524px 1076px #fff, 1404px 108px #fff, 553px 1091px #fff, 1746px 551px #fff, 817px 156px #fff, 202px 301px #fff, 127px 363px #fff, 1249px 581px #fff, 322px 828px #fff, 427px 1334px #fff, 1555px 1295px #fff, 356px 1520px #fff, 1594px 1373px #fff, 1458px 221px #fff, 404px 227px #fff, 264px 931px #fff, 1783px 250px #fff, 1435px 1257px #fff, 131px 538px #fff, 1321px 1677px #fff, 1520px 1184px #fff, 244px 1035px #fff, 1405px 722px #fff, 1443px 1161px #fff, 392px 74px #fff, 518px 1625px #fff, 1301px 10px #fff, 1646px 105px #fff, 387px 1555px #fff, 263px 950px #fff, 1055px 465px #fff, 1738px 465px #fff, 869px 775px #fff, 821px 61px #fff, 1378px 892px #fff, 1208px 705px #fff, 1041px 539px #fff, 1139px 1447px #fff, 1354px 1230px #fff, 1748px 133px #fff, 779px 265px #fff, 552px 1625px #fff, 1601px 308px #fff, 636px 942px #fff, 915px 1748px #fff, 1110px 440px #fff, 1095px 614px #fff, 1617px 624px #fff, 1197px 819px #fff, 147px 1202px #fff, 1435px 593px #fff, 1200px 290px #fff, 708px 1502px #fff, 1433px 259px #fff, 501px 1548px #fff, 737px 1338px #fff, 891px 760px #fff, 1121px 126px #fff, 1035px 999px #fff, 582px 1326px #fff, 461px 1243px #fff, 1712px 280px #fff, 1725px 1692px #fff, 294px 774px #fff, 606px 1396px #fff, 650px 916px #fff, 864px 1043px #fff, 993px 561px #fff, 6px 280px #fff, 1153px 465px #fff, 516px 1697px #fff, 521px 1355px #fff, 1758px 702px #fff, 1532px 1535px #fff, 1323px 964px #fff, 1481px 688px #fff, 1173px 645px #fff, 131px 1314px #fff, 474px 1676px #fff, 1390px 622px #fff, 1321px 602px #fff, 1538px 1571px #fff, 1275px 1609px #fff, 315px 1041px #fff, 1391px 1783px #fff, 584px 1643px #fff, 914px 1618px #fff, 1435px 370px #fff, 1020px 1467px #fff, 848px 84px #fff, 921px 1496px #fff, 777px 1655px #fff, 15px 583px #fff, 315px 1056px #fff;
+  animation-name: glowing-stars;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  animation-delay: 0.4s;
+}
+
+#stars-group-6 {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  opacity: 0;
+  box-shadow: 38px 1667px #fff, 703px 32px #fff, 504px 1464px #fff, 1219px 659px #fff, 270px 653px #fff, 946px 832px #fff, 1758px 1695px #fff, 1393px 535px #fff, 962px 1317px #fff, 320px 402px #fff, 204px 1205px #fff, 1750px 1739px #fff, 1455px 1772px #fff, 302px 236px #fff, 1305px 586px #fff, 1388px 138px #fff, 345px 1526px #fff, 1628px 77px #fff, 1059px 701px #fff, 552px 57px #fff, 1748px 1170px #fff, 1340px 241px #fff, 1468px 1706px #fff, 958px 102px #fff, 1252px 1730px #fff, 118px 1234px #fff, 351px 1252px #fff, 644px 1272px #fff, 455px 277px #fff, 393px 766px #fff, 425px 546px #fff, 1439px 1427px #fff, 222px 1581px #fff, 1563px 613px #fff, 730px 417px #fff, 1501px 737px #fff, 1245px 1145px #fff, 413px 342px #fff, 1289px 248px #fff, 85px 972px #fff, 1558px 962px #fff, 642px 437px #fff, 1168px 1631px #fff, 927px 735px #fff, 433px 420px #fff, 372px 365px #fff, 339px 1480px #fff, 929px 1368px #fff, 475px 1221px #fff, 743px 833px #fff, 378px 702px #fff, 1661px 1490px #fff, 560px 1786px #fff, 125px 972px #fff, 1112px 98px #fff, 35px 1140px #fff, 1242px 1406px #fff, 702px 480px #fff, 1504px 217px #fff, 1181px 848px #fff, 231px 936px #fff, 268px 1053px #fff, 479px 265px #fff, 1716px 1388px #fff, 585px 702px #fff, 602px 474px #fff, 766px 338px #fff, 442px 1682px #fff, 616px 1672px #fff, 1125px 78px #fff, 1699px 1726px #fff, 716px 713px #fff, 1491px 1742px #fff, 339px 685px #fff, 1303px 1054px #fff, 235px 193px #fff, 482px 527px #fff, 1470px 294px #fff, 473px 1080px #fff, 1524px 817px #fff, 296px 816px #fff, 477px 726px #fff, 425px 1143px #fff, 1126px 1139px #fff, 39px 574px #fff, 421px 1685px #fff, 300px 284px #fff, 1724px 23px #fff, 646px 851px #fff, 659px 39px #fff, 953px 1243px #fff, 91px 1575px #fff, 505px 164px #fff, 1597px 1042px #fff, 231px 645px #fff, 910px 786px #fff, 614px 1244px #fff, 1260px 1383px #fff, 964px 1555px #fff, 1074px 203px #fff, 1059px 314px #fff, 1243px 133px #fff, 741px 125px #fff, 1699px 49px #fff, 723px 216px #fff, 69px 164px #fff, 81px 492px #fff, 393px 559px #fff, 1656px 378px #fff, 1240px 493px #fff, 1735px 1557px #fff, 359px 1662px #fff, 1251px 719px #fff, 84px 1275px #fff, 1158px 1610px #fff, 554px 1570px #fff, 761px 905px #fff, 99px 417px #fff, 492px 475px #fff, 993px 1047px #fff, 1098px 361px #fff, 153px 296px #fff, 975px 86px #fff, 1554px 1712px #fff, 380px 365px #fff, 271px 337px #fff, 1463px 1100px #fff, 872px 1271px #fff, 716px 1223px #fff, 119px 374px #fff, 669px 1561px #fff, 948px 214px #fff, 1365px 373px #fff, 243px 994px #fff, 503px 1572px #fff, 1614px 1772px #fff, 926px 15px #fff, 381px 340px #fff, 187px 1201px #fff, 676px 1232px #fff, 954px 952px #fff, 1213px 1534px #fff, 7px 710px #fff, 1187px 1471px #fff, 901px 1380px #fff, 612px 375px #fff, 238px 1057px #fff, 1230px 1672px #fff, 79px 1170px #fff, 1297px 1620px #fff, 154px 1639px #fff, 401px 1526px #fff, 457px 740px #fff, 1497px 1399px #fff, 417px 608px #fff, 410px 931px #fff, 1249px 582px #fff, 1761px 164px #fff, 650px 239px #fff, 1225px 85px #fff, 566px 825px #fff, 1729px 1285px #fff, 1268px 221px #fff, 1021px 41px #fff, 632px 726px #fff, 741px 1734px #fff, 1731px 24px #fff, 37px 700px #fff, 1406px 526px #fff, 1558px 910px #fff, 617px 1753px #fff, 1756px 1068px #fff, 1789px 1175px #fff, 967px 748px #fff, 139px 471px #fff, 712px 1695px #fff, 1247px 636px #fff, 1129px 450px #fff, 1373px 345px #fff, 332px 1116px #fff, 187px 96px #fff, 1149px 342px #fff, 608px 1276px #fff, 861px 89px #fff, 1459px 1656px #fff, 56px 965px #fff, 351px 576px #fff, 1727px 366px #fff, 281px 379px #fff, 914px 640px #fff, 854px 1386px #fff, 645px 224px #fff, 1264px 1054px #fff, 910px 438px #fff, 1015px 732px #fff, 1070px 559px #fff, 988px 1771px #fff, 1322px 1438px #fff, 81px 261px #fff, 548px 565px #fff;
+  animation-name: glowing-stars;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  animation-delay: 0.5s;
+}
+
+@keyframes glowing-stars {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.sticky-carousel {
+  position: absolute;
+  left: 50%;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  pointer-events: auto;
+  z-index: 2;
+}
+
+.carousel {
+  z-index: 1;
+  height: 300px;
+  width: 100%;
+  top: 70vh;
+}
+.carousel .carousel-item {
+  width: 376px;
+  height: 280px;
+  background-color: white;
+  border-radius: 20px;
+  border: 1px solid #c49a67;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  visibility: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 1 !important;
+}
+.carousel .carousel-item::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 20px;
+}
+.carousel i {
+  width: 131px;
+  height: 96px;
+  border-radius: 7px;
+  background-image: url(../assets/imgs/btn.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  z-index: 1;
+  margin: 32px 0 0;
+}
+.carousel h2 {
+  color: white;
+  font-size: 30px;
+  font-family: "Poppins-Regular", sans-serif;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 0 10px;
+}
+
+.video-popup {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 9999;
+  transition: opacity 0.3s ease;
+}
+
+.video-popup.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.video-popup video {
+  width: 80%;
+  height: auto;
+  max-height: 80vh;
+}
+
+.popup-close,
+.popup-prev,
+.popup-next {
+  position: absolute;
+  background: none;
+  color: #fff;
+  font-size: 40px;
+  border: none;
+  cursor: pointer;
+}
+
+.popup-close {
+  top: 20px;
+  right: 30px;
+}
+
+.popup-prev {
+  left: 30px;
+}
+
+.popup-next {
+  right: 30px;
+}/*# sourceMappingURL=main__style.css.map */

@@ -1,0 +1,488 @@
+@media all and (max-width: 1600px) {
+  .sun-box {
+    width: 180px;
+    height: 180px;
+  }
+  section .intro-section {
+    padding: 45px 0 440px;
+  }
+  section .intro-section h1 {
+    font-size: 90px;
+  }
+  section .intro-section .text {
+    font-size: 22px;
+    margin: 27px 0 36px;
+  }
+  section .intro-section .note {
+    font-size: 30px;
+  }
+  section .intro-section .sun-rays {
+    top: 138px;
+  }
+  section .section {
+    padding: 193px 0 120px;
+  }
+  section .section h3 span {
+    font-size: 40px;
+  }
+  section .section .text {
+    font-size: 22px;
+    max-width: 580px;
+  }
+  section .section img {
+    max-width: 580px;
+  }
+  section .section .arrow-container {
+    margin: -30px 0 30px;
+  }
+  section.sticky-section h3 {
+    font-size: 50px;
+  }
+  section.book-section p {
+    font-size: 16px;
+  }
+  section.book-section button {
+    width: 222px;
+    font-size: 16px;
+    padding: 11px 0px;
+    margin-top: 28px;
+  }
+  section.book-section .open-form {
+    font-size: 16px;
+    padding: 11px 0px;
+  }
+  section.book-section .clm {
+    width: 80%;
+  }
+  section.book-section img.girl-img {
+    max-width: 280px;
+  }
+  .carousel h2 {
+    font-size: 23px;
+  }
+  .carousel i {
+    width: 83px;
+    height: 62px;
+  }
+  .carousel .carousel-item {
+    width: 306px;
+    height: 229px;
+  }
+  .carousel .wave-text span {
+    font-size: 3rem;
+  }
+}
+@media all and (max-width: 1440px) {
+  section .about-section img {
+    max-width: 500px;
+  }
+  section .about-section .row {
+    gap: 90px;
+  }
+  section .about-section .text {
+    font-size: 20px;
+    max-width: 500px;
+  }
+  section .about-section ul {
+    gap: 25px;
+  }
+  section .about-section ul a {
+    font-size: 24px;
+  }
+  section.book-section img.girl-img {
+    max-width: 230px;
+  }
+  section.sticky-section .animated-sun-box .note {
+    margin: 18px 0 -12px;
+    font-size: 15px;
+  }
+  section.sticky-section h3 {
+    font-size: 37px;
+  }
+  .carousel {
+    height: 200px;
+  }
+  .carousel i {
+    width: 83px;
+    height: 62px;
+  }
+  .carousel .carousel-item {
+    width: 280px;
+    height: 185px;
+  }
+}
+@media all and (max-width: 1366px) {
+  section.book-section .border-box {
+    padding: 28px;
+  }
+  section.book-section img.sun-img {
+    max-width: 29%;
+  }
+  section.book-section .wave-text span {
+    font-size: 3rem;
+  }
+  section .intro-section h1 {
+    font-size: 90px;
+  }
+  section .section {
+    padding: 161px 0 52px;
+  }
+  section .section .row {
+    gap: 100px;
+  }
+  section .section .text {
+    font-size: 21px;
+    max-width: 500px;
+  }
+  section .section img {
+    max-width: 500px;
+  }
+}
+@media all and (max-width: 1280px) {
+  section .section .row {
+    gap: 70px;
+  }
+  section .section img {
+    max-width: 400px;
+  }
+  section .section .text {
+    font-size: 20px;
+    max-width: 400px;
+  }
+  section.book-section p {
+    font-size: 14px;
+  }
+  section.book-section button {
+    font-size: 14px;
+  }
+  section.book-section .open-form {
+    font-size: 14px;
+  }
+  .carousel {
+    height: 140px;
+  }
+  .carousel h2 {
+    font-size: 19px;
+  }
+  .carousel i {
+    width: 52px;
+    height: 39px;
+  }
+  .carousel .carousel-item {
+    width: 220px;
+    height: 140px;
+  }
+}
+@media all and (max-width: 1024px) {
+  section .turn-video-section .btn {
+    width: 290px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+  }
+  section .intro-section .row {
+    margin: 50px 0 0;
+    gap: 70px;
+  }
+  section .intro-section h1 {
+    font-size: 64px;
+  }
+  section .intro-section .text {
+    font-size: 20px;
+  }
+  section .intro-section .note {
+    font-size: 26px;
+  }
+  section .section {
+    margin: -356px 0 0;
+  }
+  section .about-section .row {
+    gap: 0;
+  }
+  section .about-section .row:first-of-type {
+    flex-direction: column-reverse;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+  }
+  section.book-section img.sun-img {
+    max-width: 42%;
+  }
+  .book {
+    width: 41vw;
+    height: 72vh;
+  }
+  .carousel {
+    height: 200px;
+  }
+  .carousel .carousel-item {
+    height: 200px;
+  }
+}
+@media all and (max-width: 768px) {
+  .sun-box {
+    width: 120px;
+    height: 120px;
+  }
+  .content {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  section .intro-section {
+    padding: 45px 0 382px;
+  }
+  section .intro-section .row {
+    gap: 0;
+    align-items: flex-start;
+  }
+  section .intro-section .sun-rays {
+    top: 104px;
+  }
+  section .intro-section .clm:nth-child(2) {
+    margin: 0 0 0 -57px;
+  }
+  section .intro-section .note {
+    font-size: 18px;
+  }
+  section .intro-section .text {
+    font-size: 15px;
+  }
+  section .intro-section h1 {
+    font-size: 39px;
+  }
+  section .intro-section h1.mobile {
+    display: block;
+  }
+  section .intro-section h1.desctop {
+    display: none;
+  }
+  section .intro-section h1.h1-right {
+    margin: 0 0 0;
+  }
+  section .section {
+    padding: 100px 0 30px;
+  }
+  section .section .arrow-container {
+    margin: -47px 0 64px;
+    width: 60px;
+    height: 41px;
+  }
+  section .section .arrow-container .chevron {
+    width: 50px;
+    height: 19px;
+  }
+  section .section h3 span {
+    font-size: 23px;
+  }
+  section .section .row {
+    flex-direction: column-reverse;
+    gap: 30px;
+  }
+  section .section .clm .row {
+    flex-direction: column;
+  }
+  section .about-section {
+    padding: 60px 0 60px;
+  }
+  section .about-section h1 {
+    font-size: 40px;
+    margin: 0 0 70px;
+  }
+  section .about-section .text {
+    font-size: 16px;
+    max-width: 90%;
+  }
+  section .about-section img {
+    max-width: 75%;
+  }
+  section .about-section .girl {
+    max-width: 75%;
+    margin: 0 auto -42px;
+  }
+  section .about-section .girl img {
+    margin: 0 auto;
+  }
+  section .about-section ul {
+    gap: 16px;
+    margin: 100px auto 0;
+  }
+  section .about-section ul a {
+    font-size: 16px;
+  }
+  section .about-section ul i {
+    width: 24px;
+    height: 24px;
+    margin: 0 20px 0 0;
+    border-radius: 6px;
+    background-size: 11px;
+  }
+  section .about-section .clm .row {
+    flex-direction: column;
+  }
+  section .about-section .clm .row:first-of-type {
+    flex-direction: column-reverse;
+  }
+  section.sticky-section h3 {
+    font-size: 34px;
+  }
+  section.book-section .clm {
+    width: 90%;
+  }
+  section.book-section .border-box {
+    padding: 18px 13px;
+  }
+  section.book-section .open-form {
+    border-radius: 26px;
+  }
+  section.book-section img {
+    max-width: 90%;
+  }
+  section.book-section button {
+    width: 95%;
+  }
+  .carousel {
+    width: 90%;
+    height: 200px;
+  }
+  .book {
+    width: 50vw;
+  }
+  .page__half {
+    padding: 38px 0;
+  }
+  .book__cover--front .page__half--back {
+    padding-left: 24px;
+  }
+  footer {
+    padding: 25px 0;
+  }
+  footer p {
+    font-size: 12px;
+  }
+}
+@media all and (max-width: 480px) {
+  .content {
+    max-width: 90%;
+    margin: 0 auto;
+  }
+  .sun-box {
+    width: 80px;
+    height: 80px;
+  }
+  section .turn-video-section .btn {
+    width: 234px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+  section .intro-section .sun-rays {
+    top: 84px;
+  }
+  section .intro-section .clm:nth-child(2) {
+    display: none;
+  }
+  section .intro-section .text br {
+    display: none;
+  }
+  section .section .content {
+    max-width: 98%;
+  }
+  section .section img {
+    max-width: 90%;
+  }
+  section .section .text {
+    font-size: 13px;
+    max-width: 90%;
+  }
+  section .section .reading-text {
+    margin: 0px auto;
+    width: 90%;
+  }
+  section .section h3 span {
+    font-size: 16px;
+  }
+  section.sticky-section h3 {
+    font-size: 22px;
+  }
+  section.sticky-section .sun-box {
+    width: 70px;
+    height: 70px;
+  }
+  section .about-section {
+    padding: 40px 0 80px;
+  }
+  section .about-section h1 {
+    font-size: 31px;
+    margin: 0px 0 40px;
+  }
+  section .book {
+    width: 100vw;
+    left: 100%;
+  }
+  section .page__half--front {
+    display: none;
+  }
+  section .book__page-mobile {
+    display: flex;
+  }
+}
+@media all and (max-height: 1000px) {
+  .carousel {
+    top: 74vh;
+  }
+}
+@media all and (max-height: 750px) {
+  section.book-section {
+    gap: 20px;
+  }
+}
+@media all and (max-height: 700px) {
+  section.sticky-section .sun-box {
+    width: 90px;
+    height: 90px;
+  }
+  section.book-section img.sun-img {
+    max-width: 38%;
+  }
+  section.book-section .border-box {
+    padding: 23px 30px;
+  }
+  .book {
+    height: 76vh;
+  }
+}
+@media (max-height: 650px) {
+  section.book-section {
+    gap: 7px;
+  }
+  .page__half {
+    padding: 20px 0;
+  }
+  .book__page:not(.book__cover) .page__half {
+    border-radius: 17px;
+  }
+}
+@media (max-height: 649px) {
+  .carousel {
+    top: 80vh;
+  }
+}
+@media (min-height: 1100px) {
+  .book {
+    height: 813px;
+    max-height: 813px;
+  }
+  .carousel {
+    z-index: 1;
+    height: 300px;
+    width: 100%;
+    top: 405px;
+  }
+  section.book-section {
+    justify-content: center;
+  }
+}/*# sourceMappingURL=media.css.map */
