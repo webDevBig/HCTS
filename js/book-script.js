@@ -308,18 +308,6 @@ ScrollTrigger.create({
 
 ScrollTrigger.create({
   trigger: ".book-section",
-  start: "top 10%",
-  end: "bottom bottom",
-  onEnter: () => {
-    document.querySelector(".book-section .sun-box").classList.add("animate-before");
-  },
-  onLeaveBack: () => {
-    document.querySelector(".book-section .sun-box").classList.remove("animate-before");
-  },
-});
-
-ScrollTrigger.create({
-  trigger: ".book-section",
   start: "top 2%",
   end: `+=${totalScroll}%`,
   pin: true,

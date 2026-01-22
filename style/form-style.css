@@ -49,6 +49,7 @@ h1 {
   color: white;
   font-family: "Eczar-Regular", sans-serif;
   font-size: 70px;
+  margin: 0 0 50px;
 }
 
 .transparent-form {
@@ -169,7 +170,7 @@ h3 {
   border-radius: 30px;
   padding: 60px 40px;
   width: 100%;
-  margin: 107px;
+  margin: 107px 0 0;
   display: grid;
   gap: 30px;
 }
@@ -344,13 +345,8 @@ img {
   }
 
   h3 {
-    color: white;
     font-size: 25px;
     width: 100%;
-    font-family: "Poppins-Regular", sans-serif;
-    cursor: default;
-    text-align: center;
-    text-transform: uppercase;
     margin: 0 0 37px;
   }
 
@@ -361,52 +357,74 @@ img {
 
   .box form .row {
     height: 72px;
-    background-color: #f4be32;
     padding: 11px 26px;
-    border-radius: 35px;
   }
 
   .box form .row .send-btn {
-    background-color: #191919;
-    color: #f4be32;
-    font-family: "Poppins-Regular", sans-serif;
-    font-size: 17px;
-    border: none;
-    width: 131px;
+    font-size: 18px;
+    width: 130px;
     height: 52px;
-    position: absolute;
-    z-index: 1;
-    right: 7px;
-    border-radius: 30px;
   }
 
   .box form .row input {
-    color: #191919;
     font-size: 18px;
     width: calc(100% - 145px);
-    height: 100%;
-    font-family: "Poppins-Regular", sans-serif;
-    border: none;
-    background-color: transparent;
   }
   .box label {
-    color: black;
-    font-family: "Poppins-Regular", sans-serif;
     font-size: 12px;
   }
   .submit-btn {
-    width: 100%;
-    background-color: #191919;
-    border: none;
-    cursor: pointer;
-    color: #f4be32;
-    font-family: "Poppins-Regular", sans-serif;
     font-size: 16px;
-    border-radius: 35px;
     height: 55px;
     margin: 30px 0 0;
   }
   img {
     max-width: 150px;
+  }
+  .box input {
+    font-size: 18px;
+    padding: 10px 26px;
+    margin: 3px 0 20px;
+  }
+  .form-group label:before {
+    width: 0px;
+    height: 0px;
+  }
+  .form-group input:checked + label:after {
+    top: 2px;
+    left: 8.5px;
+    width: 4px;
+    height: 10px;
+  }
+}
+@media all and (max-width: 600px) {
+  .content {
+    max-width: 90%;
+  }
+  .form-section {
+    padding: 70px 0;
+  }
+  h1 {
+    font-size: 21px;
+    margin: 0 0 30px;
+  }
+  .transparent-form .question-text,
+  .transparent-form textarea,
+  .yellow-form .question-text,
+  .yellow-form textarea,
+  .box input {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+  .note {
+    font-size: 12px;
+    margin: 30px 0 35px;
+  }
+  h3 {
+    font-size: 16px;
+    margin: 0 0 35px;
+  }
+  .box form label {
+    font-size: 10px;
   }
 }

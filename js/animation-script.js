@@ -1,4 +1,6 @@
 //animation for the sun at the intro section
+
+const mm = gsap.matchMedia();
 gsap.from(".animated-sun-box-full", {
   y: -300,
   opacity: 0,
@@ -377,3 +379,15 @@ document.addEventListener("DOMContentLoaded", initHairStars);
 })();
 
 // **********
+
+// ScrollTrigger.create({
+//   trigger: ".book-section",
+//   start: "top 10%",
+//   end: "bottom bottom",
+//   onEnter: () => {
+//     document.querySelector(".book-section .animated-sun-box-chapters").classList.add("animate-before");
+//   },
+//   onLeaveBack: () => {
+//     document.querySelector(".book-section .animated-sun-box-chapters").classList.remove("animate-before");
+//   },
+// });

@@ -7,9 +7,12 @@
 
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
     <link href="style/matirealize.css" rel="stylesheet" />
+    <!-- <link href="./js/booklet/jquery.booklet.1.1.0.css" type="text/css" rel="stylesheet" media="screen" /> -->
+
     <link href="style/book-style.css" rel="stylesheet" />
     <link href="style/main__style.css" rel="stylesheet" />
     <link href="style/media.css" rel="stylesheet" />
+
     <title>Hair Comes The Sun</title>
 </head>
 
@@ -42,7 +45,7 @@
                 <div class="row">
                     <div class="clm">
                         <h1 class="h1-left desctop">HAIR COMES</h1>
-                        <h1 class="h1-left mobile">HAIR COMES </h1>
+                        <h1 class="h1-left mobile">HAIR COMES</h1>
                         <h1 class="h1-left mobile">THE SUN</h1>
                         <p class="text" data-aos="fade-up">
                             Hairiette isn’t just for children, it’s for the <br />
@@ -70,13 +73,11 @@
                 <div class="row">
                     <p class="text text-left">
                         Hair Comes the Sun expands that world into an immersive storytelling experience, inviting
-                        parents,
-                        caregivers, families, and educators to reconnect with their inner child and create their
-                        own Magic Nation —using imagination as a powerful tool for adult reflection and real
+                        parents, caregivers, families, and educators to reconnect with their inner child and create
+                        their own Magic Nation —using imagination as a powerful tool for adult reflection and real
                         problem-solving. <br /><br />
                         Hair Comes the Sun invites adults to imagine the fullest possibility for themselves — because
-                        when
-                        we do, we quietly become a living example for the children who are always watching.
+                        when we do, we quietly become a living example for the children who are always watching.
                     </p>
                     <img class="img-box img-right" src="./assets/imgs/section3-img1.png" alt="image" loading="lazy" />
                 </div>
@@ -90,13 +91,11 @@
                             loading="lazy" />
                         <p class="text text-right">
                             I’m Tanya, creator of Hairiette of Harlem and Hair Comes the Sun. <br />This experience was
-                            made
-                            for adults — inspired by how deeply children connected with Hairiette. <br /><br />
+                            made for adults — inspired by how deeply children connected with Hairiette. <br /><br />
                             The story unfolds in four chapters: <br />
                             <span>Harlem. Hollywood. Harvard. Hairiette.</span> <br /><br />
                             The final chapters belong to you — where your <br />Magic Nation begins. What becomes
-                            possible
-                            when you connect with your inner child?
+                            possible when you connect with your inner child?
                         </p>
                     </div>
                 </div>
@@ -116,27 +115,38 @@
                 <p class="note">Chapter 1</p>
                 <h3>HARLEM</h3>
             </div>
-            <div class="book">
-                <div class="page book__page book__cover book__cover--front" style="--page-index: 1">
-                    <div class="page__half page__half--front"></div>
-                    <div class="page__half page__half--back">
-                        <div id="stars-group-1"></div>
-                        <div id="stars-group-2"></div>
-                        <div id="stars-group-3"></div>
-                        <div id="stars-group-4"></div>
-                        <div id="stars-group-5"></div>
-                        <div id="stars-group-6"></div>
-                        <div class="clm">
-                            <p>I was born in The Bronx but I was made in Harlem. I grew up in a place thick with art
-                                and
-                                food. Music and history. Culture! It is still all these things and more for me.</p>
-                            <button id="play-chapter1">Listen to the story <i></i></button>
-                            <audio id="audio-chapter1" src="./assets/audio/Harlem.m4a"></audio>
+
+            <div class="container">
+                <div>
+                    <button type="button" class="btn-prev" id="prev_page_button">Previous page</button>
+                    [<span class="page-current">1</span> of <span class="page-total">-</span>]
+                    <button type="button" class="btn-next" id="next_page_button">Next page</button>
+                </div>
+
+                <div>State: <i class="page-state">read</i>, orientation: <i class="page-orientation">landscape</i></div>
+            </div>
+
+            <div class="container">
+                <div class="flip-book" id="demoBookExample">
+                    <div class="page">
+                        <div class="page-content">
+                            <div id="stars-group-1"></div>
+                            <div id="stars-group-2"></div>
+                            <div id="stars-group-3"></div>
+                            <div id="stars-group-4"></div>
+                            <div id="stars-group-5"></div>
+                            <div id="stars-group-6"></div>
+                            <div class="clm">
+                                <p>I was born in The Bronx but I was made in Harlem. I grew up in a place thick with art
+                                    and food. Music and history. Culture! It is still all these things and more for me.
+                                </p>
+                                <button id="play-chapter1">Listen to the story <i></i></button>
+                                <audio id="audio-chapter1" src="./assets/audio/Harlem.m4a"></audio>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="page book__page" style="--page-index: 2">
-                    <div class="page__half page__half--front">
+
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
@@ -145,7 +155,7 @@
                         <div id="stars-group-6"></div>
                         <img src="./assets/imgs/chapter1.png" loading="lazy" alt="image" />
                     </div>
-                    <div class="page__half page__half--back">
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
@@ -156,26 +166,23 @@
                             <p>
                                 Hollywood is a strange and magical place--a metaphorical imagination factory. I
                                 navigated its glitter, its illusions and it's unexpected lessons along the way. This
-                                is
-                                my story...
+                                is my story...
                             </p>
                             <button id="play-chapter2">Listen to the story <i></i></button>
                             <audio id="audio-chapter2-1" src="./assets/audio/Hollywood.m4a"></audio>
                             <audio id="audio-chapter2-2" src="./assets/audio/Hollywood 2.m4a"></audio>
                         </div>
                     </div>
-                </div>
-                <div class="page book__page" style="--page-index: 3">
-                    <div class="page__half page__half--front">
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
                         <div id="stars-group-4"></div>
                         <div id="stars-group-5"></div>
-                        <div id="stars-group-6"></div><img src="./assets/imgs/chapter2.png" loading="lazy"
-                            alt="image" />
+                        <div id="stars-group-6"></div>
+                        <img src="./assets/imgs/chapter2.png" loading="lazy" alt="image" />
                     </div>
-                    <div class="page__half page__half--back">
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
@@ -185,28 +192,24 @@
                         <div class="clm">
                             <p>
                                 A storied school and the only place who has ever said "yes, and..." to my wild ideas
-                                for
-                                the world. I took a train from Hollywood to Cambridge, MA and never left. Then, I
-                                met
-                                Shaun.
-                                We went to the same high school.
+                                for the world. I took a train from Hollywood to Cambridge, MA and never left. Then,
+                                I met
+                                Shaun. We went to the same high school.
                             </p>
                             <button id="play-chapter3">Listen to the story <i></i></button>
                             <audio id="audio-chapter3" src="./assets/audio/Harvard.m4a"></audio>
                         </div>
                     </div>
-                </div>
-                <div class="page book__page" style="--page-index: 4">
-                    <div class="page__half page__half--front">
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
                         <div id="stars-group-4"></div>
                         <div id="stars-group-5"></div>
-                        <div id="stars-group-6"></div><img src="./assets/imgs/chapter3.png" loading="lazy"
-                            alt="image" />
+                        <div id="stars-group-6"></div>
+                        <img src="./assets/imgs/chapter3.png" loading="lazy" alt="image" />
                     </div>
-                    <div class="page__half page__half--back">
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
@@ -216,28 +219,24 @@
                         <div class="clm">
                             <p>
                                 Hairiette is the culmination of all I know to be good and true in the world. One
-                                day, I
-                                asked myself: what would happen if I let my inner child lead? Hairiette reminds me
-                                all
-                                we need
-                                to know in this life, we learned when we were seven.
+                                day, I asked myself: what would happen if I let my inner child lead? Hairiette
+                                reminds me all we
+                                need to know in this life, we learned when we were seven.
                             </p>
                             <button id="play-chapter4">Listen to the story <i></i></button>
                             <audio id="audio-chapter4" src="./assets/audio/Hairiette.m4a"></audio>
                         </div>
                     </div>
-                </div>
-                <div class="page book__page" style="--page-index: 5">
-                    <div class="page__half page__half--front">
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
                         <div id="stars-group-4"></div>
                         <div id="stars-group-5"></div>
-                        <div id="stars-group-6"></div><img class="girl-img" src="./assets/imgs/about-img2.png"
-                            loading="lazy" alt="girl" />
+                        <div id="stars-group-6"></div>
+                        <img class="girl-img" src="./assets/imgs/about-img2.png" loading="lazy" alt="girl" />
                     </div>
-                    <div class="page__half page__half--back">
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
@@ -262,18 +261,7 @@
                             </p>
                         </div>
                     </div>
-                </div>
-                <div class="page book__page book__page-mobile" style="--page-index: 6">
-                    <div class="page__half page__half--front">
-                        <div id="stars-group-1"></div>
-                        <div id="stars-group-2"></div>
-                        <div id="stars-group-3"></div>
-                        <div id="stars-group-4"></div>
-                        <div id="stars-group-5"></div>
-                        <div id="stars-group-6"></div>
-                        
-                    </div>
-                    <div class="page__half page__half--back">
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
@@ -300,36 +288,7 @@
 
                         </div>
                     </div>
-                </div>
-                <div class="page book__page" style="--page-index: 7">
-                    <div class="page__half page__half--front">
-                        <div id="stars-group-1"></div>
-                        <div id="stars-group-2"></div>
-                        <div id="stars-group-3"></div>
-                        <div id="stars-group-4"></div>
-                        <div id="stars-group-5"></div>
-                        <div id="stars-group-6"></div>
-                        <div class="clm">
-                            <p>
-                                Throw your answers away. <br>NOW...
-                            </p>
-                            <br /><br />
-                            <p>7. Describe your ideal world in one sentence and one
-                                action to make it real.</p>
-                            <br /><br />
-                            <p>Online: Email your Magic Nation & action to
-                                <a href="mailto:sandra@hairiette.com">sandra@hairiette.com</a>
-                                We’ll
-                                add it to the collective word cloud book and send you a copy
-                            </p>
-                            <br /><br />
-
-                            <div class="border-box"><a href="form.html" target="_blank" class="open-form">Answer
-                                    questions here</a></div>
-
-                        </div>
-                    </div>
-                    <div class="page__half page__half--back">
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
@@ -341,19 +300,19 @@
                                 A monthly membership gathering where adults come together on Zoom to build a shared
                                 Magic Nation — using collective imagination to explore real-life challenges,
                                 possibilities and opportunities. Members anonymously submit a question, problem, or
-                                opportunity, and the group responds with creative strategies, reflection, and insight
+                                opportunity, and the group responds with creative strategies, reflection, and
+                                insight
                                 —turning imagination into a practical tool for problem-solving and growth.
                                 <br>Email
-                                <a href="mailto:sandra@hairiette.com">sandra@hairiette.com</a> to join the Possibility
+                                <a href="mailto:sandra@hairiette.com">sandra@hairiette.com</a> to join the
+                                Possibility
                                 Club
                             </p>
                             <img class="sun-img" src="./assets/imgs/chapter6-img.png" loading="lazy" alt="sun">
                         </div>
                     </div>
-                </div>
-                
-                <div class="page book__page book__cover book__cover--back" style="--page-index: 8">
-                    <div class="page__half page__half--front">
+
+                    <div class="page">
                         <div id="stars-group-1"></div>
                         <div id="stars-group-2"></div>
                         <div id="stars-group-3"></div>
@@ -371,15 +330,16 @@
                             <h1 class="wave-text"><span>s</span><span>u</span><span>n</span></h1>
                         </div>
                     </div>
-                    <div class="page__half page__half--back"></div>
+
                 </div>
             </div>
 
-            <div class="sticky-carousel">
+            <!-- <div class="sticky-carousel">
                 <div class="carousel"></div>
-            </div>
+            </div> -->
         </section>
     </section>
+
     <section class="about">
         <div class="about-section">
             <div class="content">
@@ -388,14 +348,12 @@
                     <div class="row">
                         <p class="text text-left">
                             I believe story-driven learning that includes children, parent/caregivers and educators is
-                            the
-                            future of education. <br /><br />
+                            the future of education. <br /><br />
                             I am the creator of Hairiette of Harlem and I wrote books, media and educational content
-                            that
-                            centers a 7 year old girl whose hair is made of stars. I am a two-time SAG Award winning
+                            that centers a 7 year old girl whose hair is made of stars. I am a two-time SAG Award
+                            winning
                             actress for my portrayal of Crystal Burset in Orange is the New Black. I am the recipient of
-                            the
-                            Harvard Innovative Venture in Education Award (most promising early stage venture) and
+                            the Harvard Innovative Venture in Education Award (most promising early stage venture) and
                             the Education Entrepreneurship Fellowship. You can find my books, courses, Nana's Nook
                             (interactive destinations for grandparents) at hairietteofharlem.com. --Tanya Wright
                         </p>
@@ -442,359 +400,222 @@
     <script src="http://code.jquery.com/jquery-2.1.1.min.js"></script>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/ScrollTrigger.min.js"></script>
-    <!-- <script>
-        const {
-            gsap,
-            ScrollTrigger
-        } = window;
 
-        gsap.registerPlugin(ScrollTrigger);
+    <!-- <script src="./js/booklet/jquery.easing.1.3.js" type="text/javascript"></script> -->
+    <!-- <script src="./js/booklet/jquery.booklet.1.1.0.min.js" type="text/javascript"></script> -->
 
-        const mm = gsap.matchMedia();
+    <!-- <script src="./js/cufon/cufon-yui.js" type="text/javascript"></script> -->
 
-        const PAGES = [...document.querySelectorAll(".book__page")];
-        const BOOK = document.querySelector(".book");
+    <script src="./js/animation-script.js"></script>
+    <script src="./js/pop-up-script.js"></script>
+    <!-- <script src="./js/media-script.js"></script> -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
-        const noteEl = document.querySelector(".animated-sun-box-chapters .note");
-        const titleEl = document.querySelector(".animated-sun-box-chapters h3");
+    <script src="https://cdn.jsdelivr.net/npm/page-flip/dist/js/page-flip.browser.min.js"></script>
 
-        const scrollPerPage = 25;
-        const totalScroll = (PAGES.length - 1) * scrollPerPage;
+    <script>
+        AOS.init();
+    </script>
 
-        const CHAPTERS = [{
+    <!-- <script type="text/javascript">
+        $(function () {
+            var $mybook = $("#mybook");
+            var $bttn_next = $("#next_page_button");
+            var $bttn_prev = $("#prev_page_button");
+            var $loading = $("#loading");
+
+            $loading.hide();
+            $bttn_next.show();
+            $bttn_prev.show();
+            $mybook.show();
+
+            
+
+            let currentChapter = 0;
+
+            function renderChapter() {
+                const chapter = CHAPTERS[currentChapter];
+                if (!chapter) return;
+
+                const $note = $(".animated-sun-box-chapters .note");
+                const $title = $(".animated-sun-box-chapters h3");
+
+                gsap.killTweensOf([$note, $title]);
+
+                gsap.timeline()
+                    .to([$note, $title], {
+                        opacity: 0,
+                        y: -8,
+                        duration: 0.25,
+                        ease: "power2.in"
+                    })
+                    .add(() => {
+                        $note.text(chapter.note);
+                        $title.text(chapter.title);
+                    })
+                    .to([$note, $title], {
+                        opacity: 1,
+                        y: 0,
+                        duration: 0.35,
+                        ease: "power2.out"
+                    });
+            }
+
+
+            $mybook.booklet({
+                name: null,
+                width: 900,
+                height: 650,
+                speed: 600,
+                startingPage: 0,
+                closed: false,
+                pagePadding: 10,
+                pageNumbers: false,
+                hovers: false,
+                overlays: false,
+                arrows: false,
+                cursor: "pointer",
+                keyboard: true,
+                next: $bttn_next,
+                prev: $bttn_prev,
+                shadows: true,
+                shadowTopFwdWidth: 166,
+                shadowTopBackWidth: 166,
+                shadowBtmWidth: 50,
+            });
+
+            $bttn_next.on("click", function () {
+                requestAnimationFrame(() => {
+                    if (currentChapter < CHAPTERS.length - 1) {
+                        currentChapter++;
+                        renderChapter();
+                    }
+                    
+                });
+            });
+
+            $bttn_prev.on("click", function () {
+                requestAnimationFrame(() => {
+                    if (currentChapter > 0) {
+                        currentChapter--;
+                         renderChapter();
+                    }
+                });
+            });
+
+
+
+        });
+    </script>
+ -->
+
+    <script>
+        //   const pageFlip = new St.PageFlip(document.getElementById("demoBookExample"), {
+        const CHAPTERS_DESKTOP = [{
                 note: "Chapter 1",
-                title: "HARLEM",
+                title: "HARLEM"
             },
             {
                 note: "Chapter 2",
-                title: "HOLLYWOOD",
+                title: "HOLLYWOOD"
             },
             {
                 note: "Chapter 3",
-                title: "HARVARD",
+                title: "HARVARD"
             },
             {
                 note: "Chapter 4",
-                title: "HAIRIETTE",
+                title: "HAIRIETTE"
             },
             {
                 note: "Chapter 5",
-                title: "ENTER YOUR MAGIC NATION",
+                title: "ENTER YOUR MAGIC NATION"
             },
             {
                 note: "Chapter 6",
-                title: "BUILD YOUR WORLD",
+                title: "BUILD YOUR WORLD"
             },
         ];
 
-        let currentChapter = -1;
+        const pageFlip = new St.PageFlip(document.getElementById("demoBookExample"), {
+            width: 800,
+            height: 600,
+            startPage: 1, // відкрита книга відразу
+            size: "stretch",
+            minWidth: 300,
+            maxWidth: 900,
+            minHeight: 400,
+            maxHeight: 800,
+            showCover: false,
+            mobileScrollSupport: false  // без пустих сторінок
+        });
 
-        function updateChapter(index) {
-            if (index === currentChapter || !CHAPTERS[index]) return;
-            currentChapter = index;
+        pageFlip.loadFromHTML(document.querySelectorAll(".page"));
 
-            gsap
-                .timeline()
-                .to([noteEl, titleEl], {
-                    opacity: 0,
-                    y: -10,
-                    duration: 0.25,
-                    ease: "power2.in",
-                })
-                .add(() => {
-                    noteEl.textContent = CHAPTERS[index].note;
-                    titleEl.textContent = CHAPTERS[index].title;
-                })
-                .to([noteEl, titleEl], {
-                    opacity: 1,
-                    y: 0,
-                    duration: 0.35,
-                    ease: "power2.out",
-                });
+        // Кнопки next/prev
+          document.getElementById("next_page_button").addEventListener("click", () => {
+            pageFlip.flipNext();
+          });
+          document.getElementById("prev_page_button").addEventListener("click", () => {
+            pageFlip.flipPrev();
+          });
+
+        // Синхронізація тексту з розділами
+        function updateChapter(pageIndex) {
+            // у тебе 2 сторінки на розворот => ділимо на 2
+            const chapterIndex = Math.floor(pageIndex / 2);
+            if (chapterIndex >= CHAPTERS_DESKTOP.length) return;
+
+            const {
+                note,
+                title
+            } = CHAPTERS_DESKTOP[chapterIndex];
+            const box = document.querySelector(".animated-sun-box-chapters");
+
+            box.querySelector(".note").textContent = note;
+            box.querySelector("h3").textContent = title;
+
+            // фейд-ін анімація
+            box.style.opacity = 0;
+            setTimeout(() => (box.style.opacity = 1), 50);
         }
 
-        gsap.set(BOOK, {
-            opacity: 0,
-            visibility: "hidden",
+        pageFlip.on("flip", (e) => {
+            updateChapter(e.data);
         });
 
-        PAGES.forEach((page, index) => {
-            gsap.set(page, {
-                rotateY: 0,
-                zIndex: PAGES.length - index,
-                transformStyle: "preserve-3d",
-            });
-        });
+        // Ініціалізуємо перший розділ
+        updateChapter(0);
 
-        gsap.set([noteEl, titleEl], {
-            opacity: 0,
-            y: 10,
-        });
-
-        const SLIDER_DATA = [{
-                slides: [{
-                        title: "Culture",
-                        image: "./assets/imgs/chapter1-img1.png",
-                    },
-                    {
-                        title: "Galaxy",
-                        image: "./assets/imgs/chapter1-img2.png",
-                    },
-                    {
-                        title: "Magic Nation",
-                        image: "./assets/imgs/chapter1-img3.png",
-                    },
-                ],
-                videos: [
-                    "./assets/videos/Culture.mov",
-                    "./assets/videos/Galaxy.mov",
-                    "./assets/videos/MagicNation.mov",
-                ],
-            },
-            {
-                slides: [{
-                        title: "CHARLIE AND BARBARA",
-                        image: "./assets/imgs/chapter2-img1.png",
-                    },
-                    {
-                        title: "Reading and Mental Health",
-                        image: "./assets/imgs/chapter2-img2.png",
-                    },
-                    {
-                        title: "Artificial Intelligence",
-                        image: "./assets/imgs/chapter2-img3.png",
-                    },
-                    {
-                        title: "Chapter Book",
-                        image: "./assets/imgs/chapter2-img4.png",
-                    },
-                    {
-                        title: "Esperanza and Eduardo",
-                        image: "./assets/imgs/chapter2-img5.png",
-                    },
-                ],
-                videos: [
-                    "./assets/videos/CharlieandBarbara.mov",
-                    "./assets/videos/ReadingandMentalHealth.mov",
-                    "./assets/videos/ArtificialIntelligence.mov",
-                    "./assets/videos/ChapterBook.mov",
-                    "./assets/videos/EsperanzaandEduardo.mov"
-                ],
-            },
-            {
-                slides: [{
-                        title: "Justice",
-                        image: "./assets/imgs/chapter3-img1.png",
-                    },
-                    {
-                        title: "Audacy",
-                        image: "./assets/imgs/chapter3-img2.png",
-                    },
-                    {
-                        title: "Financial literacy",
-                        image: "./assets/imgs/chapter3-img3.png",
-                    },
-                    {
-                        title: "Miss ping",
-                        image: "./assets/imgs/chapter3-img4.png",
-                    },
-                ],
-                videos: [
-                    "./assets/videos/Justice.mov",
-                    "./assets/videos/Audacity.mov",
-                    "./assets/videos/FinancialLiteracy.mov",
-                    "./assets/videos/MissPing.mov"
-                ],
-            },
-            {
-                slides: [{
-                        title: "Nana Grace",
-                        image: "./assets/imgs/chapter4-img1.png",
-                    },
-                    {
-                        title: "Macarena",
-                        image: "./assets/imgs/chapter4-img2.png",
-                    },
-                    {
-                        title: "Mom and Dad",
-                        image: "./assets/imgs/chapter4-img3.png",
-                    },
-                ],
-                videos: [
-                    "./assets/videos/NanaGrace.mov",
-                    "./assets/videos/Culture.mov",
-                    "./assets/videos/Culture.mov"
-                ],
-            },
-        ];
-        const sliderWrapper = document.querySelector(".sticky-carousel");
-        const carousel = document.querySelector(".carousel");
-
-        let sliderVisible = false;
-        let currentSliderChapter = -1;
-
-        function renderSlider(chapterIndex) {
-            if (!SLIDER_DATA[chapterIndex]) return;
-
-            carousel.innerHTML = "";
-
-            SLIDER_DATA[chapterIndex].slides.forEach((slide, slideIndex) => {
-                const el = document.createElement("div");
-                el.className = "carousel-item";
-                el.dataset.chapter = chapterIndex;
-                el.dataset.index = slideIndex;
-
-                el.style.backgroundImage = `url(${slide.image})`;
-                el.style.backgroundSize = "cover";
-                el.style.backgroundPosition = "center";
-
-                el.innerHTML = `<i></i><h2 class="h2">${slide.title}</h2>`;
-
-                el.addEventListener("click", () => {
-                    openVideoPopup(chapterIndex, slideIndex);
-                });
-
-                carousel.appendChild(el);
-            });
-
-            const instance = M.Carousel.getInstance(carousel);
-            if (instance) instance.destroy();
-            M.Carousel.init(carousel);
-
-        }
-
-        function showSlider() {
-            if (sliderVisible) return;
-            sliderVisible = true;
-
-            gsap.to(sliderWrapper, {
-                autoAlpha: 1,
-                zIndex: 1,
-                y: 0,
-                duration: 0.4,
-                ease: "power2.out",
-            });
-        }
-
-        function hideSlider() {
-            if (!sliderVisible) return;
-            sliderVisible = false;
-
-            gsap.to(sliderWrapper, {
-                autoAlpha: 0,
-                zIndex: 0,
-                y: 0,
-                duration: 0.3,
-                ease: "power2.in",
-            });
-        }
-   
-            PAGES.forEach((page, index) => {
-                if (index === PAGES.length - 1) return;
-
-                ScrollTrigger.create({
-                    trigger: ".book-section",
-                    scrub: true,
-                    start: () => `top+=${index * scrollPerPage}% 20%`,
-                    end: () => `top+=${(index + 1) * scrollPerPage}% 20%`,
-
-                    onUpdate(self) {
-                        const progress = self.progress;
-                        const rotation = -180 * self.progress;
-                        page.style.transform = `rotateY(${rotation}deg)`;
-
-                        const isSliderChapter = index < 4;
-
-                        if (progress > 0.2 && progress < 0.9) {
-                            hideSlider();
-                        }
-                        if (progress >= 0.9) {
-                            updateChapter(index);
-
-                            if (isSliderChapter) {
-                                if (currentSliderChapter !== index) {
-                                    currentSliderChapter = index;
-                                    renderSlider(index);
-                                }
-                                showSlider();
-                            } else {
-                                hideSlider();
-                            }
-                        }
-                        if (progress < 0.2) {
-                            updateChapter(index - 1);
-
-                            if (index - 1 < 4 && index > 0) {
-                                if (currentSliderChapter !== index - 1) {
-                                    currentSliderChapter = index - 1;
-                                    renderSlider(index - 1);
-                                }
-                                showSlider();
-                            } else {
-                                hideSlider();
-                            }
-                        }
-
-                        if (self.progress >= 0.5) {
-                            updateChapter(index);
-                            page.style.zIndex = index;
-                            page.style.pointerEvents = "none";
-                        } else {
-                            updateChapter(index - 1);
-                            page.style.zIndex = PAGES.length - index;
-                            page.style.pointerEvents = "auto";
-                        }
-                    },
-                });
-            });
-     
-
-        ScrollTrigger.create({
-            trigger: ".book-section",
-            start: "top 60%",
-            once: true,
-            onEnter() {
-                gsap.to(BOOK, {
-                    opacity: 1,
-                    visibility: "visible",
-                    duration: 0.6,
-                    ease: "power2.out",
-                });
-                updateChapter(0);
-            },
-        });
-
-        ScrollTrigger.create({
-            trigger: ".book-section",
-            start: "top 10%",
-            end: "bottom bottom",
-            onEnter: () => {
-                document.querySelector(".book-section .sun-box").classList.add("animate-before");
-            },
-            onLeaveBack: () => {
-                document.querySelector(".book-section .sun-box").classList.remove("animate-before");
-            },
-        });
-
-        ScrollTrigger.create({
-            trigger: ".book-section",
-            start: "top 2%",
-            end: `+=${totalScroll}%`,
-            pin: true,
-            scrub: 1,
-            // anticipatePin: 1, 
-        });
-
-
-  </script>
- -->
-  <script src="./js/book-script.js"></script>
-    <script src="./js/animation-script.js"></script>
-    <script src="./js/pop-up-script.js"></script>
-    <script src="./js/media-script.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init();
+        //   const pageFlip = new PageFlip(document.getElementById("demoBookExample"), {
+        //     // start page index
+        //     startPage: 0,
+        //     size: SizeType.FIXED,
+        //     // width & height *(REQUIRED)
+        //     width: 0,
+        //     height: 0,
+        //     // min/max width & height
+        //     minWidth: 0,
+        //     maxWidth: 0,
+        //     minHeight: 0,
+        //     maxHeight: 0,
+        //     // draw book shadows
+        //     drawShadow: true,
+        //     // animation speed
+        //     flippingTime: 1000,
+        //     // allows to switch to portrait mode
+        //     usePortrait: true,
+        //     // z-index property
+        //     startZIndex: 0,
+        //     // auto resizes the parent container to fit the book
+        //     autoSize: true,
+        //     // max opacity of shadow
+        //     maxShadowOpacity: 1,
+        //     // shows book cover
+        //     showCover: false,
+        //     // supports mobile scroll?
+        //     mobileScrollSupport: true,
+        //   });
     </script>
 </body>
 
