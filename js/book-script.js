@@ -66,8 +66,8 @@ function initBook() {
     usePortrait: portrait,
     showCover: false,
     startPage: 0,
-    mobileScrollSupport: portrait,
-    // mobileScrollSupport: false,
+    // mobileScrollSupport: portrait,
+    mobileScrollSupport: false,
     drawShadow: true,
   });
 
