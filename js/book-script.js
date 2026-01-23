@@ -71,6 +71,7 @@ function initBook() {
     drawShadow: true,
     flippingTime: 600,
     swipeDistance: 999999,
+    startZIndex: 0,
   });
 
   pageFlip.loadFromHTML(document.querySelectorAll(".page"));
@@ -96,6 +97,25 @@ window.addEventListener("resize", () => {
   clearTimeout(resizeTimer);
   resizeTimer = setTimeout(initBook, 300);
 });
+
+const bookElement = document.getElementById("demoBookExample");
+
+// Блокуємо touchmove для свайпу
+bookElement.addEventListener(
+  "touchmove",
+  (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+  },
+  { passive: false },
+);
+
+// Залишаємо тільки touchstart/touchend для кліків
+// bookElement.addEventListener("touchstart", (e) => {
+//   hideSlider();
+//   console.log("touchstart - hide slider");
+//   // Клік спрацює автоматично
+// });
 
 function updateChapter(pageIndex) {
   const chapterIndex = Math.floor(pageIndex / 2);
@@ -282,22 +302,20 @@ function handlePageChange(currentPage) {
   }
 }
 
-const bookElement = document.getElementById("demoBookExample");
+// const bookElement = document.getElementById("demoBookExample");
 
 bookElement.addEventListener("mousedown", () => {
   hideSlider();
-  console.log("mousedown - hide slider");
 });
 
-bookElement.addEventListener("touchstart", () => {
-  hideSlider();
-  console.log("touchstart - hide slider");
-});
+// bookElement.addEventListener("touchstart", () => {
+//   hideSlider();
+// });
 
 pageFlip.on("flip", (e) => {
-  handlePageChange(e.data);
+  // handlePageChange(e.data);
   updateChapter(e.data);
-  handlePageChange(e.data);
+  // handlePageChange(e.data);
 
   // Фікс z-index після перегортання
   setTimeout(() => {
@@ -309,6 +327,6 @@ pageFlip.on("flip", (e) => {
 });
 
 // Показати слайдер при початку
-renderSlider(0);
+// renderSlider(0);
 showSlider();
 updateChapter(0);

@@ -22,7 +22,7 @@ body {
 .sticky-section,
 #book-cover,
 #demoBookExample {
-  overflow: hidden;
+  // overflow: hidden;
   // overflow-y: visible;
   -webkit-overflow-scrolling: touch; /* smooth scrolling на iOS */
 }
