@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
     type: "slide",
     perPage: 1,
     // perMove: 1,
-    arrows: false,
+    arrows: true,
     pagination: true,
     breakpoints: {
       600: {
@@ -66,16 +66,16 @@ document.addEventListener("DOMContentLoaded", () => {
     }, 150);
   }
   function onChapterChange(chapterIndex) {
-    // const isSliderChapter = chapterIndex >= 0 && chapterIndex < 4;
-    // if (!isSliderChapter) {
-    //   hideSlider();
-    //   return;
-    // }
-    // if (currentSliderChapter !== chapterIndex) {
-    //   currentSliderChapter = chapterIndex;
-    //   renderSlider(chapterIndex);
-    // }
-    // showSlider();
+    const isSliderChapter = chapterIndex >= 0 && chapterIndex < 4;
+    if (!isSliderChapter) {
+      hideSlider();
+      return;
+    }
+    if (currentSliderChapter !== chapterIndex) {
+      currentSliderChapter = chapterIndex;
+      renderSlider(chapterIndex);
+    }
+    showSlider();
   }
   let currentChapter = 0;
 
@@ -92,7 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
       box.classList.add("is-visible");
     }, 150);
 
-    // onChapterChange(currentChapter);
+    onChapterChange(currentChapter);
   }
   renderChapter();
 

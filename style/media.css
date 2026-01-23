@@ -394,10 +394,9 @@
     padding: 15px 10px;
   }
   #image-carousel {
-    display: block;
-  }
-  .carousel {
-    display: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
   section.book-section {
     position: relative;

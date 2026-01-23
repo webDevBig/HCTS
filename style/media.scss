@@ -570,11 +570,13 @@
   }
 
   #image-carousel {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .carousel {
-    display: none;
+    // display: none;
   }
 
   section {
