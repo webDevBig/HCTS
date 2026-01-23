@@ -61,6 +61,7 @@ function initBook() {
     height: bookHeight,
     size: "fixed",
     // usePortrait: true,
+    mobileScrollSupport: width < 768 ? true : false,
     showCover: false,
     startPage: 0,
     mobileScrollSupport: portrait,
@@ -70,7 +71,36 @@ function initBook() {
     startZIndex: 0,
   });
 
-  pageFlip.loadFromHTML(document.querySelectorAll(".page"));
+  // при ініціалізації ставимо opacity 0 для всіх сторінок на мобільних
+  if (window.innerWidth < 768) {
+    const pages = document.querySelectorAll(".page");
+    pages.forEach((page) => {
+      page.style.opacity = 0;
+      page.style.transition = "opacity 0.4s ease";
+    });
+  }
+
+  pageFlip.on("flip", (e) => {
+    handlePageChange(e.data);
+    updateChapter(e.data);
+
+    if (window.innerWidth < 768) {
+      // Робимо opacity = 1 для активної сторінки та наступної
+      const pages = document.querySelectorAll(".page");
+      const pageIndex = e.data;
+      pages.forEach((page, index) => {
+        if (index === pageIndex) {
+          page.style.opacity = 1;
+        } else {
+          page.style.opacity = 0;
+        }
+      });
+    }
+  });
+
+  setTimeout(() => {
+    pageFlip.loadFromHTML(document.querySelectorAll(".page"));
+  }, 50);
 
   const cover = document.querySelector("#book-cover");
 
