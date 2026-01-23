@@ -231,8 +231,8 @@ section.book-section .splide__pagination__page {
   background-size: contain;
   background-repeat: no-repeat;
   transform: rotate(90deg) scale(0.7);
-  height: 50px;
-  width: 100px;
+  height: 25px;
+  width: 50px;
   background-color: transparent;
   filter: invert(1);
   opacity: 0.4;
@@ -249,8 +249,8 @@ section.book-section .splide__pagination__page {
   background-size: contain;
   background-repeat: no-repeat;
   transform: rotate(-90deg) scale(0.7);
-  height: 50px;
-  width: 100px;
+  height: 525px;
+  width: 50px;
   background-color: transparent;
   filter: invert(1);
   opacity: 0.4;

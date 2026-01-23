@@ -750,6 +750,31 @@
   }
 }
 
+@media all and (min-width: 769px) and (max-height: 850px) {
+  .sticky-carousel {
+    top: 69%;
+  }
+
+  .carousel {
+    .carousel-item {
+      width: 360px;
+      height: 259px;
+    }
+  }
+
+  section {
+    &.book-section {
+      .page-content {
+        img {
+          &.sun-img {
+            max-width: 22%;
+          }
+        }
+      }
+    }
+  }
+}
+
 @media all and (min-width: 769px) and (max-height: 800px) {
   .sticky-carousel {
     top: 77%;

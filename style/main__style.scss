@@ -354,8 +354,8 @@ section {
     background-color: #141414;
     background-image: url(../assets/imgs/about-bg.png);
     background-repeat: no-repeat;
-    background-position: top center;
-    background-size: 100% 100vh;
+    background-position: center;
+    background-size: 100% 134%;
     background-attachment: fixed;
     width: 100%;
     box-sizing: border-box;
@@ -429,7 +429,7 @@ section {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    gap: 33px;
+    gap: 25px;
     box-sizing: border-box;
 
     position: sticky;

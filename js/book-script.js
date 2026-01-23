@@ -29,6 +29,7 @@ let pageFlip;
 
 function initBook() {
   const width = window.innerWidth;
+  const height = window.innerHeight;
   if (pageFlip) {
     pageFlip.destroy();
   }
@@ -49,10 +50,15 @@ function initBook() {
     bookWidth = 350;
     bookHeight = bookWidth * 1.4;
     portrait = false;
+  } else if (height > 800) {
+    // Десктоп
+    bookWidth = 600;
+    bookHeight = 550;
+    portrait = false;
   } else {
     // Десктоп
     bookWidth = 600;
-    bookHeight = 500;
+    bookHeight = 520;
     portrait = false;
   }
 
@@ -340,7 +346,6 @@ bookElement.addEventListener("touchstart", (e) => {
 
 (document.querySelector(".book-nav.next").addEventListener("click", () => {
   pageFlip.flipNext();
-
   if (currentSliderChapter >= CHAPTERS_DESKTOP.length - 1) {
     btnNextPage.style.opacity = "0";
     btnNextPage.style.pointerEvents = "none";
@@ -349,26 +354,10 @@ bookElement.addEventListener("touchstart", (e) => {
   document.querySelector(".book-nav.prev").addEventListener("click", () => {
     pageFlip.flipPrev();
   }),
-  // if (btnNextPage && btnPrevPage) {
-  //   btnNextPage.addEventListener("click", (e) => {
-  //     e.stopPropagation();
-  //     if (!pageFlip) return;
-  //     pageFlip.flipNext();
-  //   });
-
-  // btnPrevPage.addEventListener("click", (e) => {
-  //   e.stopPropagation();
-  //   if (!pageFlip) return;
-  //   pageFlip.flipPrev();
-  // });
-  // }
   pageFlip.on("flip", (e) => {
     handlePageChange(e.data);
     updateChapter(e.data);
     handlePageChange(e.data);
-
-    // btnPrevPage.style.opacity = e.data === 0 ? 0.3 : 1;
-    // btnNextPage.style.opacity = e.data === total - 1 ? 0.3 : 1;
   }));
 
 // Фікс z-index після перегортання
