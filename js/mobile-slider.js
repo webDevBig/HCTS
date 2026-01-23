@@ -31,9 +31,9 @@ const CHAPTERS_Mobile = [
 
 document.addEventListener("DOMContentLoaded", () => {
   const splide = new Splide("#image-carousel", {
-    type: "loop",
+    type: "slide",
     perPage: 1,
-    perMove: 1,
+    // perMove: 1,
     arrows: false,
     pagination: true,
     breakpoints: {
