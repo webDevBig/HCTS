@@ -637,7 +637,8 @@
 
     &.sticky-section {
       height: fit-content;
-      background-size: cover;
+      background-size: contain;
+      padding: 50px 0;
     }
   }
 }
