@@ -95,12 +95,14 @@
   width: 100%;
   height: auto;
 }
-.splide__slide {
-  width: 300px;
-  height: 200px;
-  background: red;
+#image-carousel {
+  width: 90%;
+  height: 70vh;
+  background-image: url(../assets/imgs/Openbook1.png);
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
 }
-
 .splide .splide__arrow {
   top: 0;
   bottom: 0;
@@ -153,3 +155,77 @@
   opacity: 1;
   pointer-events: auto;
 }
+
+.splide__slide {
+  /* background-image: url(../assets/imgs/left-page.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover; */
+  width: 90%;
+  height: 100%;
+}
+
+.splide__slide * {
+  pointer-events: auto;
+}
+/* 
+section {
+  width: 100%;
+
+  background-position: center bottom;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+.s {
+  height: 350px;
+}
+
+#a1 {
+  background-color: #00ffcc;
+  background-image: url(http://farm4.staticflickr.com/3761/10579565854_37f4e95c16_o.png);
+  height: 700px;
+}
+#a2 {
+  background-color: #15f2d0;
+  background-image: url(http://farm4.staticflickr.com/3694/10579547726_8a87f9b6e7_o.png);
+}
+#a3 {
+  background-color: #2ae5d4;
+  background-image: url(http://farm8.staticflickr.com/7391/10579565794_aa481639ea_o.png);
+}
+#a4 {
+  background-color: #3fd8d8;
+  background-image: url(http://farm6.staticflickr.com/5544/10579786703_10a808c450_o.png);
+}
+#a5 {
+  background-color: #55ccdd;
+  background-image: url(http://farm3.staticflickr.com/2869/10579786753_45f9818771_o.png);
+}
+#a6 {
+  background-color: #6abfe1;
+  background-image: url(http://farm3.staticflickr.com/2857/10579786573_7c5caae44e_o.png);
+}
+#a7 {
+  background-color: #7fb2e5;
+  background-image: url(http://farm6.staticflickr.com/5491/10579786543_752d8c0f27_o.png);
+}
+#a8 {
+  background-color: #94a5e9;
+  background-image: url(http://farm8.staticflickr.com/7438/10579547426_4fa15333ce_o.png);
+}
+#a9 {
+  background-color: #aa99ee;
+  background-image: url(http://farm3.staticflickr.com/2833/10579786463_9f258c61a1_o.png);
+}
+#a10 {
+  background-color: #bf8cf2;
+  background-image: url(http://farm4.staticflickr.com/3788/10579786423_ca263fffb9_o.png);
+}
+#a11 {
+  background-color: #d47ff6;
+  background-image: url(http://farm8.staticflickr.com/7297/10579547386_807dd3c4dc_o.png);
+}
+#a12 {
+  background-color: #e972fa;
+  background-image: url(http://farm3.staticflickr.com/2862/10579547366_5719e36d01_o.png);
+} */

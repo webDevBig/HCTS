@@ -249,6 +249,7 @@
         font-size: 13px;
         margin-top: 19px;
         padding: 8px;
+
         i {
           width: 16px;
           height: 16px;
@@ -526,13 +527,17 @@
         width: 95%;
       }
     }
+
     .container {
       background-image: none;
     }
   }
+
   .sticky-carousel {
     width: 100%;
+    top: 62%;
   }
+
   .carousel {
     width: 90%;
     height: 200px;
@@ -546,14 +551,20 @@
     }
   }
 }
+
 @media all and (max-width: 600px) {
   .flip-book {
-    display: none;
+    // display: none;
   }
-  section .container {
-    display: none;
+
+  section #book-cover {
+    // display: none;
+  }
+  .sticky-carousel {
+    top: 60%;
   }
 }
+
 @media all and (max-width: 480px) {
   .content {
     max-width: 90%;
@@ -649,7 +660,7 @@
   }
 }
 
-@media all and (max-height: 1000px) {
+@media all and (min-width: 769px) and (max-height: 1000px) {
   .sticky-carousel {
     // top: 85%;
   }
@@ -659,6 +670,10 @@
   }
 
   section {
+    &.sticky-section {
+      height: 250vh;
+    }
+
     &.book-section {
       .border-box {
         margin: 18px 0 0;
@@ -676,7 +691,13 @@
   }
 }
 
-@media all and (max-height: 750px) {
+@media all and (min-width: 769px) and (max-height: 800px) {
+  .sticky-carousel {
+    top: 77%;
+  }
+}
+
+@media all and (min-width: 769px) and (max-height: 750px) {
   section {
     &.book-section {
       gap: 20px;
@@ -684,7 +705,10 @@
   }
 }
 
-@media all and (max-height: 700px) {
+@media all and (min-width: 769px) and (max-height: 700px) {
+  .sticky-carousel {
+    top: 70%;
+  }
   section {
     &.sticky-section {
       .sun-box {
@@ -711,7 +735,10 @@
   }
 }
 
-@media (max-height: 650px) {
+@media all and (min-width: 769px) and (max-height: 650px) {
+  .sticky-carousel {
+    top: 65%;
+  }
   section {
     &.book-section {
       gap: 7px;
@@ -719,13 +746,7 @@
   }
 }
 
-@media (max-height: 649px) {
-  .sticky-carousel {
-    // top: 80vh;
-  }
-}
-
-@media (min-height: 1100px) {
+@media all and (min-width: 769px) and (min-height: 1100px) {
   .carousel {
     z-index: 1;
     height: 300px;

@@ -15,8 +15,8 @@ body {
   background-color: #141414;
   overflow-x: hidden;
 
-  overscroll-behavior-x: none;
-  -webkit-overflow-scrolling: touch;
+  // overscroll-behavior-x: none;
+  // -webkit-overflow-scrolling: touch;
 }
 
 .sticky-section,
@@ -24,7 +24,7 @@ body {
 #demoBookExample {
   // overflow: hidden;
   // overflow-y: visible;
-  -webkit-overflow-scrolling: touch; /* smooth scrolling на iOS */
+  // -webkit-overflow-scrolling: touch; /* smooth scrolling на iOS */
 }
 
 .row {
@@ -361,12 +361,12 @@ section {
     box-sizing: border-box;
 
     position: relative;
-    padding: 25px 0 0;
+    padding: 25px 0 200px;
 
     height: 150vh;
 
     .animated-sun-box {
-      height: 113px;
+      height: fit-content;
       position: relative;
       z-index: 1;
       display: flex;
@@ -830,7 +830,7 @@ footer {
 
 .sticky-carousel {
   position: absolute;
-  // top: 84%;
+  top: 84%;
   bottom: 5%;
   left: 50%;
   width: auto;
@@ -839,10 +839,10 @@ footer {
   justify-content: center;
 
   transform: translate(-50%, 0);
+  // opacity: 1 !important;
   opacity: 0;
-  // pointer-events: auto;
-  z-index: 2;
-  // pointer-events: none;
+  pointer-events: auto;
+  z-index: 1000;
 }
 
 .carousel {

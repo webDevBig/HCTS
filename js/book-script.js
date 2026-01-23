@@ -34,8 +34,12 @@ function initBook() {
   }
 
   let bookWidth, bookHeight, portrait;
-
-  if (width < 1024) {
+  if (width < 768) {
+    // Планшети
+    bookWidth = 400;
+    bookHeight = bookWidth * 1.2;
+    portrait = true;
+  } else if (width < 1024) {
     // Планшети
     bookWidth = 300;
     bookHeight = bookWidth * 2.2;
@@ -59,7 +63,7 @@ function initBook() {
     usePortrait: portrait,
     showCover: false,
     startPage: 0,
-    mobileScrollSupport: false,
+    mobileScrollSupport: portrait,
     drawShadow: true,
     flippingTime: 600,
     swipeDistance: 999999,
@@ -230,10 +234,11 @@ function renderSlider(chapterIndex) {
     el.style.backgroundPosition = "center";
 
     el.innerHTML = `<i></i><h2 class="h2">${slide.title}</h2>`;
-
-    el.addEventListener("click", () => {
+    el.addEventListener("click", (e) => {
+      e.stopPropagation();
       openVideoPopup(chapterIndex, slideIndex);
     });
+    console.log(typeof openVideoPopup);
 
     carousel.appendChild(el);
   });
@@ -248,9 +253,10 @@ function showSlider() {
   sliderVisible = true;
 
   gsap.to(sliderWrapper, {
-    opacity: 1,
+    autoAlpha: 1,
     zIndex: 1,
-    duration: 0.3,
+    y: 0,
+    duration: 0.4,
     ease: "power2.out",
   });
 }
@@ -260,11 +266,10 @@ function hideSlider() {
   sliderVisible = false;
 
   gsap.to(sliderWrapper, {
-    // autoAlpha: 0,
-    zIndex: -1,
-    opacity: 0,
-    // y: 0,
-    duration: 0.2,
+    autoAlpha: 0,
+    zIndex: 0,
+    y: 0,
+    duration: 0.3,
     ease: "power2.in",
   });
 }
@@ -290,26 +295,22 @@ function handlePageChange(currentPage) {
 
 // const bookElement = document.getElementById("demoBookExample");
 
-bookElement.addEventListener("mousedown", () => {
-  hideSlider();
+bookElement.addEventListener("mousedown", (e) => {
+  if (!e.target.closest(".chapter-audio")) {
+    hideSlider();
+  }
 });
 
-bookElement.addEventListener("touchstart", () => {
-  hideSlider();
+bookElement.addEventListener("touchstart", (e) => {
+  if (!e.target.closest(".chapter-audio")) {
+    hideSlider();
+  }
 });
 
 pageFlip.on("flip", (e) => {
   handlePageChange(e.data);
   updateChapter(e.data);
   handlePageChange(e.data);
-
-  // Фікс z-index після перегортання
-  setTimeout(() => {
-    const pages = document.querySelectorAll(".page");
-    pages.forEach((page, index) => {
-      page.style.zIndex = pages.length - index;
-    });
-  }, 100);
 });
 
 // Показати слайдер при початку

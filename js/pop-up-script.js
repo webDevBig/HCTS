@@ -8,6 +8,8 @@ let currentVideos = [];
 let currentVideoIndex = 0;
 
 function openVideoPopup(chapterIndex, videoIndex = 0) {
+  document.dispatchEvent(new CustomEvent("stopAllAudio"));
+
   currentVideos = SLIDER_DATA[chapterIndex].videos;
   currentVideoIndex = videoIndex;
 

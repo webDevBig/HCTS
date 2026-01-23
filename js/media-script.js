@@ -71,6 +71,7 @@ chaptersAudioMedia.forEach(({ btn, audios }) => {
         await currentAudio.play();
       } else {
         currentAudio = audioEls;
+        button.classList.add("pause");
         for (let a of audioEls) {
           a.currentTime = 0;
           await a.play();
@@ -90,6 +91,19 @@ chaptersAudioMedia.forEach(({ btn, audios }) => {
       };
     } catch (err) {
       console.error("Media playback failed:", err);
+    }
+  });
+
+  document.addEventListener("stopAllAudio", () => {
+    if (currentAudio) {
+      if (Array.isArray(currentAudio)) {
+        currentAudio.forEach((a) => a.pause());
+      } else {
+        currentAudio.pause();
+      }
+      if (currentBtn) currentBtn.classList.remove("pause");
+      currentAudio = null;
+      currentBtn = null;
     }
   });
 });
