@@ -1,13 +1,3 @@
-:root {
-  --page-count: 20;
-  --page-scroll: 30;
-  --underline: rgba(64, 64, 64, 0.4);
-  --spine: #000;
-  --cover: #1a1a1a;
-  --insert: #d9d9d9;
-  --page: #e6e6e6;
-}
-
 /* .book__cover {
   border-radius: 0 5% 5% 0;
   height: 100%;
@@ -54,6 +44,24 @@
   border-radius: 16px;
   position: relative;
 }
+/* .page.page-mobile .page-content {
+  display: none;
+} */
+
+.page-content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+
+  padding: 50px 10px;
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+.page-content img {
+  max-width: 70%;
+}
 
 .page--left {
   border-right: 0;
@@ -65,4 +73,12 @@
   border-left: 0;
   border-radius: 0 16px 16px 0;
   box-shadow: inset 7px 0 30px -7px rgba(0, 0, 0, 0.4);
+}
+
+.flip-book .page {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
 }

@@ -41,6 +41,9 @@
   section.book-section p {
     font-size: 16px;
   }
+  section.book-section .page-content img {
+    max-width: 60%;
+  }
   section.book-section button {
     width: 222px;
     font-size: 16px;
@@ -57,6 +60,9 @@
   section.book-section img.girl-img {
     max-width: 280px;
   }
+  .carousel {
+    height: 244px;
+  }
   .carousel h2 {
     font-size: 23px;
   }
@@ -65,8 +71,8 @@
     height: 62px;
   }
   .carousel .carousel-item {
-    width: 306px;
-    height: 229px;
+    width: 365px;
+    height: 244px;
   }
   .carousel .wave-text span {
     font-size: 3rem;
@@ -86,11 +92,14 @@
   section .about-section ul {
     gap: 25px;
   }
-  section .about-section ul a {
+  section .about-section ul li {
     font-size: 24px;
   }
   section.book-section img.girl-img {
     max-width: 230px;
+  }
+  section.book-section .wave-text span {
+    font-size: 3.6rem;
   }
   section.sticky-section .animated-sun-box .note {
     margin: 18px 0 -12px;
@@ -101,6 +110,7 @@
   }
   .carousel {
     height: 200px;
+    width: 800px;
   }
   .carousel i {
     width: 83px;
@@ -153,13 +163,23 @@
     font-size: 14px;
   }
   section.book-section button {
-    font-size: 14px;
+    font-size: 13px;
+    margin-top: 19px;
+    padding: 8px;
+  }
+  section.book-section button i {
+    width: 16px;
+    height: 16px;
   }
   section.book-section .open-form {
     font-size: 14px;
   }
+  section.book-section .border-box {
+    padding: 27px 20px;
+  }
   .carousel {
     height: 140px;
+    width: 700px;
   }
   .carousel h2 {
     font-size: 19px;
@@ -209,10 +229,6 @@
   }
   section.book-section img.sun-img {
     max-width: 42%;
-  }
-  .book {
-    width: 41vw;
-    height: 72vh;
   }
   .carousel {
     height: 200px;
@@ -308,7 +324,7 @@
     gap: 16px;
     margin: 100px auto 0;
   }
-  section .about-section ul a {
+  section .about-section ul li {
     font-size: 16px;
   }
   section .about-section ul i {
@@ -332,6 +348,7 @@
   }
   section.book-section .border-box {
     padding: 18px 13px;
+    margin: 0;
   }
   section.book-section .open-form {
     border-radius: 26px;
@@ -339,21 +356,15 @@
   section.book-section img {
     max-width: 90%;
   }
+  section.book-section img.sun-img {
+    margin: 30px 0 0 auto;
+  }
   section.book-section button {
     width: 95%;
   }
   .carousel {
     width: 90%;
     height: 200px;
-  }
-  .book {
-    width: 50vw;
-  }
-  .page__half {
-    padding: 38px 0;
-  }
-  .book__cover--front .page__half--back {
-    padding-left: 24px;
   }
   footer {
     padding: 25px 0;
@@ -405,6 +416,9 @@
   section .section h3 span {
     font-size: 16px;
   }
+  section.sticky-section {
+    height: 150vh;
+  }
   section.sticky-section h3 {
     font-size: 22px;
   }
@@ -416,23 +430,26 @@
     padding: 40px 0 80px;
   }
   section .about-section h1 {
-    font-size: 31px;
+    font-size: 25px;
     margin: 0px 0 40px;
   }
-  section .book {
-    width: 100vw;
-    left: 100%;
-  }
-  section .page__half--front {
-    display: none;
-  }
-  section .book__page-mobile {
-    display: flex;
+  section .about-section .text {
+    font-size: 13px;
   }
 }
 @media all and (max-height: 1000px) {
-  .carousel {
-    top: 74vh;
+  .sticky-carousel {
+    top: 85%;
+  }
+  .page-content {
+    padding: 25px 10px;
+  }
+  section.book-section .border-box {
+    margin: 18px 0 0;
+    padding: 27px 40px;
+  }
+  section.book-section .page-content img.sun-img {
+    max-width: 35%;
   }
 }
 @media all and (max-height: 750px) {
@@ -451,36 +468,25 @@
   section.book-section .border-box {
     padding: 23px 30px;
   }
-  .book {
-    height: 76vh;
+  section .sticky-carousel {
+    top: 81vh;
   }
 }
 @media (max-height: 650px) {
   section.book-section {
     gap: 7px;
   }
-  .page__half {
-    padding: 20px 0;
-  }
-  .book__page:not(.book__cover) .page__half {
-    border-radius: 17px;
-  }
 }
 @media (max-height: 649px) {
-  .carousel {
+  .sticky-carousel {
     top: 80vh;
   }
 }
 @media (min-height: 1100px) {
-  .book {
-    height: 813px;
-    max-height: 813px;
-  }
   .carousel {
     z-index: 1;
     height: 300px;
     width: 100%;
-    top: 405px;
   }
   section.book-section {
     justify-content: center;

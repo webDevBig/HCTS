@@ -1,29 +1,6 @@
 //animation for the sun at the intro section
 
 const mm = gsap.matchMedia();
-gsap.from(".animated-sun-box-full", {
-  y: -300,
-  opacity: 0,
-  scrollTrigger: {
-    trigger: ".intro-section",
-    start: "top 70%",
-    end: "top 40%",
-    scrub: true,
-  },
-});
-
-ScrollTrigger.create({
-  trigger: ".animated-sun-box-full",
-  start: "top 40%",
-  end: "bottom bottom",
-  onEnter: () => {
-    document.querySelector(".animated-sun-box-full .sun-box").classList.add("animate-before");
-  },
-  onLeaveBack: () => {
-    document.querySelector(".animated-sun-box-full .sun-box").classList.remove("animate-before");
-  },
-});
-
 const lines = document.querySelectorAll(".sun-rays line");
 
 lines.forEach((line) => {
@@ -258,58 +235,6 @@ gsap.from(".about-section .text-left", {
   },
 });
 
-gsap.from(".about-section .text-right", {
-  x: 300,
-  opacity: 0,
-  scrollTrigger: {
-    trigger: ".about-section .text-right",
-    start: "top 90%",
-    end: "top 50%",
-    scrub: true,
-  },
-});
-
-mm.add("(max-width: 480px)", () => {
-  gsap.from(".about-section .text-right li", {
-    x: 160,
-    opacity: 0,
-    stagger: 0.05,
-    scrollTrigger: {
-      trigger: ".about-section .text-right",
-      start: "top 99%",
-      end: "top 50%",
-      scrub: true,
-    },
-  });
-});
-mm.add("(max-width: 768px)", () => {
-  gsap.from(".about-section .text-right li", {
-    x: 160,
-    opacity: 0,
-    stagger: 0.15,
-    scrollTrigger: {
-      trigger: ".about-section .text-right",
-      start: "top 90%",
-      end: "top 70%",
-      scrub: true,
-    },
-  });
-});
-
-mm.add("(min-width: 769px)", () => {
-  gsap.from(".about-section .text-right li", {
-    x: 200,
-    opacity: 0,
-    stagger: 0.15,
-    scrollTrigger: {
-      trigger: ".about-section .text-right",
-      start: "top 90%",
-      end: "top 50%", // ⬅️ для десктопу
-      scrub: true,
-    },
-  });
-});
-
 //starts animation
 
 function initHairStars() {
@@ -377,17 +302,3 @@ document.addEventListener("DOMContentLoaded", initHairStars);
 
   window.addEventListener("scroll", checkScroll);
 })();
-
-// **********
-
-// ScrollTrigger.create({
-//   trigger: ".book-section",
-//   start: "top 10%",
-//   end: "bottom bottom",
-//   onEnter: () => {
-//     document.querySelector(".book-section .animated-sun-box-chapters").classList.add("animate-before");
-//   },
-//   onLeaveBack: () => {
-//     document.querySelector(".book-section .animated-sun-box-chapters").classList.remove("animate-before");
-//   },
-// });

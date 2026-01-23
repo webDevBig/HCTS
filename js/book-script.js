@@ -1,87 +1,121 @@
-const { gsap, ScrollTrigger } = window;
-
-gsap.registerPlugin(ScrollTrigger);
-
-const mm = gsap.matchMedia();
-
-const PAGES = [...document.querySelectorAll(".book__page")];
-const BOOK = document.querySelector(".book");
-
-const noteEl = document.querySelector(".animated-sun-box-chapters .note");
-const titleEl = document.querySelector(".animated-sun-box-chapters h3");
-
-const scrollPerPage = 25;
-const totalScroll = (PAGES.length - 1) * scrollPerPage;
-
 const CHAPTERS_DESKTOP = [
-  { note: "Chapter 1", title: "HARLEM" },
-  { note: "Chapter 2", title: "HOLLYWOOD" },
-  { note: "Chapter 3", title: "HARVARD" },
-  { note: "Chapter 4", title: "HAIRIETTE" },
-  { note: "Chapter 5", title: "ENTER YOUR MAGIC NATION" },
-  { note: "Chapter 6", title: "BUILD YOUR WORLD" },
+  {
+    note: "Chapter 1",
+    title: "HARLEM",
+  },
+  {
+    note: "Chapter 2",
+    title: "HOLLYWOOD",
+  },
+  {
+    note: "Chapter 3",
+    title: "HARVARD",
+  },
+  {
+    note: "Chapter 4",
+    title: "HAIRIETTE",
+  },
+  {
+    note: "Chapter 5",
+    title: "ENTER YOUR MAGIC NATION",
+  },
+  {
+    note: "Chapter 6",
+    title: "BUILD YOUR WORLD",
+  },
 ];
 
-const CHAPTERS_MOBILE = [
-  { note: "Chapter 1", title: "HARLEM" },
-  { note: "Chapter 2", title: "HOLLYWOOD" },
-  { note: "Chapter 3", title: "HARVARD" },
-  { note: "Chapter 4", title: "HAIRIETTE" },
-  { note: "Chapter 5", title: "ENTER YOUR MAGIC NATION" },
-  { note: "Chapter 5", title: "ENTER YOUR MAGIC NATION" },
-  { note: "Chapter 6", title: "BUILD YOUR WORLD" },
-];
-let CHAPTERS_CURRENT = [];
-let currentChapter = -1;
+let pageFlip;
 
-function updateChapter(index) {
-  if (index === currentChapter || !CHAPTERS_CURRENT[index]) return;
-  currentChapter = index;
+function initBook() {
+  const width = window.innerWidth;
+  // const height = window.innerHeight;
+  // Знищити попередній інстанс
+  if (pageFlip) {
+    pageFlip.destroy();
+  }
 
-  gsap
-    .timeline()
-    .to([noteEl, titleEl], {
-      opacity: 0,
-      y: -10,
-      duration: 0.25,
-      ease: "power2.in",
-    })
-    .add(() => {
-      noteEl.textContent = CHAPTERS_CURRENT[index].note;
-      titleEl.textContent = CHAPTERS_CURRENT[index].title;
-    })
-    .to([noteEl, titleEl], {
-      opacity: 1,
-      y: 0,
-      duration: 0.35,
-      ease: "power2.out",
-    });
-}
-mm.add("(min-width: 769px)", () => {
-  CHAPTERS_CURRENT = CHAPTERS_DESKTOP;
-});
+  let bookWidth, bookHeight, portrait;
 
-mm.add("(max-width: 768px)", () => {
-  CHAPTERS_CURRENT = CHAPTERS_MOBILE;
-});
+  if (width < 768) {
+    // Мобільні
+    bookWidth = width * 0.85;
+    bookHeight = bookWidth * 1.8;
+    portrait = true;
+  } else if (width < 1024) {
+    // Планшети
+    bookWidth = 300;
+    bookHeight = bookWidth * 2.2;
+    portrait = false;
+  } else if (width < 1281) {
+    // Планшети
+    bookWidth = 350;
+    bookHeight = bookWidth * 1.4;
+    portrait = false;
+  } else {
+    // Десктоп
+    bookWidth = 600;
+    bookHeight = 700;
+    portrait = false;
+  }
 
-gsap.set(BOOK, {
-  opacity: 0,
-  visibility: "hidden",
-});
-
-PAGES.forEach((page, index) => {
-  gsap.set(page, {
-    rotateY: 0,
-    zIndex: PAGES.length - index,
-    transformStyle: "preserve-3d",
+  pageFlip = new St.PageFlip(document.getElementById("demoBookExample"), {
+    width: bookWidth,
+    height: bookHeight,
+    size: "fixed",
+    usePortrait: portrait,
+    showCover: false,
+    startPage: 0,
+    mobileScrollSupport: portrait,
+    // mobileScrollSupport: false,
+    drawShadow: true,
   });
+
+  pageFlip.loadFromHTML(document.querySelectorAll(".page"));
+
+  const cover = document.querySelector("#book-cover");
+
+  // Для розгорнутої книги (2 сторінки) - ширина подвоюється на десктопі
+  const totalWidth = portrait ? bookWidth : bookWidth * 2;
+  const containerWidth = totalWidth * 1.05; // +5%
+
+  cover.style.width = `${containerWidth * 1.05}px`;
+  // cover.style.height = `${bookHeight * 1.05}px`; // +5% до висоти теж
+
+  console.log("Container width:", containerWidth);
+}
+
+// Ініціалізація
+initBook();
+
+// Resize з debounce
+let resizeTimer;
+window.addEventListener("resize", () => {
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(initBook, 300);
 });
 
-gsap.set([noteEl, titleEl], {
-  opacity: 0,
-  y: 10,
-});
+function updateChapter(pageIndex) {
+  const chapterIndex = Math.floor(pageIndex / 2);
+  if (chapterIndex >= CHAPTERS_DESKTOP.length) return;
+
+  const { note, title } = CHAPTERS_DESKTOP[chapterIndex];
+  const box = document.querySelector(".animated-sun-box-chapters");
+
+  box.style.opacity = 0;
+  setTimeout(() => {
+    box.querySelector(".note").textContent = note;
+    box.querySelector("h3").textContent = title;
+    box.style.opacity = 1;
+  }, 200);
+}
+
+// let pageFlip;
+let sliderVisible = false;
+let currentSliderChapter = -1;
+
+const sliderWrapper = document.querySelector(".sticky-carousel");
+const carousel = document.querySelector(".carousel");
 
 const SLIDER_DATA = [
   {
@@ -171,11 +205,6 @@ const SLIDER_DATA = [
     videos: ["./assets/videos/NanaGrace.mov", "./assets/videos/Macarena.mov", "./assets/videos/MomandDad.mov"],
   },
 ];
-const sliderWrapper = document.querySelector(".sticky-carousel");
-const carousel = document.querySelector(".carousel");
-
-let sliderVisible = false;
-let currentSliderChapter = -1;
 
 function renderSlider(chapterIndex) {
   if (!SLIDER_DATA[chapterIndex]) return;
@@ -212,9 +241,10 @@ function showSlider() {
 
   gsap.to(sliderWrapper, {
     autoAlpha: 1,
+    opacity: 1,
     zIndex: 1,
     y: 0,
-    duration: 0.4,
+    duration: 0.3,
     ease: "power2.out",
   });
 }
@@ -225,92 +255,52 @@ function hideSlider() {
 
   gsap.to(sliderWrapper, {
     autoAlpha: 0,
-    zIndex: 0,
+    zIndex: -1,
+    opacity: 0,
     y: 0,
-    duration: 0.3,
+    duration: 0.2,
     ease: "power2.in",
   });
 }
 
-PAGES.forEach((page, index) => {
-  if (index === PAGES.length - 1) return;
+// Обробник зміни сторінки
+function handlePageChange(currentPage) {
+  // Визначаємо індекс розгортки (пара сторінок)
+  const spreadIndex = Math.floor(currentPage / 2);
 
-  ScrollTrigger.create({
-    trigger: ".book-section",
-    scrub: true,
-    start: () => `top+=${index * scrollPerPage}% 20%`,
-    end: () => `top+=${(index + 1) * scrollPerPage}% 20%`,
+  // Показувати слайдер тільки на перших 4 розгортках (індекси 0-3)
+  const isSliderChapter = spreadIndex < 4;
 
-    onUpdate(self) {
-      const progress = self.progress;
-      const rotation = -180 * self.progress;
-      page.style.transform = `rotateY(${rotation}deg)`;
+  if (isSliderChapter) {
+    if (currentSliderChapter !== spreadIndex) {
+      currentSliderChapter = spreadIndex;
+      renderSlider(spreadIndex);
+    }
+    showSlider();
+  } else {
+    hideSlider();
+  }
+}
 
-      const isSliderChapter = index < 4;
+const bookElement = document.getElementById("demoBookExample");
 
-      if (progress > 0.2 && progress < 0.9) {
-        hideSlider();
-      }
-      if (progress >= 0.9) {
-        updateChapter(index);
-
-        if (isSliderChapter) {
-          if (currentSliderChapter !== index) {
-            currentSliderChapter = index;
-            renderSlider(index);
-          }
-          showSlider();
-        } else {
-          hideSlider();
-        }
-      }
-      if (progress < 0.2) {
-        updateChapter(index - 1);
-
-        if (index - 1 < 4 && index > 0) {
-          if (currentSliderChapter !== index - 1) {
-            currentSliderChapter = index - 1;
-            renderSlider(index - 1);
-          }
-          showSlider();
-        } else {
-          hideSlider();
-        }
-      }
-
-      if (self.progress >= 0.5) {
-        updateChapter(index);
-        page.style.zIndex = index;
-        page.style.pointerEvents = "none";
-      } else {
-        updateChapter(index - 1);
-        page.style.zIndex = PAGES.length - index;
-        page.style.pointerEvents = "auto";
-      }
-    },
-  });
+bookElement.addEventListener("mousedown", () => {
+  hideSlider();
+  console.log("mousedown - hide slider");
 });
 
-ScrollTrigger.create({
-  trigger: ".book-section",
-  start: "top 60%",
-  once: true,
-  onEnter() {
-    gsap.to(BOOK, {
-      opacity: 1,
-      visibility: "visible",
-      duration: 0.6,
-      ease: "power2.out",
-    });
-    updateChapter(0);
-  },
+bookElement.addEventListener("touchstart", () => {
+  hideSlider();
+  console.log("touchstart - hide slider");
 });
 
-ScrollTrigger.create({
-  trigger: ".book-section",
-  start: "top 2%",
-  end: `+=${totalScroll}%`,
-  pin: true,
-  scrub: 1,
-  // anticipatePin: 1,
+pageFlip.on("flip", (e) => {
+  handlePageChange(e.data);
+  updateChapter(e.data);
+  console.log("here2");
 });
+
+// Показати слайдер при початку
+renderSlider(0);
+showSlider();
+updateChapter(0);
