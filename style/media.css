@@ -442,6 +442,7 @@
     height: fit-content;
     background-size: contain;
     padding: 50px 0;
+    background-position: top center;
   }
 }
 @media all and (max-width: 480px) {
