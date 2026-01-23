@@ -470,6 +470,11 @@
   }
 }
 @media all and (min-width: 769px) and (max-height: 750px) {
+  .sticky-carousel {
+    top: 65%;
+  }
+}
+@media all and (min-width: 769px) and (max-height: 750px) {
   section.book-section {
     gap: 20px;
   }
