@@ -142,10 +142,12 @@
   z-index: 2;
   background-color: transparent;
 }
+
 .splide__arrow.splide__arrow--next,
 .splide__arrow.splide__arrow--prev {
   background: transparent;
 }
+
 .splide__arrow.splide__arrow--next:hover,
 .splide__arrow.splide__arrow--prev:hover {
   box-shadow: none;
@@ -214,4 +216,57 @@ section.book-section .splide__pagination__page {
   height: 10px;
   transform: scale(1);
   padding: 0;
+}
+
+.book-nav {
+  position: absolute;
+}
+
+.book-nav.prev {
+  position: absolute;
+  /* top: 50%; */
+  left: 5%;
+  background-image: url(../assets/imgs/arrow-down.svg);
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: rotate(90deg) scale(0.7);
+  height: 50px;
+  width: 100px;
+  background-color: transparent;
+  filter: invert(1);
+  opacity: 0.4;
+  transition: all 0.3s;
+}
+
+.book-nav.next {
+  position: absolute;
+  /* top: 50%; */
+  right: 5%;
+  background-image: url(../assets/imgs/arrow-down.svg);
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: rotate(-90deg) scale(0.7);
+  height: 50px;
+  width: 100px;
+  background-color: transparent;
+  filter: invert(1);
+  opacity: 0.4;
+  transition: all 0.3s;
+}
+
+.book-nav.next:hover,
+.book-nav.prev:hover {
+  opacity: 1;
+  box-shadow: none;
+  transform: scale(1);
+}
+
+.book-nav.prev:hover {
+  transform: rotate(90deg) scale(1);
+}
+
+.book-nav.next:hover {
+  transform: rotate(-90deg) scale(1);
 }
