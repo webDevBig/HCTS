@@ -234,7 +234,7 @@
     height: 200px;
   }
   .carousel .carousel-item {
-    height: 200px;
+    height: 198px;
   }
 }
 @media all and (max-width: 768px) {

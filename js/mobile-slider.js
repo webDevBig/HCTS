@@ -34,6 +34,8 @@ document.addEventListener("DOMContentLoaded", () => {
     type: "slide",
     perPage: 1,
     // perMove: 1,
+    drag: false,
+    wheel: false,
     arrows: true,
     pagination: true,
     breakpoints: {
@@ -65,6 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
       box.classList.add("is-visible");
     }, 150);
   }
+
   function onChapterChange(chapterIndex) {
     const isSliderChapter = chapterIndex >= 0 && chapterIndex < 4;
     if (!isSliderChapter) {
