@@ -396,6 +396,9 @@
   #image-carousel {
     display: block;
   }
+  .carousel {
+    display: none;
+  }
 }
 @media all and (max-width: 480px) {
   .content {
