@@ -527,7 +527,9 @@
       }
     }
   }
-
+  .sticky-carousel {
+    width: 100%;
+  }
   .carousel {
     width: 90%;
     height: 200px;
@@ -546,6 +548,9 @@
   .content {
     max-width: 90%;
     margin: 0 auto;
+  }
+  .container {
+    background-image: none;
   }
 
   .sun-box {
@@ -639,7 +644,7 @@
 
 @media all and (max-height: 1000px) {
   .sticky-carousel {
-    top: 85%;
+    // top: 85%;
   }
 
   .page-content {
@@ -694,7 +699,7 @@
     }
 
     .sticky-carousel {
-      top: 81vh;
+      // top: 81vh;
     }
   }
 }
@@ -709,7 +714,7 @@
 
 @media (max-height: 649px) {
   .sticky-carousel {
-    top: 80vh;
+    // top: 80vh;
   }
 }
 

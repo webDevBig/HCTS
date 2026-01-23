@@ -362,6 +362,9 @@
   section.book-section button {
     width: 95%;
   }
+  .sticky-carousel {
+    width: 100%;
+  }
   .carousel {
     width: 90%;
     height: 200px;
@@ -377,6 +380,9 @@
   .content {
     max-width: 90%;
     margin: 0 auto;
+  }
+  .container {
+    background-image: none;
   }
   .sun-box {
     width: 80px;
@@ -438,9 +444,6 @@
   }
 }
 @media all and (max-height: 1000px) {
-  .sticky-carousel {
-    top: 85%;
-  }
   .page-content {
     padding: 25px 10px;
   }
@@ -468,18 +471,10 @@
   section.book-section .border-box {
     padding: 23px 30px;
   }
-  section .sticky-carousel {
-    top: 81vh;
-  }
 }
 @media (max-height: 650px) {
   section.book-section {
     gap: 7px;
-  }
-}
-@media (max-height: 649px) {
-  .sticky-carousel {
-    top: 80vh;
   }
 }
 @media (min-height: 1100px) {

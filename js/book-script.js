@@ -55,7 +55,7 @@ function initBook() {
   } else {
     // Десктоп
     bookWidth = 600;
-    bookHeight = 700;
+    bookHeight = 600;
     portrait = false;
   }
 
@@ -80,7 +80,7 @@ function initBook() {
   const containerWidth = totalWidth * 1.05; // +5%
 
   cover.style.width = `${containerWidth * 1.05}px`;
-  // cover.style.height = `${bookHeight * 1.05}px`; // +5% до висоти теж
+  cover.style.height = `${bookHeight * 1.02}px`; // +5% до висоти теж
 
   console.log("Container width:", containerWidth);
 }
@@ -240,10 +240,7 @@ function showSlider() {
   sliderVisible = true;
 
   gsap.to(sliderWrapper, {
-    autoAlpha: 1,
     opacity: 1,
-    zIndex: 1,
-    y: 0,
     duration: 0.3,
     ease: "power2.out",
   });
