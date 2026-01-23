@@ -99,11 +99,11 @@
 #image-carousel {
   width: 90%;
   /* height: 600px; */
-  /* background-image: url(../assets/imgs/Openbook1.png);
+  background-image: url(../assets/imgs/Openbook1.png);
   background-position: center top;
   background-repeat: no-repeat;
-  background-size: 109% 100%; */
-  padding: 15px 13px;
+  background-size: 109% 100%;
+  padding: 15px 13px 26px;
 }
 
 .splide .splide__arrow {
@@ -140,7 +140,6 @@
 
   position: absolute;
   z-index: 2;
-  /* top: 45%; */
   background-color: transparent;
 }
 .splide__arrow.splide__arrow--next,
