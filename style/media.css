@@ -434,6 +434,7 @@
   }
   .carousel {
     width: 80%;
+    bottom: 5%;
   }
   section.book-section {
     position: relative;
