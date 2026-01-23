@@ -97,11 +97,11 @@
 }
 #image-carousel {
   width: 90%;
-  height: 70vh;
-  background-image: url(../assets/imgs/Openbook1.png);
+  height: 600px;
+  /* background-image: url(../assets/imgs/Openbook1.png);
   background-position: center top;
   background-repeat: no-repeat;
-  background-size: 109% 100%;
+  background-size: 109% 100%; */
   padding: 15px 13px;
 }
 .splide .splide__arrow {

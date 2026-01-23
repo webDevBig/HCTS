@@ -97,10 +97,11 @@ function initBook() {
       });
     }
   });
-
-  setTimeout(() => {
-    pageFlip.loadFromHTML(document.querySelectorAll(".page"));
-  }, 50);
+  if (window.innerWidth > 768) {
+    setTimeout(() => {
+      pageFlip.loadFromHTML(document.querySelectorAll(".page"));
+    }, 50);
+  }
 
   const cover = document.querySelector("#book-cover");
 
