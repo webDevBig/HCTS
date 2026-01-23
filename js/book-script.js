@@ -175,15 +175,15 @@ const SLIDER_DATA = [
         title: "Magic Nation",
         image: "./assets/imgs/chapter1-img3.png",
       },
-    ],
-    videos: ["./assets/videos/Culture.mov", "./assets/videos/Galaxy.mov", "./assets/videos/MagicNation.mov"],
-  },
-  {
-    slides: [
       {
         title: "CHARLIE AND BARBARA",
         image: "./assets/imgs/chapter2-img1.png",
       },
+    ],
+    videos: ["./assets/videos/Culture.mov", "./assets/videos/Galaxy.mov", "./assets/videos/MagicNation.mov", "./assets/videos/CharlieandBarbara.mov"],
+  },
+  {
+    slides: [
       {
         title: "Reading and Mental Health",
         image: "./assets/imgs/chapter2-img2.png",
@@ -201,13 +201,7 @@ const SLIDER_DATA = [
         image: "./assets/imgs/chapter2-img5.png",
       },
     ],
-    videos: [
-      "./assets/videos/CharlieandBarbara.mov",
-      "./assets/videos/ReadingandMentalHealth.mov",
-      "./assets/videos/ArtificialIntelligence.mov",
-      "./assets/videos/ChapterBook.mov",
-      "./assets/videos/EsperanzaandEduardo.mov",
-    ],
+    videos: ["./assets/videos/ReadingandMentalHealth.mov", "./assets/videos/ArtificialIntelligence.mov", "./assets/videos/ChapterBook.mov", "./assets/videos/EsperanzaandEduardo.mov"],
   },
   {
     slides: [

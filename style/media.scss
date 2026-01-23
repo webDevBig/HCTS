@@ -102,7 +102,7 @@
 
     .carousel-item {
       width: 365px;
-      height: 244px;
+      height: 242px;
     }
 
     .wave-text {
@@ -115,7 +115,19 @@
 
 @media all and (max-width: 1440px) {
   section {
+    .turn-video-section {
+      .btn {
+        width: 255px;
+        height: 61px;
+        font-size: 20px;
+      }
+    }
+
     .about-section {
+      h1 {
+        font-size: 54px;
+      }
+
       img {
         max-width: 500px;
       }
@@ -125,15 +137,22 @@
       }
 
       .text {
-        font-size: 20px;
+        font-size: 18px;
         max-width: 500px;
       }
 
       ul {
-        gap: 25px;
+        gap: 20px;
 
         li {
-          font-size: 24px;
+          font-size: 20px;
+        }
+
+        i {
+          width: 30px;
+          height: 30px;
+          margin: 0 20px 0 0;
+          background-size: 13px;
         }
       }
     }
@@ -282,7 +301,7 @@
 
     .carousel-item {
       width: 220px;
-      height: 140px;
+      height: 138px;
     }
   }
 }
@@ -540,7 +559,7 @@
 
   .carousel {
     width: 90%;
-    height: 200px;
+    height: 202px;
   }
 
   footer {
@@ -583,6 +602,7 @@
     &.book-section {
       position: relative;
     }
+
     &.sticky-section {
       height: fit-content;
     }
@@ -688,6 +708,7 @@
     width: 260px;
   }
 }
+
 @media all and (max-width: 325px) {
   section.book-section p {
     font-size: 13px;
@@ -791,7 +812,7 @@
 @media all and (min-width: 769px) and (min-height: 1100px) {
   .carousel {
     z-index: 1;
-    height: 300px;
+    height: 302px;
   }
 
   section.book-section {
