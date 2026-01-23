@@ -241,6 +241,7 @@ function showSlider() {
 
   gsap.to(sliderWrapper, {
     opacity: 1,
+    zIndex: 1,
     duration: 0.3,
     ease: "power2.out",
   });

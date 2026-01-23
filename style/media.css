@@ -375,14 +375,14 @@
   footer p {
     font-size: 12px;
   }
+  .container {
+    background-image: none;
+  }
 }
 @media all and (max-width: 480px) {
   .content {
     max-width: 90%;
     margin: 0 auto;
-  }
-  .container {
-    background-image: none;
   }
   .sun-box {
     width: 80px;
@@ -481,7 +481,6 @@
   .carousel {
     z-index: 1;
     height: 300px;
-    width: 100%;
   }
   section.book-section {
     justify-content: center;
