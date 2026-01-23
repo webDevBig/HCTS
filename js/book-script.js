@@ -29,20 +29,13 @@ let pageFlip;
 
 function initBook() {
   const width = window.innerWidth;
-  // const height = window.innerHeight;
-  // Знищити попередній інстанс
   if (pageFlip) {
     pageFlip.destroy();
   }
 
   let bookWidth, bookHeight, portrait;
 
-  if (width < 768) {
-    // Мобільні
-    bookWidth = width * 0.85;
-    bookHeight = bookWidth * 1.8;
-    portrait = true;
-  } else if (width < 1024) {
+  if (width < 1024) {
     // Планшети
     bookWidth = 300;
     bookHeight = bookWidth * 2.2;
@@ -66,7 +59,6 @@ function initBook() {
     usePortrait: portrait,
     showCover: false,
     startPage: 0,
-    // mobileScrollSupport: portrait,
     mobileScrollSupport: false,
     drawShadow: true,
     flippingTime: 600,
@@ -109,11 +101,9 @@ bookElement.addEventListener(
 );
 
 // Залишаємо тільки touchstart/touchend для кліків
-// bookElement.addEventListener("touchstart", (e) => {
-//   hideSlider();
-//   console.log("touchstart - hide slider");
-//   // Клік спрацює автоматично
-// });
+bookElement.addEventListener("touchstart", (e) => {
+  hideSlider();
+});
 
 function updateChapter(pageIndex) {
   const chapterIndex = Math.floor(pageIndex / 2);
@@ -129,7 +119,6 @@ function updateChapter(pageIndex) {
     box.style.opacity = 1;
   }, 200);
 }
-
 let sliderVisible = false;
 let currentSliderChapter = -1;
 
@@ -228,7 +217,7 @@ const SLIDER_DATA = [
 function renderSlider(chapterIndex) {
   if (!SLIDER_DATA[chapterIndex]) return;
 
-  carousel.innerHTML = "";
+  // carousel.innerHTML = "";
 
   SLIDER_DATA[chapterIndex].slides.forEach((slide, slideIndex) => {
     const el = document.createElement("div");
@@ -305,9 +294,9 @@ bookElement.addEventListener("mousedown", () => {
   hideSlider();
 });
 
-// bookElement.addEventListener("touchstart", () => {
-//   hideSlider();
-// });
+bookElement.addEventListener("touchstart", () => {
+  hideSlider();
+});
 
 pageFlip.on("flip", (e) => {
   handlePageChange(e.data);
@@ -327,10 +316,3 @@ pageFlip.on("flip", (e) => {
 renderSlider(0);
 showSlider();
 updateChapter(0);
-
-document.getElementById("next-btn").addEventListener("click", () => {
-  pageFlip.flipNext();
-});
-document.getElementById("prev-btn").addEventListener("click", () => {
-  pageFlip.flipPrev();
-});

@@ -6,6 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
     <link href="style/matirealize.css" rel="stylesheet" />
+    <link href="
+https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
+" rel="stylesheet">
+
+
 
     <link href="style/book-style.css" rel="stylesheet" />
     <link href="style/main__style.css" rel="stylesheet" />
@@ -109,13 +114,13 @@
         <section class="book-section">
             <div class="animated-sun-box animated-sun-box-chapters" data-aos="fade-down" data-aos-duration="800">
                 <div class="sun-box"></div>
-                <p class="note"></p>
-                <h3></h3>
+                <p class="note"> Chapter 1</p>
+                <h3>HARLEM</h3>
             </div>
-            <div class="container" id="book-cover" data-aos="fade-down" data-aos-duration="800">
-               <div id="prev-btn"><div class="pulsating-circle"></div></div> 
-                <div class="flip-book" id="demoBookExample">
-                    <div class="page" data-density="hard">
+            <div class="container" id="book-cover">
+                <!-- <div class="pulsating-circle"></div> -->
+                <div class="flip-book desktop-book" id="demoBookExample">
+                    <div class="page">
                         <div class="page-content">
                             <div id="stars-group-1"></div>
                             <div id="stars-group-2"></div>
@@ -133,7 +138,7 @@
                         </div>
                     </div>
 
-                    <div class="page" data-density="hard">
+                    <div class="page">
                         <div class="page-content">
                             <div id="stars-group-1"></div>
                             <div id="stars-group-2"></div>
@@ -144,7 +149,7 @@
                             <img src="./assets/imgs/chapter1.png" loading="lazy" alt="image" />
                         </div>
                     </div>
-                    <div class="page" data-density="hard">
+                    <div class="page">
                         <div class="page-content">
                             <div id="stars-group-1"></div>
                             <div id="stars-group-2"></div>
@@ -341,8 +346,54 @@
                     </div>
 
                 </div>
-                <div id="next-btn"><div class="pulsating-circle"></div></div> 
+
+
+                <!-- <div class="pulsating-circle"></div> -->
             </div>
+            <section id="image-carousel" class="splide">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide">
+                                <div class="page-content">
+                                    <div id="stars-group-1"></div>
+                                    <div id="stars-group-2"></div>
+                                    <div id="stars-group-3"></div>
+                                    <div id="stars-group-4"></div>
+                                    <div id="stars-group-5"></div>
+                                    <div id="stars-group-6"></div>
+                                    <div class="clm">
+                                        <p>I was born in The Bronx but I was made in Harlem. I grew up in a place thick
+                                            with art
+                                            and food. Music and history. Culture! It is still all these things and more
+                                            for me.
+                                        </p>
+                                        <button id="play-chapter1">Listen to the story <i></i></button>
+                                        <audio id="audio-chapter1" src="./assets/audio/Harlem.m4a"></audio>
+                                    </div>
+                                </div>
+
+                        </li>
+                        <li class="splide__slide" style="background-color: black;">
+                            2
+                        </li>
+                        <li class="splide__slide" style="background-color: green;">
+                            3
+                        </li>
+                        <li class="splide__slide" style="background-color: red;">
+                            4
+                        </li>
+                        <li class="splide__slide" style="background-color: black;">
+                            5
+                        </li>
+                        <li class="splide__slide" style="background-color: black;">
+                            5
+                        </li>
+                        <li class="splide__slide" style="background-color: green;">
+                            6
+                        </li>
+                    </ul>
+                </div>
+            </section>
             <div class="sticky-carousel">
                 <div class="carousel"></div>
             </div>
@@ -420,8 +471,30 @@
     <script>
         AOS.init();
     </script>
+    <script src="
+https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
+"></script>
     <script src="./js/animation-script.js"></script>
     <script src="./js/book-script.js"></script>
+    <script src="./js/mobile-slider.js"></script>
+
+    <!-- Swiper JS -->
+    <script>
+        // new Splide("#image-carousel").mount();
+        // new Splide("#image-carousel", {
+        //     type: "loop",
+        //     height: "9rem",
+        //     perPage: 1,
+        //     arrows: true,
+        //     pagination:false,
+        //     breakpoints: {
+        //         640: {
+        //             height: "6rem",
+        //         },
+        //     },
+        // }).mount();
+    </script>
+
 </body>
 
 </html>

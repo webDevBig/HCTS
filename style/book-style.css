@@ -91,21 +91,65 @@
   align-items: flex-start;
 }
 
-#prev-btn,
-#next-btn {
-  width: 120px;
-  height: 100%;
-  background-color: red;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: absolute;
-  z-index: 2;
+.splide__slide img {
+  width: 100%;
+  height: auto;
+}
+.splide__slide {
+  width: 300px;
+  height: 200px;
+  background: red;
 }
 
-#prev-btn {
-  left: 0;
+.splide .splide__arrow {
+  top: 0;
+  bottom: 0;
+  height: 100%;
+  transform: none;
+  border-radius: unset;
+  width: 50px;
+  opacity: 0.9;
+  svg {
+    filter: invert(1);
+    width: 24px;
+    height: 24px;
+  }
 }
-#next-btn {
+.splide__arrow.splide__arrow--prev {
+  left: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+}
+.splide__arrow.splide__arrow--next {
   right: 0;
+  background: linear-gradient(270deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+}
+.splide__arrows {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.animated-sun-box-chapters {
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.animated-sun-box-chapters.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sticky-carousel {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.sticky-carousel.is-visible {
+  opacity: 1;
+  pointer-events: auto;
 }

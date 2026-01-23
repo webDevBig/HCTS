@@ -379,6 +379,14 @@
     font-size: 12px;
   }
 }
+@media all and (max-width: 600px) {
+  .flip-book {
+    display: none;
+  }
+  section .container {
+    display: none;
+  }
+}
 @media all and (max-width: 480px) {
   .content {
     max-width: 90%;
