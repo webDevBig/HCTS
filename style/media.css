@@ -472,6 +472,11 @@
     width: 260px;
   }
 }
+@media all and (max-width: 325px) {
+  section.book-section p {
+    font-size: 13px;
+  }
+}
 @media all and (min-width: 769px) and (max-height: 1000px) {
   .page-content {
     padding: 25px 10px;

@@ -298,7 +298,7 @@ function hideSlider() {
 
   gsap.to(sliderWrapper, {
     autoAlpha: 0,
-    zIndex: 0,
+    zIndex: -1,
     y: 0,
     duration: 0.3,
     ease: "power2.in",
