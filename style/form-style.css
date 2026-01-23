@@ -356,6 +356,11 @@ img {
     padding: 11px 26px;
   }
 
+  .yellow-form .question-text,
+  .yellow-form textarea {
+    font-size: 16px;
+  }
+
   .box form .row input {
     font-size: 18px;
     width: calc(100% - 117px);
@@ -382,6 +387,7 @@ img {
     width: 130px;
     height: 51px;
   }
+
   .row {
     gap: 65px;
   }
