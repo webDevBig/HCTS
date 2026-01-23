@@ -69,7 +69,7 @@
   .carousel h2 {
     font-size: 23px;
   }
-  .carousel i {
+  .carousel a {
     width: 83px;
     height: 62px;
   }
@@ -129,7 +129,7 @@
     height: 200px;
     width: 800px;
   }
-  .carousel i {
+  .carousel a {
     width: 83px;
     height: 62px;
   }
@@ -201,7 +201,7 @@
   .carousel h2 {
     font-size: 19px;
   }
-  .carousel i {
+  .carousel a {
     width: 52px;
     height: 39px;
   }

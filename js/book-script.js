@@ -258,12 +258,18 @@ function renderSlider(chapterIndex) {
     el.style.backgroundSize = "cover";
     el.style.backgroundPosition = "center";
 
-    el.innerHTML = `<i></i><h2 class="h2">${slide.title}</h2>`;
-    el.addEventListener("click", (e) => {
+    el.innerHTML = `
+    <a href="#" class="carousel-link"></a>
+    <h2 class="h2">${slide.title}</h2>
+  `;
+
+    const link = el.querySelector(".carousel-link");
+
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
       e.stopPropagation();
       openVideoPopup(chapterIndex, slideIndex);
     });
-    console.log(typeof openVideoPopup);
 
     carousel.appendChild(el);
   });

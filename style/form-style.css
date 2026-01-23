@@ -382,6 +382,9 @@ img {
     width: 130px;
     height: 51px;
   }
+  .row {
+    gap: 65px;
+  }
 
   .box form label {
     font-size: 13px;
@@ -396,7 +399,7 @@ img {
   }
 
   img {
-    max-width: 150px;
+    max-width: 29%;
   }
 
   .submit-btn {
