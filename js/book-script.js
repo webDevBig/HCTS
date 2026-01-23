@@ -60,7 +60,7 @@ function initBook() {
     width: bookWidth,
     height: bookHeight,
     size: "fixed",
-    usePortrait: portrait,
+    // usePortrait: true,
     showCover: false,
     startPage: 0,
     mobileScrollSupport: portrait,
