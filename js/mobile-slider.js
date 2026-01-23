@@ -41,7 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
         height: "450px",
       },
     },
-    // preventClick: false,
+    preventClick: false,
   });
 
   splide.mount();
