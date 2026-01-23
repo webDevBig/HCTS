@@ -399,6 +399,9 @@
   .carousel {
     display: none;
   }
+  section.book-section {
+    position: relative;
+  }
 }
 @media all and (max-width: 480px) {
   .content {

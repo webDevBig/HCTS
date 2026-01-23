@@ -572,8 +572,15 @@
   #image-carousel {
     display: block;
   }
+
   .carousel {
     display: none;
+  }
+
+  section {
+    &.book-section {
+      position: relative;
+    }
   }
 }
 
