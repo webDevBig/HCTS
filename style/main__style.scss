@@ -361,9 +361,9 @@ section {
     box-sizing: border-box;
 
     position: relative;
-    padding: 25px 0 200px;
+    padding: 200px 0 200px;
 
-    height: 150vh;
+    // height: 150vh;
 
     .animated-sun-box {
       height: fit-content;
@@ -429,11 +429,15 @@ section {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
+    align-items: center;
     gap: 25px;
     box-sizing: border-box;
 
-    position: sticky;
-    top: 25px;
+    // position: sticky;
+    // top: 25px;
+
+    max-width: 1440px;
+    margin: 0 auto;
 
     .clm {
       margin: 0 auto;
@@ -442,6 +446,13 @@ section {
       &.clm-full {
         height: 100%;
         justify-content: space-evenly;
+      }
+      &.clm-sun {
+        justify-content: flex-start;
+        background-image: url(../assets/imgs/chapter6-img.png);
+        background-position: bottom right;
+        background-repeat: no-repeat;
+        background-size: 150px;
       }
 
       &.clm-text-animation {
@@ -466,7 +477,7 @@ section {
 
     p {
       color: white;
-      font-size: 20px;
+      font-size: 18px;
       font-family: "Poppins-Regular", sans-serif;
 
       a {
@@ -848,11 +859,18 @@ footer {
 .carousel {
   z-index: 1;
   height: 300px;
-  width: 1070px;
+  // width: 1070px;
+  width: 100%;
+  position: absolute;
+  bottom: 0%;
 
   .carousel-item {
-    width: 376px;
-    height: 280px;
+    // width: 376px;
+    // height: 280px;
+
+    width: 300px;
+    height: 220px;
+
     background-color: rgba(0, 0, 0, 0.4);
     border-radius: 20px;
     border: 1px solid #c49a67;
@@ -879,8 +897,8 @@ footer {
   }
 
   a {
-    width: 131px;
-    height: 96px;
+    width: 106px;
+    height: 77px;
     border-radius: 7px;
     background-image: url(../assets/imgs/btn.png);
     background-position: center;

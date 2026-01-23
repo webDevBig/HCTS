@@ -189,7 +189,7 @@
 
   .carousel {
     height: 200px;
-    width: 800px;
+    // width: 800px;
 
     a {
       width: 83px;
@@ -291,8 +291,7 @@
 
   .carousel {
     height: 140px;
-
-    width: 700px;
+    // width: 700px;
 
     h2 {
       font-size: 19px;
@@ -344,6 +343,35 @@
 
     .section {
       margin: -356px 0 0;
+    }
+
+    &.book-section {
+      p {
+        font-size: 12px;
+      }
+      .clm {
+        width: 90%;
+        &.clm-full {
+          justify-content: flex-start;
+          gap: 20px;
+        }
+      }
+    }
+
+    &.sticky-section {
+      h3 {
+        font-size: 25px;
+      }
+      .sun-box {
+        width: 60px;
+        height: 60px;
+      }
+
+      .animated-sun-box {
+        .note {
+          font-size: 13px;
+        }
+      }
     }
 
     .about-section {
@@ -562,7 +590,7 @@
   }
 
   .carousel {
-    width: 90%;
+    // width: 90%;
     height: 202px;
   }
 
@@ -599,7 +627,7 @@
   }
 
   .carousel {
-    // display: none;
+    width: 80%;
   }
 
   section {
@@ -683,6 +711,7 @@
     &.sticky-section {
       // height: 150vh;
       padding: 25px 0 60px;
+      padding: 110px 0;
 
       h3 {
         font-size: 22px;
@@ -730,7 +759,7 @@
 
   section {
     &.sticky-section {
-      height: 250vh;
+      // height: 250vh;
     }
 
     &.book-section {
@@ -757,12 +786,15 @@
 
   .carousel {
     .carousel-item {
-      width: 360px;
-      height: 259px;
+      width: 300px;
+      // height: 259px;
     }
   }
 
   section {
+    &.sticky-section {
+      padding: 100px 0;
+    }
     &.book-section {
       .page-content {
         img {
