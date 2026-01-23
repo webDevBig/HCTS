@@ -440,6 +440,7 @@
   }
   section.sticky-section {
     height: fit-content;
+    background-size: cover;
   }
 }
 @media all and (max-width: 480px) {
