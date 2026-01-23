@@ -78,17 +78,13 @@ function initBook() {
 
   const cover = document.querySelector("#book-cover");
 
-  // Для розгорнутої книги (2 сторінки) - ширина подвоюється на десктопі
   const totalWidth = portrait ? bookWidth : bookWidth * 2;
-  const containerWidth = totalWidth * 1.05; // +5%
+  const containerWidth = totalWidth * 1.05;
 
   cover.style.width = `${containerWidth * 1.05}px`;
-  cover.style.height = `${bookHeight * 1.02}px`; // +5% до висоти теж
-
-  console.log("Container width:", containerWidth);
+  cover.style.height = `${bookHeight * 1.02}px`;
 }
 
-// Ініціалізація
 initBook();
 
 // Resize з debounce
@@ -107,7 +103,9 @@ bookElement.addEventListener(
     e.preventDefault();
     e.stopPropagation();
   },
-  { passive: false },
+  {
+    passive: false,
+  },
 );
 
 // Залишаємо тільки touchstart/touchend для кліків
@@ -132,7 +130,6 @@ function updateChapter(pageIndex) {
   }, 200);
 }
 
-// let pageFlip;
 let sliderVisible = false;
 let currentSliderChapter = -1;
 
@@ -274,10 +271,10 @@ function hideSlider() {
   sliderVisible = false;
 
   gsap.to(sliderWrapper, {
-    autoAlpha: 0,
+    // autoAlpha: 0,
     zIndex: -1,
     opacity: 0,
-    y: 0,
+    // y: 0,
     duration: 0.2,
     ease: "power2.in",
   });
@@ -313,9 +310,9 @@ bookElement.addEventListener("mousedown", () => {
 // });
 
 pageFlip.on("flip", (e) => {
-  // handlePageChange(e.data);
+  handlePageChange(e.data);
   updateChapter(e.data);
-  // handlePageChange(e.data);
+  handlePageChange(e.data);
 
   // Фікс z-index після перегортання
   setTimeout(() => {
@@ -327,6 +324,13 @@ pageFlip.on("flip", (e) => {
 });
 
 // Показати слайдер при початку
-// renderSlider(0);
+renderSlider(0);
 showSlider();
 updateChapter(0);
+
+document.getElementById("next-btn").addEventListener("click", () => {
+  pageFlip.flipNext();
+});
+document.getElementById("prev-btn").addEventListener("click", () => {
+  pageFlip.flipPrev();
+});
