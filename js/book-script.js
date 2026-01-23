@@ -313,6 +313,14 @@ pageFlip.on("flip", (e) => {
   handlePageChange(e.data);
 });
 
+// Фікс z-index після перегортання
+setTimeout(() => {
+  const pages = document.querySelectorAll(".page");
+  pages.forEach((page, index) => {
+    page.style.zIndex = pages.length - index;
+  });
+}, 100);
+
 // Показати слайдер при початку
 renderSlider(0);
 showSlider();
