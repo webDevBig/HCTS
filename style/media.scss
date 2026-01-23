@@ -581,6 +581,9 @@
     &.book-section {
       position: relative;
     }
+    &.sticky-section {
+      height: fit-content;
+    }
   }
 }
 
@@ -652,7 +655,7 @@
     }
 
     &.sticky-section {
-      height: 150vh;
+      // height: 150vh;
       padding: 25px 0 60px;
 
       h3 {
