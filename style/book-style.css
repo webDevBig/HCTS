@@ -196,7 +196,8 @@
 }
 
 .splide__pagination {
-  bottom: -0.5em;
+  bottom: -2.5em;
+
   left: 0;
   padding: 0 1em;
   position: absolute;
