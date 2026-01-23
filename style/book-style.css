@@ -101,7 +101,8 @@
   background-image: url(../assets/imgs/Openbook1.png);
   background-position: center top;
   background-repeat: no-repeat;
-  background-size: 100% 100%;
+  background-size: 109% 100%;
+  padding: 15px 13px;
 }
 .splide .splide__arrow {
   top: 0;
@@ -157,11 +158,11 @@
 }
 
 .splide__slide {
-  /* background-image: url(../assets/imgs/left-page.png);
+  background-image: url(../assets/imgs/left-page.png);
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover; */
-  width: 90%;
+  background-size: cover;
+  width: 100%;
   height: 100%;
 }
 
@@ -170,5 +171,27 @@
 }
 
 #image-carousel {
+  margin: 0 auto;
   display: none;
+}
+
+.splide__pagination {
+  bottom: -0.5em;
+  left: 0;
+  padding: 0 1em;
+  position: absolute;
+  right: 0;
+  z-index: 1;
+}
+section.book-section .splide__pagination__page.is-active {
+  width: 10px;
+  height: 10px;
+  transform: scale(1);
+  padding: 0;
+}
+section.book-section .splide__pagination__page {
+  width: 10px;
+  height: 10px;
+  transform: scale(1);
+  padding: 0;
 }

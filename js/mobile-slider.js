@@ -33,16 +33,14 @@ document.addEventListener("DOMContentLoaded", () => {
   const splide = new Splide("#image-carousel", {
     type: "loop",
     perPage: 1,
-    // height: "500px",
-    arrows: true,
-    pagination: false,
-    // breakpoints: {
-    //   640: {
-    //     height: "500px",
-    //   },
-    // },
-    // drag: true, // дозволяємо свайпи
-    // swipeThreshold: 10, // мінімум px для свайпу
+    perMove: 1,
+    arrows: false,
+    pagination: true,
+    breakpoints: {
+      600: {
+        height: "450px",
+      },
+    },
     preventClick: false,
   });
 
@@ -102,8 +100,8 @@ document.addEventListener("DOMContentLoaded", () => {
   renderChapter();
 
   splide.on("moved", function (newIndex) {
-    // currentChapter = newIndex;
-    // renderChapter(currentChapter);
+    currentChapter = newIndex;
+    renderChapter(currentChapter);
   });
 
   //   console.log(document.getElementById("image-carousel").innerHTML);

@@ -52,7 +52,7 @@ function initBook() {
   } else {
     // Десктоп
     bookWidth = 600;
-    bookHeight = 600;
+    bookHeight = 500;
     portrait = false;
   }
 

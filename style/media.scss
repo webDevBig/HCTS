@@ -554,14 +554,23 @@
 
 @media all and (max-width: 600px) {
   .flip-book {
-    // display: none;
+    display: none;
   }
 
   section #book-cover {
-    // display: none;
+    display: none;
   }
+
   .sticky-carousel {
     top: 60%;
+  }
+
+  .page-content {
+    padding: 15px 10px;
+  }
+
+  #image-carousel {
+    display: block;
   }
 }
 
@@ -634,6 +643,7 @@
 
     &.sticky-section {
       height: 150vh;
+      padding: 25px 0 60px;
 
       h3 {
         font-size: 22px;
@@ -657,6 +667,10 @@
         font-size: 13px;
       }
     }
+  }
+
+  .carousel {
+    width: 260px;
   }
 }
 
@@ -696,6 +710,7 @@
     top: 77%;
   }
 }
+
 @media all and (min-width: 769px) and (max-height: 750px) {
   .sticky-carousel {
     top: 65%;
@@ -712,8 +727,9 @@
 
 @media all and (min-width: 769px) and (max-height: 700px) {
   .sticky-carousel {
-    top: 70%;
+    top: 66%;
   }
+
   section {
     &.sticky-section {
       .sun-box {
@@ -744,6 +760,7 @@
   .sticky-carousel {
     top: 65%;
   }
+
   section {
     &.book-section {
       gap: 7px;
