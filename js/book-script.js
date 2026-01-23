@@ -217,7 +217,7 @@ const SLIDER_DATA = [
 function renderSlider(chapterIndex) {
   if (!SLIDER_DATA[chapterIndex]) return;
 
-  // carousel.innerHTML = "";
+  carousel.innerHTML = "";
 
   SLIDER_DATA[chapterIndex].slides.forEach((slide, slideIndex) => {
     const el = document.createElement("div");
