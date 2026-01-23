@@ -362,6 +362,9 @@
   section.book-section button {
     width: 95%;
   }
+  section .container {
+    background-image: none;
+  }
   .sticky-carousel {
     width: 100%;
   }
@@ -374,9 +377,6 @@
   }
   footer p {
     font-size: 12px;
-  }
-  .container {
-    background-image: none;
   }
 }
 @media all and (max-width: 480px) {

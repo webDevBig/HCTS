@@ -43,6 +43,12 @@
   background-size: cover;
   border-radius: 16px;
   position: relative;
+
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  will-change: transform;
 }
 /* .page.page-mobile .page-content {
   display: none;

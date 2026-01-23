@@ -69,6 +69,8 @@ function initBook() {
     // mobileScrollSupport: portrait,
     mobileScrollSupport: false,
     drawShadow: true,
+    flippingTime: 600,
+    swipeDistance: 999999,
   });
 
   pageFlip.loadFromHTML(document.querySelectorAll(".page"));
@@ -295,7 +297,15 @@ bookElement.addEventListener("touchstart", () => {
 pageFlip.on("flip", (e) => {
   handlePageChange(e.data);
   updateChapter(e.data);
-  console.log("here2");
+  handlePageChange(e.data);
+
+  // Фікс z-index після перегортання
+  setTimeout(() => {
+    const pages = document.querySelectorAll(".page");
+    pages.forEach((page, index) => {
+      page.style.zIndex = pages.length - index;
+    });
+  }, 100);
 });
 
 // Показати слайдер при початку

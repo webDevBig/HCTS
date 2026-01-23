@@ -526,6 +526,9 @@
         width: 95%;
       }
     }
+    .container {
+      background-image: none;
+    }
   }
   .sticky-carousel {
     width: 100%;
@@ -541,9 +544,6 @@
     p {
       font-size: 12px;
     }
-  }
-  .container {
-    background-image: none;
   }
 }
 
