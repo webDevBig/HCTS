@@ -242,6 +242,16 @@ form .email-row input {
   margin: 10px 0 23px;
 }
 
+input::placeholder {
+  color: rgb(75, 72, 72);
+  opacity: 0.6;
+}
+
+.yellow-form textarea::placeholder {
+  color: rgb(75, 72, 72);
+  opacity: 0.6;
+}
+
 .box label {
   color: black;
   font-family: "Poppins-Regular", sans-serif;
@@ -317,7 +327,7 @@ img {
   border-radius: 50%;
 }
 
-@media all and (max-width: 1300px) {
+/* @media all and (max-width: 1300px) {
   .content {
     max-width: 1000px;
   }
@@ -325,9 +335,9 @@ img {
   img {
     max-width: 250px;
   }
-}
+} */
 
-@media all and (max-width: 1024px) {
+@media all and (max-width: 1440px) {
   .content {
     max-width: 768px;
   }
@@ -345,6 +355,7 @@ img {
     font-size: 18px;
     padding: 11px 26px;
   }
+
   .box form .row input {
     font-size: 18px;
     width: calc(100% - 117px);
@@ -536,6 +547,7 @@ img {
   .box form .row {
     height: 48px;
   }
+
   .box form .row input {
     padding: 0;
     font-size: 14px;
