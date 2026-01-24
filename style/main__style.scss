@@ -675,7 +675,7 @@ section {
 
     ul {
       max-width: 638px;
-      gap: 40px;
+      // gap: 25px;
       list-style: none;
       display: grid;
       margin: 100px 0 0;
@@ -688,19 +688,26 @@ section {
         font-family: "Poppins-Regular", sans-serif;
         font-size: 28px;
         transition: all 0.3s;
+        margin: 12px 0;
+        &:last-child {
+          margin: -12px 0 0;
+        }
       }
 
       i {
-        width: 44px;
-        height: 44px;
-        margin: 0 40px 0 0;
-        background-color: #f4be32;
-        border-radius: 10px;
+        width: 35px;
+        height: 58px;
+        margin: 0 20px 0 0;
+        background-color: transparent;
         display: block;
-        background-image: url(../assets/imgs/arrow.svg);
+        background-image: url(../assets/imgs/stars.svg);
         background-position: center;
         background-repeat: no-repeat;
-        background-size: 21px;
+        background-size: contain;
+
+        &.empty {
+          background-image: none;
+        }
       }
     }
   }
@@ -759,8 +766,6 @@ footer {
   animation-timing-function: linear;
   animation-delay: $delay + s;
 }
-
-//Change colors for multi-colors star groups
 
 #stars-group-1 {
   position: absolute;
@@ -823,7 +828,6 @@ footer {
   justify-content: center;
 
   transform: translate(-50%, 0);
-  // opacity: 1 !important;
   opacity: 0;
   pointer-events: auto;
   z-index: 1000;
@@ -831,19 +835,14 @@ footer {
 
 .carousel {
   z-index: 1;
-  height: 300px;
-  // width: 1070px;
+  height: 222px;
   width: 100%;
   position: absolute;
-  bottom: 0%;
+  bottom: 6%;
 
   .carousel-item {
-    // width: 376px;
-    // height: 280px;
-
     width: 300px;
     height: 220px;
-
     background-color: rgba(0, 0, 0, 0.4);
     border-radius: 20px;
     border: 1px solid #c49a67;
@@ -852,7 +851,6 @@ footer {
     align-items: center;
     justify-content: center;
     gap: 10px;
-
     visibility: hidden;
     position: absolute;
     top: 0;
@@ -943,7 +941,6 @@ footer {
 }
 
 .flip-book {
-  // box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.5);
   display: none;
   background-size: cover;
 }

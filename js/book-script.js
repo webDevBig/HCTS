@@ -32,10 +32,14 @@ function initBook() {
   const height = window.innerHeight;
 
   let bookWidth, bookHeight, portrait;
-  if (width < 768) {
-    bookWidth = 400;
+  if (width < 601) {
+    bookWidth = 350;
     bookHeight = bookWidth * 1.2;
     portrait = true;
+  } else if (width < 768) {
+    bookWidth = 280;
+    bookHeight = 500;
+    portrait = false;
   } else if (width < 1024) {
     bookWidth = 330;
     bookHeight = 500;

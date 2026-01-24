@@ -93,8 +93,6 @@
   }
 
   .carousel {
-    height: 244px;
-
     h2 {
       font-size: 23px;
     }
@@ -102,11 +100,6 @@
     a {
       width: 83px;
       height: 62px;
-    }
-
-    .carousel-item {
-      width: 365px;
-      height: 242px;
     }
 
     .wave-text {
@@ -145,17 +138,13 @@
       }
 
       ul {
-        gap: 20px;
-
         li {
           font-size: 20px;
         }
 
         i {
-          width: 30px;
-          height: 30px;
-          margin: 0 20px 0 0;
-          background-size: 13px;
+          width: 25px;
+          height: 40px;
         }
       }
     }
@@ -187,16 +176,9 @@
   }
 
   .carousel {
-    height: 200px;
-
     a {
       width: 83px;
       height: 62px;
-    }
-
-    .carousel-item {
-      width: 280px;
-      height: 185px;
     }
   }
 }
@@ -288,7 +270,7 @@
   }
 
   .carousel {
-    height: 140px;
+    height: 158px;
 
     h2 {
       font-size: 19px;
@@ -300,8 +282,8 @@
     }
 
     .carousel-item {
-      width: 220px;
-      height: 138px;
+      width: 218px !important;
+      height: 156px !important;
     }
   }
 }
@@ -345,8 +327,10 @@
       p {
         font-size: 12px;
       }
+
       .clm {
         width: 90%;
+
         &.clm-full {
           justify-content: flex-start;
           gap: 20px;
@@ -358,6 +342,7 @@
       h3 {
         font-size: 25px;
       }
+
       .sun-box {
         width: 60px;
         height: 60px;
@@ -389,14 +374,6 @@
           max-width: 42%;
         }
       }
-    }
-  }
-
-  .carousel {
-    height: 200px;
-
-    .carousel-item {
-      height: 198px;
     }
   }
 }
@@ -515,19 +492,20 @@
       }
 
       ul {
-        gap: 16px;
         margin: 100px auto 0;
 
         li {
           font-size: 16px;
+          margin: 8px 0;
+
+          &:last-child {
+            margin: -6px 0 0;
+          }
         }
 
         i {
-          width: 24px;
-          height: 24px;
-          margin: 0 20px 0 0;
-          border-radius: 6px;
-          background-size: 11px;
+          width: 18px;
+          height: 30px;
         }
       }
 
@@ -576,11 +554,9 @@
     }
 
     .container {
-      background-image: none;
+      background-position: 50% 28%;
+      background-size: 105% 108%;
     }
-  }
-  .carousel {
-    height: 202px;
   }
 
   footer {
@@ -723,6 +699,12 @@
       .text {
         font-size: 13px;
       }
+
+      ul {
+        i {
+          margin: 0 13px 0 0;
+        }
+      }
     }
   }
 
@@ -761,16 +743,11 @@
 }
 
 @media all and (min-width: 769px) and (max-height: 850px) {
-  .carousel {
-    .carousel-item {
-      width: 300px;
-    }
-  }
-
   section {
     &.sticky-section {
       padding: 100px 0;
     }
+
     &.book-section {
       .page-content {
         img {
@@ -783,17 +760,22 @@
   }
 }
 
-// @media all and (min-width: 769px) and (max-height: 800px) {
-//   .sticky-carousel {
-//     top: 77%;
-//   }
-// }
+@media all and (min-width: 769px) and (max-height: 800px) {
+  .carousel {
+    height: 205px;
 
-// @media all and (min-width: 769px) and (max-height: 750px) {
-//   .sticky-carousel {
-//     top: 65%;
-//   }
-// }
+    .carousel-item {
+      width: 265px;
+      height: 199px;
+    }
+  }
+}
+
+@media all and (min-width: 769px) and (max-height: 750px) {
+  .carousel {
+    bottom: 3%;
+  }
+}
 
 @media all and (min-width: 769px) and (max-height: 750px) {
   section {
@@ -804,10 +786,6 @@
 }
 
 @media all and (min-width: 769px) and (max-height: 700px) {
-  // .sticky-carousel {
-  //   top: 66%;
-  // }
-
   section {
     &.sticky-section {
       .sun-box {
@@ -831,10 +809,6 @@
 }
 
 @media all and (min-width: 769px) and (max-height: 650px) {
-  // .sticky-carousel {
-  //   top: 65%;
-  // }
-
   section {
     &.book-section {
       gap: 7px;
