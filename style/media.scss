@@ -594,11 +594,11 @@
 
 @media all and (max-width: 600px) {
   .flip-book {
-    // display: none;
+    display: none;
   }
 
   section #book-cover {
-    // display: none;
+    display: none;
   }
 
   .sticky-carousel {
@@ -610,7 +610,7 @@
   }
 
   #image-carousel {
-    // display: flex;
+    display: flex;
     align-items: center;
     justify-content: center;
   }

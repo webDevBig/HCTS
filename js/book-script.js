@@ -59,10 +59,10 @@ function initBook() {
     height: bookHeight,
     size: "fixed",
     usePortrait: true,
-    // mobileScrollSupport: width < 768 ? true : false,
+    mobileScrollSupport: width < 768 ? true : false,
     showCover: false,
     startPage: 0,
-    mobileScrollSupport: portrait,
+    // mobileScrollSupport: portrait,
     drawShadow: true,
     flippingTime: 600,
     swipeDistance: 999999,
@@ -82,22 +82,22 @@ function initBook() {
     updateChapter(e.data);
 
     // if (window.innerWidth < 600) {
-    const pages = document.querySelectorAll(".page");
-    const pageIndex = e.data;
-    pages.forEach((page, index) => {
-      if (index === pageIndex) {
-        page.style.opacity = 1;
-      } else {
-        page.style.opacity = 0;
-      }
-    });
+    // const pages = document.querySelectorAll(".page");
+    // const pageIndex = e.data;
+    // pages.forEach((page, index) => {
+    //   if (index === pageIndex) {
+    //     page.style.opacity = 1;
+    //   } else {
+    //     page.style.opacity = 0;
+    //   }
+    // });
     // }
   });
-  // if (window.innerWidth > 600) {
-  setTimeout(() => {
-    pageFlip.loadFromHTML(document.querySelectorAll(".page"));
-  }, 50);
-  // }
+  if (window.innerWidth > 600) {
+    setTimeout(() => {
+      pageFlip.loadFromHTML(document.querySelectorAll(".page"));
+    }, 50);
+  }
 
   const cover = document.querySelector("#book-cover");
 

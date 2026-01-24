@@ -70,13 +70,14 @@
   transform: none;
   border-radius: unset;
   width: 50px;
-  opacity: 0.9;
-
-  svg {
-    filter: invert(1);
-    width: 24px;
-    height: 24px;
-  }
+}
+.splide .splide__arrow svg {
+  filter: invert(1);
+  width: 24px;
+  height: 24px;
+}
+.splide__arrow:disabled {
+  opacity: 0;
 }
 
 .splide__arrow.splide__arrow--prev {

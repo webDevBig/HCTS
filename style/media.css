@@ -409,6 +409,12 @@
   }
 }
 @media all and (max-width: 600px) {
+  .flip-book {
+    display: none;
+  }
+  section #book-cover {
+    display: none;
+  }
   .sticky-carousel {
     top: 60%;
   }
@@ -416,6 +422,7 @@
     padding: 15px 10px;
   }
   #image-carousel {
+    display: flex;
     align-items: center;
     justify-content: center;
   }
