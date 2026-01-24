@@ -1,42 +1,4 @@
-/* .book__cover {
-  border-radius: 0 5% 5% 0;
-  height: 100%;
-  width: 100%;
-  position: absolute;
-  top: 50%;
-  left: 0;
-  background-image: url(../assets/imgs/Texturelabs_Paper_359XL.png);
-  background-position: top right;
-  background-repeat: no-repeat;
-  background-size: cover;
-} */
-
-/* .book__cover--front .page__half--back {
-  background-image: url(../assets/imgs/left-pages.png);
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-
-  padding-left: 32px;
-} */
-
-/* .book__cover--back .page__half--front {
-  background-image: url(../assets/imgs/right-pages.png);
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-} */
-
-/* .book__page:not(.book__cover) .page__half {
-  background-image: url(../assets/imgs/left-page.png);
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  border-radius: 32px;
-} */
-
 .page {
-  /* overflow: hidden; */
   background-image: url(../assets/imgs/left-page.png);
   background-position: center;
   background-repeat: no-repeat;
@@ -49,10 +11,6 @@
   -webkit-transform-style: preserve-3d;
   will-change: transform;
 }
-
-/* .page.page-mobile .page-content {
-  display: none;
-} */
 
 .page-content {
   display: flex;
@@ -98,7 +56,6 @@
 
 #image-carousel {
   width: 90%;
-  /* height: 600px; */
   background-image: url(../assets/imgs/Openbook1.png);
   background-position: center top;
   background-repeat: no-repeat;
@@ -225,7 +182,6 @@ section.book-section .splide__pagination__page {
 
 .book-nav.prev {
   position: absolute;
-  /* top: 50%; */
   left: 5%;
   background-image: url(../assets/imgs/arrow-down.svg);
   background-position: center;
@@ -240,10 +196,14 @@ section.book-section .splide__pagination__page {
   transition: all 0.3s;
   z-index: 2;
 }
+.book-nav.prev.last,
+.book-nav.next.last {
+  opacity: 0;
+  visibility: hidden;
+}
 
 .book-nav.next {
   position: absolute;
-  /* top: 50%; */
   right: 5%;
   background-image: url(../assets/imgs/arrow-down.svg);
   background-position: center;

@@ -14,17 +14,6 @@
 body {
   background-color: #141414;
   overflow-x: hidden;
-
-  // overscroll-behavior-x: none;
-  // -webkit-overflow-scrolling: touch;
-}
-
-.sticky-section,
-#book-cover,
-#demoBookExample {
-  // overflow: hidden;
-  // overflow-y: visible;
-  // -webkit-overflow-scrolling: touch; /* smooth scrolling на iOS */
 }
 
 .row {
@@ -83,14 +72,12 @@ section {
     position: absolute;
     inset: 0;
     z-index: 2;
-
     display: flex;
     align-items: center;
     justify-content: center;
     background-color: rgba(20, 20, 20, 0.56);
     opacity: 1;
     transition: opacity 0.6s ease;
-
     overflow-x: hidden;
 
     &.hide {
@@ -99,7 +86,7 @@ section {
     }
 
     .btn {
-      width: 312px;
+      padding: 0 30px;
       height: 70px;
       display: flex;
       align-items: center;
@@ -134,9 +121,7 @@ section {
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
-
     padding: 62px 0 466px;
-
     overflow-x: hidden;
 
     .content {
@@ -224,7 +209,6 @@ section {
     background-position: top center;
     background-repeat: no-repeat;
     background-size: cover;
-
     padding: 193px 0 70px;
     margin: -306px 0 0;
     position: relative;
@@ -362,9 +346,7 @@ section {
     box-sizing: border-box;
 
     position: relative;
-    padding: 200px 0 200px;
-
-    // height: 150vh;
+    padding: 100px 0 200px;
 
     .animated-sun-box {
       height: fit-content;
@@ -433,10 +415,6 @@ section {
     align-items: center;
     gap: 25px;
     box-sizing: border-box;
-
-    // position: sticky;
-    // top: 25px;
-
     max-width: 1440px;
     margin: 0 auto;
 
@@ -498,7 +476,6 @@ section {
       border-radius: 35px;
       border: none;
       padding: 15px 0px;
-
       margin-top: 40px;
       position: relative;
       transition: all 0.3s;
@@ -579,7 +556,7 @@ section {
     .wave-text span {
       display: inline-block;
       font-size: 4rem;
-      animation: wave2 2s ease-in-out infinite;
+      animation: wave2 4s ease-in-out infinite;
     }
 
     .wave-text span:nth-child(1) {
@@ -587,7 +564,7 @@ section {
     }
 
     .wave-text span:nth-child(2) {
-      animation-delay: 0.2s;
+      animation-delay: 0.3s;
     }
 
     .wave-text span:nth-child(3) {
@@ -595,7 +572,7 @@ section {
     }
 
     .wave-text span:nth-child(4) {
-      animation-delay: 0.6s;
+      animation-delay: 0.7s;
     }
   }
 
@@ -710,12 +687,7 @@ section {
         color: white;
         font-family: "Poppins-Regular", sans-serif;
         font-size: 28px;
-        // cursor: pointer;
         transition: all 0.3s;
-
-        &:hover {
-          text-shadow: #f4be32 0px 0 20px;
-        }
       }
 
       i {

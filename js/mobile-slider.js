@@ -33,7 +33,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const splide = new Splide("#image-carousel", {
     type: "slide",
     perPage: 1,
-    // perMove: 1,
     drag: false,
     wheel: false,
     arrows: true,
@@ -55,15 +54,11 @@ document.addEventListener("DOMContentLoaded", () => {
   function renderChapter(index) {
     const chapter = CHAPTERS_Mobile[index];
     if (!chapter) return;
-
-    // fade out
     box.classList.remove("is-visible");
 
     setTimeout(() => {
       noteEl.textContent = chapter.note;
       titleEl.textContent = chapter.title;
-
-      // fade in
       box.classList.add("is-visible");
     }, 150);
   }
@@ -103,6 +98,4 @@ document.addEventListener("DOMContentLoaded", () => {
     currentChapter = newIndex;
     renderChapter(currentChapter);
   });
-
-  //   console.log(document.getElementById("image-carousel").innerHTML);
 });

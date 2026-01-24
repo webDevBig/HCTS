@@ -121,7 +121,6 @@
   section {
     .turn-video-section {
       .btn {
-        width: 255px;
         height: 61px;
         font-size: 20px;
       }
@@ -189,7 +188,6 @@
 
   .carousel {
     height: 200px;
-    // width: 800px;
 
     a {
       width: 83px;
@@ -291,7 +289,6 @@
 
   .carousel {
     height: 140px;
-    // width: 700px;
 
     h2 {
       font-size: 19px;
@@ -313,7 +310,6 @@
   section {
     .turn-video-section {
       .btn {
-        width: 290px;
         height: 60px;
         display: flex;
         align-items: center;
@@ -583,14 +579,7 @@
       background-image: none;
     }
   }
-
-  .sticky-carousel {
-    width: 100%;
-    top: 62%;
-  }
-
   .carousel {
-    // width: 90%;
     height: 202px;
   }
 
@@ -605,11 +594,11 @@
 
 @media all and (max-width: 600px) {
   .flip-book {
-    display: none;
+    // display: none;
   }
 
   section #book-cover {
-    display: none;
+    // display: none;
   }
 
   .sticky-carousel {
@@ -621,7 +610,7 @@
   }
 
   #image-carousel {
-    display: flex;
+    // display: flex;
     align-items: center;
     justify-content: center;
   }
@@ -660,7 +649,6 @@
   section {
     .turn-video-section {
       .btn {
-        width: 234px;
         height: 50px;
         display: flex;
         align-items: center;
@@ -714,8 +702,6 @@
     }
 
     &.sticky-section {
-      // height: 150vh;
-
       h3 {
         font-size: 22px;
       }
@@ -752,19 +738,11 @@
 }
 
 @media all and (min-width: 769px) and (max-height: 1000px) {
-  .sticky-carousel {
-    // top: 85%;
-  }
-
   .page-content {
     padding: 25px 10px;
   }
 
   section {
-    &.sticky-section {
-      // height: 250vh;
-    }
-
     &.book-section {
       .border-box {
         margin: 18px 0 0;
@@ -783,14 +761,9 @@
 }
 
 @media all and (min-width: 769px) and (max-height: 850px) {
-  .sticky-carousel {
-    top: 69%;
-  }
-
   .carousel {
     .carousel-item {
       width: 300px;
-      // height: 259px;
     }
   }
 
@@ -810,17 +783,17 @@
   }
 }
 
-@media all and (min-width: 769px) and (max-height: 800px) {
-  .sticky-carousel {
-    top: 77%;
-  }
-}
+// @media all and (min-width: 769px) and (max-height: 800px) {
+//   .sticky-carousel {
+//     top: 77%;
+//   }
+// }
 
-@media all and (min-width: 769px) and (max-height: 750px) {
-  .sticky-carousel {
-    top: 65%;
-  }
-}
+// @media all and (min-width: 769px) and (max-height: 750px) {
+//   .sticky-carousel {
+//     top: 65%;
+//   }
+// }
 
 @media all and (min-width: 769px) and (max-height: 750px) {
   section {
@@ -831,9 +804,9 @@
 }
 
 @media all and (min-width: 769px) and (max-height: 700px) {
-  .sticky-carousel {
-    top: 66%;
-  }
+  // .sticky-carousel {
+  //   top: 66%;
+  // }
 
   section {
     &.sticky-section {
@@ -854,17 +827,13 @@
         padding: 23px 30px;
       }
     }
-
-    .sticky-carousel {
-      // top: 81vh;
-    }
   }
 }
 
 @media all and (min-width: 769px) and (max-height: 650px) {
-  .sticky-carousel {
-    top: 65%;
-  }
+  // .sticky-carousel {
+  //   top: 65%;
+  // }
 
   section {
     &.book-section {

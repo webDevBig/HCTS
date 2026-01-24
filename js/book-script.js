@@ -30,33 +30,25 @@ let pageFlip;
 function initBook() {
   const width = window.innerWidth;
   const height = window.innerHeight;
-  // if (pageFlip) {
-  //   pageFlip.destroy();
-  // }
 
   let bookWidth, bookHeight, portrait;
   if (width < 768) {
-    // Планшети
     bookWidth = 400;
     bookHeight = bookWidth * 1.2;
     portrait = true;
   } else if (width < 1024) {
-    // Планшети
     bookWidth = 330;
     bookHeight = 500;
     portrait = false;
   } else if (width < 1281) {
-    // Планшети
     bookWidth = 350;
     bookHeight = bookWidth * 1.4;
     portrait = false;
   } else if (height > 800) {
-    // Десктоп
     bookWidth = 600;
     bookHeight = 600;
     portrait = false;
   } else {
-    // Десктоп
     bookWidth = 600;
     bookHeight = 520;
     portrait = false;
@@ -66,8 +58,8 @@ function initBook() {
     width: bookWidth,
     height: bookHeight,
     size: "fixed",
-    // usePortrait: true,
-    mobileScrollSupport: width < 768 ? true : false,
+    usePortrait: true,
+    // mobileScrollSupport: width < 768 ? true : false,
     showCover: false,
     startPage: 0,
     mobileScrollSupport: portrait,
@@ -77,7 +69,6 @@ function initBook() {
     startZIndex: 0,
   });
 
-  // при ініціалізації ставимо opacity 0 для всіх сторінок на мобільних
   if (window.innerWidth < 600) {
     const pages = document.querySelectorAll(".page");
     pages.forEach((page) => {
@@ -90,24 +81,23 @@ function initBook() {
     handlePageChange(e.data);
     updateChapter(e.data);
 
-    if (window.innerWidth < 600) {
-      // Робимо opacity = 1 для активної сторінки та наступної
-      const pages = document.querySelectorAll(".page");
-      const pageIndex = e.data;
-      pages.forEach((page, index) => {
-        if (index === pageIndex) {
-          page.style.opacity = 1;
-        } else {
-          page.style.opacity = 0;
-        }
-      });
-    }
+    // if (window.innerWidth < 600) {
+    const pages = document.querySelectorAll(".page");
+    const pageIndex = e.data;
+    pages.forEach((page, index) => {
+      if (index === pageIndex) {
+        page.style.opacity = 1;
+      } else {
+        page.style.opacity = 0;
+      }
+    });
+    // }
   });
-  if (window.innerWidth > 600) {
-    setTimeout(() => {
-      pageFlip.loadFromHTML(document.querySelectorAll(".page"));
-    }, 50);
-  }
+  // if (window.innerWidth > 600) {
+  setTimeout(() => {
+    pageFlip.loadFromHTML(document.querySelectorAll(".page"));
+  }, 50);
+  // }
 
   const cover = document.querySelector("#book-cover");
 
@@ -120,7 +110,6 @@ function initBook() {
 
 initBook();
 
-// Resize з debounce
 let resizeTimer;
 window.addEventListener("resize", () => {
   clearTimeout(resizeTimer);
@@ -129,7 +118,6 @@ window.addEventListener("resize", () => {
 
 const bookElement = document.getElementById("demoBookExample");
 
-// Блокуємо touchmove для свайпу
 bookElement.addEventListener(
   "touchmove",
   (e) => {
@@ -141,7 +129,6 @@ bookElement.addEventListener(
   },
 );
 
-// Залишаємо тільки touchstart/touchend для кліків
 bookElement.addEventListener("touchstart", (e) => {
   hideSlider();
 });
@@ -279,16 +266,6 @@ function renderSlider(chapterIndex) {
 
     carousel.appendChild(el);
   });
-
-  // const instance = M.Carousel.getInstance(carousel);
-
-  // if (window.M && M.Carousel) {
-  //   const instance = M.Carousel.getInstance(carousel);
-  //   if (instance && typeof instance.destroy === "function") {
-  //     instance.destroy();
-  //   }
-  // }
-  // if (instance) instance.destroy();
   M.Carousel.init(carousel);
 }
 
@@ -308,22 +285,19 @@ function showSlider() {
 function hideSlider() {
   if (!sliderVisible) return;
   sliderVisible = false;
+  carousel.style.opacity = 0;
 
   gsap.to(carousel, {
     autoAlpha: 0,
     zIndex: -1,
     y: 0,
-    duration: 0.3,
+    duration: 0,
     ease: "power2.in",
   });
 }
 
-// Обробник зміни сторінки
 function handlePageChange(currentPage) {
-  // Визначаємо індекс розгортки (пара сторінок)
   const spreadIndex = Math.floor(currentPage / 2);
-
-  // Показувати слайдер тільки на перших 4 розгортках (індекси 0-3)
   const isSliderChapter = spreadIndex < 4;
 
   if (isSliderChapter) {
@@ -335,9 +309,19 @@ function handlePageChange(currentPage) {
   } else {
     hideSlider();
   }
-}
 
-// const bookElement = document.getElementById("demoBookExample");
+  if (spreadIndex == 5) {
+    document.querySelector(".book-nav.next").classList.add("last");
+  } else {
+    document.querySelector(".book-nav.next").classList.remove("last");
+  }
+
+  if (spreadIndex == 0) {
+    document.querySelector(".book-nav.prev").classList.add("last");
+  } else {
+    document.querySelector(".book-nav.prev").classList.remove("last");
+  }
+}
 
 bookElement.addEventListener("mousedown", (e) => {
   if (!e.target.closest(".chapter-audio")) {
@@ -363,7 +347,6 @@ bookElement.addEventListener("touchstart", (e) => {
     handlePageChange(e.data);
   }));
 
-// Фікс z-index після перегортання
 setTimeout(() => {
   const pages = document.querySelectorAll(".page");
   pages.forEach((page, index) => {
@@ -371,7 +354,6 @@ setTimeout(() => {
   });
 }, 100);
 
-// Показати слайдер при початку
 renderSlider(0);
 showSlider();
 updateChapter(0);
