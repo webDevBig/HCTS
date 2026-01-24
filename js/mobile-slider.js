@@ -41,6 +41,9 @@ document.addEventListener("DOMContentLoaded", () => {
       600: {
         height: "450px",
       },
+      400: {
+        height: "470px",
+      },
     },
     preventClick: false,
   });
