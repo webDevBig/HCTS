@@ -176,6 +176,7 @@
       h3 {
         font-size: 37px;
       }
+
       .sub-title {
         font-size: 20px;
       }
@@ -349,6 +350,7 @@
       h3 {
         font-size: 25px;
       }
+
       .sub-title {
         font-size: 14px;
       }
@@ -618,6 +620,12 @@
       padding: 50px 0;
       background-position: top center;
       background-attachment: inherit;
+    }
+
+    &.about-section {
+      #hair-stars {
+        width: 44%;
+      }
     }
   }
 }

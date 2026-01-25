@@ -423,6 +423,9 @@
     background-position: top center;
     background-attachment: inherit;
   }
+  section.about-section #hair-stars {
+    width: 44%;
+  }
 }
 @media all and (max-width: 480px) {
   .content {
