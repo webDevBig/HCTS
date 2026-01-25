@@ -41,6 +41,9 @@
   section.sticky-section h3 {
     font-size: 50px;
   }
+  section.sticky-section .sub-title {
+    font-size: 26px;
+  }
   section.book-section p {
     font-size: 16px;
   }
@@ -111,6 +114,9 @@
   }
   section.sticky-section h3 {
     font-size: 37px;
+  }
+  section.sticky-section .sub-title {
+    font-size: 20px;
   }
   .carousel a {
     width: 83px;
@@ -225,12 +231,16 @@
   section.sticky-section h3 {
     font-size: 25px;
   }
+  section.sticky-section .sub-title {
+    font-size: 14px;
+  }
   section.sticky-section .sun-box {
     width: 60px;
     height: 60px;
   }
   section.sticky-section .animated-sun-box .note {
     font-size: 13px;
+    margin: 18px 0 -7px;
   }
   section .about-section .row {
     gap: 0;
@@ -463,6 +473,10 @@
     width: 70px;
     height: 70px;
   }
+  section.sticky-section .sub-title {
+    font-size: 14px;
+    bottom: -10px;
+  }
   section .about-section {
     padding: 40px 0 80px;
   }
@@ -483,6 +497,11 @@
 @media all and (max-width: 325px) {
   section.book-section p {
     font-size: 13px;
+  }
+}
+@media all and (min-width: 769px) and (min-height: 1000px) {
+  .carousel {
+    bottom: -1%;
   }
 }
 @media all and (min-width: 769px) and (max-height: 1000px) {

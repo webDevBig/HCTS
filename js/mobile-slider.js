@@ -26,6 +26,7 @@ const CHAPTERS_Mobile = [
   {
     note: "Chapter 6",
     title: "BUILD YOUR WORLD",
+    subtitle: "JOIN THE POSSIBILITY CLUB",
   },
 ];
 
@@ -50,22 +51,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   splide.mount();
 
-  const box = document.querySelector(".animated-sun-box-chapters");
-  const noteEl = box.querySelector(".note");
-  const titleEl = box.querySelector("h3");
-
-  function renderChapter(index) {
-    const chapter = CHAPTERS_Mobile[index];
-    if (!chapter) return;
-    box.classList.remove("is-visible");
-
-    setTimeout(() => {
-      noteEl.textContent = chapter.note;
-      titleEl.textContent = chapter.title;
-      box.classList.add("is-visible");
-    }, 150);
-  }
-
   function onChapterChange(chapterIndex) {
     const isSliderChapter = chapterIndex >= 0 && chapterIndex < 4;
     if (!isSliderChapter) {
@@ -81,16 +66,17 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentChapter = 0;
 
   function renderChapter() {
-    const chapter = CHAPTERS_DESKTOP[currentChapter];
+    const chapter = CHAPTERS_Mobile[currentChapter];
     if (!chapter) return;
 
     const box = document.querySelector(".animated-sun-box-chapters");
-    box.classList.remove("is-visible");
+    box.style.opacity = 0;
 
     setTimeout(() => {
       box.querySelector(".note").textContent = chapter.note;
       box.querySelector("h3").textContent = chapter.title;
-      box.classList.add("is-visible");
+      box.querySelector("span").textContent = chapter.subtitle;
+      box.style.opacity = 1;
     }, 150);
 
     onChapterChange(currentChapter);

@@ -383,6 +383,14 @@ section {
       z-index: 1;
       font-weight: 400;
     }
+    .sub-title {
+      color: white;
+      font-size: 30px;
+      position: absolute;
+      z-index: 1;
+      font-weight: 400;
+      bottom: -10px;
+    }
 
     .sun-box {
       width: 113px;
@@ -556,7 +564,7 @@ section {
     .wave-text span {
       display: inline-block;
       font-size: 4rem;
-      animation: wave2 4s ease-in-out infinite;
+      animation: wave2 9s ease-in-out infinite;
     }
 
     .wave-text span:nth-child(1) {
@@ -666,6 +674,11 @@ section {
       font-family: "Poppins-Regular", sans-serif;
       font-size: 22px;
       max-width: 638px;
+      .text-name {
+        display: block;
+        width: 100%;
+        text-align: right;
+      }
     }
 
     img {
@@ -883,7 +896,7 @@ footer {
 
   h2 {
     color: white;
-    font-size: 30px;
+    font-size: 28px;
     font-family: "Poppins-Regular", sans-serif;
     position: relative;
     z-index: 1;

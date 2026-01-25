@@ -22,6 +22,7 @@ const CHAPTERS_DESKTOP = [
   {
     note: "Chapter 6",
     title: "BUILD YOUR WORLD",
+    subtitle: "JOIN THE POSSIBILITY CLUB",
   },
 ];
 
@@ -84,18 +85,6 @@ function initBook() {
   pageFlip.on("flip", (e) => {
     handlePageChange(e.data);
     updateChapter(e.data);
-
-    // if (window.innerWidth < 600) {
-    // const pages = document.querySelectorAll(".page");
-    // const pageIndex = e.data;
-    // pages.forEach((page, index) => {
-    //   if (index === pageIndex) {
-    //     page.style.opacity = 1;
-    //   } else {
-    //     page.style.opacity = 0;
-    //   }
-    // });
-    // }
   });
   if (window.innerWidth > 600) {
     setTimeout(() => {
@@ -141,13 +130,14 @@ function updateChapter(pageIndex) {
   const chapterIndex = Math.floor(pageIndex / 2);
   if (chapterIndex >= CHAPTERS_DESKTOP.length) return;
 
-  const { note, title } = CHAPTERS_DESKTOP[chapterIndex];
+  const { note, title, subtitle } = CHAPTERS_DESKTOP[chapterIndex];
   const box = document.querySelector(".animated-sun-box-chapters");
 
   box.style.opacity = 0;
   setTimeout(() => {
     box.querySelector(".note").textContent = note;
     box.querySelector("h3").textContent = title;
+    box.querySelector("span").textContent = subtitle;
     box.style.opacity = 1;
   }, 200);
 }
@@ -280,8 +270,8 @@ function showSlider() {
   gsap.to(carousel, {
     autoAlpha: 1,
     zIndex: 1,
-    y: 0,
-    duration: 0.4,
+    duration: 0.7,
+    opacity: 1,
     ease: "power2.out",
   });
 }
@@ -291,12 +281,15 @@ function hideSlider() {
   sliderVisible = false;
   carousel.style.opacity = 0;
 
+  sliderVisible = false;
+
   gsap.to(carousel, {
     autoAlpha: 0,
-    zIndex: -1,
-    y: 0,
-    duration: 0,
-    ease: "power2.in",
+    duration: 0.25,
+    ease: "power2.out",
+    onComplete: () => {
+      carousel.style.zIndex = -1;
+    },
   });
 }
 
@@ -322,6 +315,7 @@ function handlePageChange(currentPage) {
 
   if (spreadIndex == 0) {
     document.querySelector(".book-nav.prev").classList.add("last");
+    showSlider();
   } else {
     document.querySelector(".book-nav.prev").classList.remove("last");
   }
@@ -340,15 +334,26 @@ bookElement.addEventListener("touchstart", (e) => {
 });
 
 (document.querySelector(".book-nav.next").addEventListener("click", () => {
+  const currentPage = pageFlip.getCurrentPageIndex();
+  const nextSpread = Math.floor((currentPage + 2) / 2);
+
+  if (nextSpread >= 4) {
+    hideSlider(true);
+  }
   pageFlip.flipNext();
 }),
   document.querySelector(".book-nav.prev").addEventListener("click", () => {
+    const currentPage = pageFlip.getCurrentPageIndex();
+    const prevSpread = Math.floor((currentPage - 2) / 2);
+
+    if (prevSpread >= 4) {
+      hideSlider(true);
+    }
     pageFlip.flipPrev();
   }),
   pageFlip.on("flip", (e) => {
     handlePageChange(e.data);
     updateChapter(e.data);
-    handlePageChange(e.data);
   }));
 
 setTimeout(() => {
